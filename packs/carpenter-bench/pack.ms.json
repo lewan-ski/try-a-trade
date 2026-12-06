@@ -1,0 +1,212 @@
+{
+  "id": "carpenter-bench",
+  "title": "Tukang Kayu",
+  "tagline": "Lihat kerja itu sebelum anda memilihnya.",
+  "intro": "Lihat meja kerja seorang tukang kayu dan ketik alatnya untuk belajar apa yang sebenarnya dilakukan oleh seorang tukang kayu.",
+  "steps": [
+    "Putar meja kerja lut sinar itu.",
+    "Lihat alat yang diletakkan di atasnya.",
+    "Ketik sesuatu alat untuk belajar apa yang dilakukan oleh tukang kayu dengannya."
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/bench_glass_web.glb",
+      "caption": "Sebuah meja kerja tukang kayu tradisional (ilustrasi dijana AI oleh Hi3D).",
+      "loadText": "Memuatkan meja kerja",
+      "noCenter": true,
+      "minDist": 1.0,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 18,
+      "envIntensity": 1.3,
+      "metalness": 0.2
+    },
+    "inside": {
+      "file": "models/bench_tools_placed_web.glb",
+      "caption": "Alat tangan seorang tukang kayu (ilustrasi dijana AI oleh Hi3D).",
+      "loadText": "Memuatkan alat",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "Sebuah meja kerja lut sinar: hanya bentuk luarnya kelihatan, alat di atasnya pejal (ilustrasi dijana AI oleh Hi3D).",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.06,
+    "rim": 1.2,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },
+  "hotspots": [
+    {
+      "id": "jack-plane",
+      "title": "Ketam kasar (jack plane)",
+      "short": "Melicinkan dan membentuk kayu",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Ketam menyiat kerinting nipis daripada papan. Tukang kayu menggunakannya untuk menjadikan kayu rata, licin dan setebal yang betul.",
+      "technician": "Kemasan kayu ialah unit teras standard kebangsaan. Ia merangkumi kerja hiasan, kerja kemasan dan kerja pemulihan, yang dilakukan dengan memilih dan menggunakan alat dan peralatan.",
+      "learn": "Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C06, Timber Finish Works (120 jam latihan).",
+      "note": "Standard itu tidak menamakan ketam, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "chisels",
+      "title": "Pahat",
+      "short": "Memotong sambungan dan mengemaskannya",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Pahat memotong sedikit kayu pada satu masa. Tukang kayu menggunakan pahat untuk membentuk sambungan supaya dua keping kayu muat dengan ketat.",
+      "technician": "Huraian kursus Sijil Teknologi Binaan Berasaskan Kayu menyenaraikan pembuatan sambungan (tanggam) sebagai sebahagian daripada latihan.",
+      "learn": "Contoh kursus: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3).",
+      "note": "Halaman kursus itu tidak menamakan pahat, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "back-saw",
+      "title": "Gergaji belakang",
+      "short": "Membuat potongan lurus dan kemas",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Gergaji belakang mempunyai jalur logam yang keras di sepanjang tepi atasnya supaya ia memotong dengan lurus. Tukang kayu menggunakannya untuk potongan halus pada sambungan.",
+      "technician": "Huraian kursus menyenaraikan pembuatan sambungan (tanggam) serta pembinaan rangka, lantai dan pintu kayu sebagai sebahagian daripada latihan.",
+      "learn": "Contoh kursus: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3).",
+      "note": "Halaman kursus itu tidak menamakan gergaji, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "mallet",
+      "title": "Tukul kayu",
+      "short": "Mengetuk tanpa merosakkan",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Tukul kayu ialah tukul yang lembut. Tukang kayu mengetuk pahat dengannya dan menekan sambungan bersama tanpa menghancurkan kayu.",
+      "technician": "Huraian kursus menyenaraikan pembuatan sambungan (tanggam) sebagai sebahagian daripada latihan.",
+      "learn": "Contoh kursus: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3).",
+      "note": "Halaman kursus itu tidak menamakan tukul, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "bar-clamp",
+      "title": "Pengapit bar",
+      "short": "Memegang kepingan bersama",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Pengapit menekan kepingan kayu bersama semasa gam kering atau semasa ia dipotong dan dipasang.",
+      "technician": "Standard kebangsaan merangkumi kerja pemasangan kayu, seperti memasang pintu, tingkap dan tangga, yang memerlukan bahagian dipegang dan dipasang dengan tepat.",
+      "learn": "Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan).",
+      "note": "Standard itu tidak menamakan pengapit, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "try-square",
+      "title": "Penyiku (try square)",
+      "short": "Memeriksa sudut betul-betul bersiku",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Penyiku mempunyai dua tepi yang tepat membentuk sudut tegak. Tukang kayu menggunakannya untuk menanda garisan dan memeriksa bahawa sudut itu bersiku.",
+      "technician": "Standard itu menyatakan kerja pemasangan kayu untuk pintu dan tingkap memerlukan kemahiran dalam pengukuran tepat.",
+      "learn": "Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan).",
+      "note": "Standard itu tidak menamakan penyiku, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "marking-gauge",
+      "title": "Tolok penanda",
+      "short": "Menggores garisan pada jarak tetap",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Tolok penanda menggores garisan di sepanjang papan pada jarak yang tepat dari tepi, supaya setiap potongan bermula daripada panduan yang sama.",
+      "technician": "Standard itu menyatakan kerja pemasangan kayu memerlukan kemahiran dalam pengukuran tepat.",
+      "learn": "Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan).",
+      "note": "Standard itu tidak menamakan tolok penanda, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "bench-vise",
+      "title": "Ragum meja",
+      "short": "Memegang kayu supaya tidak bergerak",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Ragum memegang papan dengan kuat supaya kedua-dua tangan tukang kayu bebas untuk menggergaji, mengetam atau memahatnya.",
+      "technician": "Pertukangan kayu dan kerja sambungan merangkumi pemasangan pintu, tingkap dan tangga, serta kemasan kerja kayu.",
+      "learn": "Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3 (unit C05 dan C06 disahkan).",
+      "note": "Standard itu tidak menamakan ragum, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" },
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "Apakah yang dilakukan oleh seorang tukang kayu?",
+    "lead": "Seorang tukang kayu membentuk, menyambung, memasang dan mengemaskan kayu untuk membina barangan seperti pintu, tingkap, tangga, lantai dan rangka bumbung.",
+    "bullets": [
+      "Standard kebangsaan \"Timber Carpentry and Joinery\" (BC-035-3:2016) ialah Tahap 3. Daftar yang sama menyenaraikan standard perabot Tahap 3 (Furniture Production Operation, RB-050-3:2012).",
+      "Dua daripada unitnya telah disahkan: Timber Installation Works (pintu, tingkap dan tangga kayu, 90 jam latihan) dan Timber Finish Works (kerja hiasan, kemasan dan pemulihan, 120 jam latihan).",
+      "Satu contoh kursus: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) di ADTEC Kuala Terengganu. Ia membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 18 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun.",
+      "Halaman kursus itu menyenaraikan mesin kerja kayu, pembuatan sambungan, dan pembinaan rangka bumbung, lantai, bingkai pintu dan dinding kayu. Laluan kerjayanya termasuk pembina bangunan berasaskan kayu, dan pembuat hiasan atau perabot."
+    ],
+    "note": "Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di halaman rasmi sebelum memohon. Unit lain dalam standard itu tidak disemak.",
+    "sources": [
+      { "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+      { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" },
+      { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" },
+      { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+    ]
+  },
+  "parents": {
+    "title": "Untuk ibu bapa",
+    "lead": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia.",
+    "facts": [
+      {
+        "text": "Kadar pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 lepasan SPM dari 2020 hingga 2023 tidak meneruskan pengajian ke peringkat lebih tinggi (jumlah bagi empat angka tahunan).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "Pertukangan kayu dan kerja sambungan mempunyai standard kemahiran kebangsaan rasmi pada Tahap 3, dan standard pengeluaran perabot yang berkaitan pada Tahap 2 hingga 5.",
+        "source": { "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" }
+      }
+    ]
+  },
+  "about": {
+    "title": "Tentang demo ini dan penggunaan AI",
+    "paragraphs": [
+      "Try-a-Trade membolehkan anak muda meneroka satu kemahiran vokasional dalam 3D sebelum memilihnya. Demo ini merangkumi tiga bidang setakat ini: juruteknik EV, operator CNC dan tukang kayu. Bidang lain boleh ditambah dengan cara yang sama.",
+      "Model 3D dijana dengan Hi3D (hi3d.ai): imej rujukan, ditukar kepada 3D dengan Hi3D. Ia ialah ilustrasi dijana AI, bukan model kejuruteraan, dan tidak berkaitan dengan mana-mana jenama.",
+      "Baris 'apa yang dilakukan juruteknik' pada setiap kad datang daripada dokumen kemahiran rasmi Malaysia, yang dipautkan di bawah Sumber. Baris 'apa fungsinya' yang ringkas ialah penerangan umum yang ditulis oleh pasukan kami dan masih memerlukan semakan akhir pasukan.",
+      "Kami menjangkakan bahawa melihat sesuatu kemahiran dalam 3D membantu anak muda dan ibu bapa memahaminya. Kami belum mengukur perkara ini.",
+      "Demo ini sendiri tidak mempunyai akaun dan tidak menggunakan penjejakan. Pembantu sembang pilihan menghantar soalan yang anda taip kepada perkhidmatan Gemini Google untuk mendapatkan jawapan, dan pada peringkat percuma Google, teks itu mungkin digunakan untuk menambah baik produknya, jadi sila jangan taip butiran peribadi."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "Juruteknik EV", "enabled": true },
+    { "id": "cnc-operator", "label": "Operator CNC", "enabled": true },
+    { "id": "carpenter-bench", "label": "Tukang Kayu", "enabled": true }
+  ]
+}

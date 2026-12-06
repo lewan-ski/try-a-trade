@@ -281,3 +281,11 @@ body.is-chat .chat-view .chat-log { padding-bottom: 190px; }
 .dd-list:focus-visible .dd-item.is-active { box-shadow: inset 0 0 0 2px var(--blue); }
 .dd-item.is-off { opacity: 0.5; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) { .dd-list, .dd-caret, .dd-btn { transition: none; } }
+
+/* ---------- language switch: EN | BM ---------- */
+.lang { display: inline-flex; align-items: center; margin: 0 4px 0 8px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3); }
+.lang button { min-width: 44px; min-height: 38px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: 13.5px; letter-spacing: 0.04em; cursor: pointer; transition: background 220ms var(--ease), color 220ms var(--ease), transform 220ms var(--spring); }
+.lang button:hover { background: rgba(255, 255, 255, 0.22); }
+.lang button[aria-pressed="true"] { background: #fff; color: var(--blue); box-shadow: 0 4px 12px rgba(3, 30, 54, 0.25); }
+.lang button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 640px) { .lang { margin: 0 2px; } .lang button { min-width: 44px; padding: 0 8px; } }

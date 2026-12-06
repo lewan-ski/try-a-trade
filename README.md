@@ -84,3 +84,9 @@ A round "Ask about jobs" button at the bottom right opens a chat window. It welc
 - **Meow logo:** save the supplied image as `img/meow.jpg` (shown as is, only scaled to fit its circle). Until it is there, the logo circles are plain white and the browser reports a 404 for that file.
 
 > Note: the helper scripts mentioned above (`tools/`) live in the team working folder and are not part of this repository. The site and its Vercel function (`api/chat.js`) here are complete and deployable as they are.
+
+## Languages (English and Bahasa Melayu)
+- The EN | BM switch in the top bar changes the whole site. The choice is remembered in the browser (`tat-lang`); `?lang=ms` or `?lang=en` in the address also sets it.
+- `js/i18n.js` is the language layer and `js/ms.js` holds the Malay interface text (the key is the English text, so a missing line simply stays English).
+- Malay content files sit next to the English ones: `chat/kb.ms.json`, `chat/outlook.ms.json`, `content/parents.ms.json` and `packs/<trade>/pack.ms.json`. Same structure, same ids and source links; only the text is translated. Edit both when a fact changes.
+- `api/chat.js` searches both languages, answers from the Malay notes in Malay mode, and sends `lang` to Gemini so the answer is written in Bahasa Melayu.

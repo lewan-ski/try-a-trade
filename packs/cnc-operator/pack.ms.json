@@ -1,0 +1,206 @@
+{
+  "id": "cnc-operator",
+  "title": "Operator CNC",
+  "tagline": "Lihat kerja itu sebelum anda memilihnya.",
+  "intro": "Lihat ke dalam pusat pemesinan CNC dan ketik bahagiannya untuk belajar apa yang sebenarnya dilakukan oleh seorang operator CNC.",
+  "steps": [
+    "Putar mesin CNC lut sinar itu.",
+    "Lihat ke dalam pada bahagian yang melakukan pemotongan.",
+    "Ketik sesuatu bahagian untuk belajar apa yang dilakukan oleh operator CNC dengannya."
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/cnc_cabinet_glass_web.glb",
+      "caption": "Sebuah pusat pemesinan CNC generik (ilustrasi dijana AI oleh Hi3D).",
+      "loadText": "Memuatkan mesin",
+      "noCenter": true,
+      "minDist": 1.0,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 16,
+      "envIntensity": 1.3,
+      "metalness": 0.4
+    },
+    "inside": {
+      "file": "models/cnc_parts_placed_web.glb",
+      "caption": "Bahagian utama sebuah pusat pemesinan CNC (ilustrasi dijana AI oleh Hi3D).",
+      "loadText": "Memuatkan bahagian",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "Sebuah pusat pemesinan CNC lut sinar: kaca ialah kabinet mesin, bahagian di dalamnya ialah bahagian yang berfungsi (ilustrasi dijana AI oleh Hi3D).",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.10,
+    "rim": 1.1,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },  "hotspots": [
+    {
+      "id": "spindle",
+      "title": "Gelendong dan motor",
+      "short": "Memutar alat pemotong",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "Motor di atas memutar gelendong. Gelendong memegang alat pemotong dan memutarnya dengan sangat laju supaya ia boleh memotong logam.",
+      "technician": "Dalam pusat mesin CNC, alat pemotong berputar manakala bahan kerja kekal diapit di tempatnya. Juruteknik menyediakan alat pemotong dan aksesori sebelum sesuatu kerja.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "tool-changer",
+      "title": "Penukar alat automatik",
+      "short": "Menukar alat pemotong",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "Magazin bulat itu menyimpan banyak alat. Mesin memilih alat yang diperlukan untuk setiap langkah, jadi satu mesin boleh menggerudi, memotong dan membentuk tanpa berhenti.",
+      "technician": "Standard itu menerangkan pusat mesin sebagai mempunyai penukar alat automatik. Juruteknik menyediakan alat pemotong dan aksesori.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "tool-holder",
+      "title": "Pemegang alat",
+      "short": "Memegang satu alat pemotong",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "Pemegang alat memegang alat pemotong supaya ia lurus dan ketat dalam gelendong.",
+      "technician": "Menyediakan alat pemotong dan aksesori ialah salah satu daripada lapan perkara yang dinyatakan oleh standard bahawa orang yang cekap mesti boleh lakukan.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "note": "Standard itu tidak menamakan pemegang alat, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "vise",
+      "title": "Ragum",
+      "short": "Memegang logam supaya tidak bergerak",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Ragum ialah pengapit yang kuat untuk memegang kepingan logam di tempatnya semasa alat memotongnya.",
+      "technician": "Juruteknik menyediakan bahan kerja pada mesin. Standard itu menerangkan meja yang mengapit bahan kerja di tempatnya.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "work-table",
+      "title": "Meja, rel dan skru bebola",
+      "short": "Menggerakkan bahan kerja dengan tepat",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "Meja membawa ragum dan logam. Rel memandunya dan skru bebola menggerakkannya dengan jarak yang kecil dan tepat.",
+      "technician": "Juruteknik menyediakan bahan kerja, menjalankan mesin dan memeriksa produk siap berbanding lukisan.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "note": "Standard itu tidak menamakan rel atau skru bebola, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "control-panel",
+      "title": "Panel kawalan",
+      "short": "Tempat operator mengambil alih kawalan",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "Skrin dan butang ialah cara operator memuatkan atur cara, memulakan mesin dan menghentikannya. Butang merah yang besar ialah henti kecemasan.",
+      "technician": "Juruteknik mendapatkan atur cara CNC dan menjalankan operasi pusat mesin.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "coolant",
+      "title": "Muncung penyejuk",
+      "short": "Memastikan pemotongan sejuk",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "Paip biru yang boleh dibengkokkan mengarahkan cecair penyejuk ke alat pemotong. Ia menyejukkan alat dan membersihkan serpihan logam.",
+      "technician": "Standard itu menyenaraikan penyelenggaraan mesin harian sebagai sebahagian daripada kerja.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "note": "Standard itu tidak menamakan muncung penyejuk, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "chip-conveyor",
+      "title": "Penghantar serpihan",
+      "short": "Membawa serpihan logam keluar",
+      "anchor": [0, 0, 0],
+      "facing": [1, 0, 0],
+      "what": "Pemotongan menghasilkan banyak serpihan logam kecil. Penghantar membawanya keluar dari mesin supaya tidak bertimbun.",
+      "technician": "Standard itu menyenaraikan kebersihan harian pusat mesin sebagai sebahagian daripada kerja.",
+      "learn": "Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+      "note": "Standard itu tidak menamakan penghantar serpihan, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "Apakah yang dilakukan oleh seorang operator CNC?",
+    "lead": "Seorang operator CNC menyediakan dan menjalankan mesin kawalan komputer yang memotong bahagian logam mengikut saiz pada lukisan. Standard kebangsaan menyenaraikan lapan perkara yang boleh dilakukan oleh orang yang cekap.",
+    "bullets": [
+      "Penyelenggaraan mesin harian, membaca lukisan teknikal, menyediakan alat pemotong, menyediakan bahan kerja.",
+      "Mendapatkan atur cara CNC, menjalankan mesin, memeriksa produk siap dan kebersihan harian.",
+      "Standard kebangsaan \"CNC Machining Operation\" (C259-006-3:2020) ialah Tahap 3. Daftar yang sama menyenaraikan Machining Operation Tahap 2, Machining Design and Programming Development Tahap 4, dan Machining Design and Programming Management Tahap 5.",
+      "Satu contoh kursus: Sijil Teknologi Pembuatan Pemesinan (SFPP03) di ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. Ia membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 27 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun.",
+      "Jawatan yang disenaraikan pada halaman kursus itu termasuk juruteknik CNC dan pemesinan, pengaturcara CNC, kawalan kualiti dan penyelenggaraan mesin."
+    ],
+    "note": "Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di halaman rasmi sebelum memohon.",
+    "sources": [
+      { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" },
+      { "label": "JPK Standard Registry, version 19 May 2026 (page 45)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+      { "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859" }
+    ]
+  },
+  "parents": {
+    "title": "Untuk ibu bapa",
+    "lead": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia.",
+    "facts": [
+      {
+        "text": "Kadar pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 lepasan SPM dari 2020 hingga 2023 tidak meneruskan pengajian ke peringkat lebih tinggi (jumlah bagi empat angka tahunan).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "Pemesinan CNC mempunyai standard kemahiran kebangsaan rasmi dengan laluan langkah demi langkah yang jelas: operasi Tahap 2, operasi CNC Tahap 3, reka bentuk dan pengaturcaraan Tahap 4, pengurusan Tahap 5.",
+        "source": { "label": "JPK Standard Registry, version 19 May 2026 (page 45)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" }
+      }
+    ]
+  },
+  "about": {
+    "title": "Tentang demo ini dan penggunaan AI",
+    "paragraphs": [
+      "Try-a-Trade membolehkan anak muda meneroka satu kemahiran vokasional dalam 3D sebelum memilihnya. Demo ini merangkumi dua bidang setakat ini: juruteknik EV dan operator CNC. Bidang lain boleh ditambah dengan cara yang sama.",
+      "Model 3D dijana dengan Hi3D (hi3d.ai): imej rujukan, ditukar kepada 3D dengan Hi3D. Ia ialah ilustrasi dijana AI, bukan model kejuruteraan, dan tidak berkaitan dengan mana-mana jenama mesin.",
+      "Baris 'apa yang dilakukan juruteknik' pada setiap kad datang daripada dokumen kemahiran rasmi Malaysia, yang dipautkan di bawah Sumber. Baris 'apa fungsinya' yang ringkas ialah penerangan umum yang ditulis oleh pasukan kami dan masih memerlukan semakan akhir pasukan.",
+      "Kami menjangkakan bahawa melihat sesuatu kemahiran dalam 3D membantu anak muda dan ibu bapa memahaminya. Kami belum mengukur perkara ini.",
+      "Demo ini sendiri tidak mempunyai akaun dan tidak menggunakan penjejakan. Pembantu sembang pilihan menghantar soalan yang anda taip kepada perkhidmatan Gemini Google untuk mendapatkan jawapan, dan pada peringkat percuma Google, teks itu mungkin digunakan untuk menambah baik produknya, jadi sila jangan taip butiran peribadi."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "Juruteknik EV", "enabled": true },
+    { "id": "cnc-operator", "label": "Operator CNC", "enabled": true },
+    { "id": "carpenter-bench", "label": "Tukang Kayu", "enabled": true }
+  ]
+}

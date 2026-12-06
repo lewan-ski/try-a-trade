@@ -3,6 +3,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { t as tr, loadJson } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -166,7 +167,7 @@ function loadStage(key) {
   const cfg = state.pack.models[key];
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   state.loading[key] = new Promise((resolve, reject) => {
-    $('loading-text').textContent = cfg.loadText || (key === 'exterior' ? 'Loading the car' : 'Loading the EV layout');
+    $('loading-text').textContent = cfg.loadText || tr(key === 'exterior' ? 'Loading the car' : 'Loading the EV layout');
     $('loading-bar').style.width = '4%';
     $('loading').hidden = false;
     loader.load(
@@ -296,7 +297,7 @@ async function showStage(key) {
     if (!state.groups[key]) await loadStage(key);
   } catch (err) {
     console.error(err);
-    showError('The 3D model file could not be loaded. Check your connection and reload the page.');
+    showError(tr('The 3D model file could not be loaded. Check your connection and reload the page.'));
     return;
   }
   host.classList.add('fading');
@@ -376,7 +377,7 @@ async function showGlass() {
     await loadStage('inside');
   } catch (err) {
     console.error(err);
-    showError('The 3D model files could not be loaded. Check your connection and reload the page.');
+    showError(tr('The 3D model files could not be loaded. Check your connection and reload the page.'));
     return;
   }
   const car = state.groups.exterior;
@@ -670,16 +671,16 @@ function renderPanel() {
     body.append(
       el('h2', { text: pack.title }),
       el('p', { class: 'lead', text: pack.intro }),
-      el('h3', { text: 'How it works' }),
-      el('p', { text: 'Drag to turn the car. Then press "Look underneath" to see how an electric car is built and meet the parts an EV technician works on.' }),
-      el('p', { class: 'note', text: 'Use the buttons at the top for the career path and for parents.' })
+      el('h3', { text: tr('How it works') }),
+      el('p', { text: tr('Drag to turn the car. Then press "Look underneath" to see how an electric car is built and meet the parts an EV technician works on.') }),
+      el('p', { class: 'note', text: tr('Use the buttons at the top for the career path and for parents.') })
     );
     return;
   }
   if (state.activeCard) { renderCard(state.activeCard); return; }
   body.append(
-    el('h2', { text: 'Meet the parts' }),
-    el('p', { class: 'lead', text: 'Tap a number on the model or pick a part below.' })
+    el('h2', { text: tr('Meet the parts') }),
+    el('p', { class: 'lead', text: tr('Tap a number on the model or pick a part below.') })
   );
   const ul = el('ul', { class: 'parts' });
   pack.hotspots.forEach((h, i) => {
@@ -696,21 +697,21 @@ function renderPanel() {
 function renderCard(h) {
   const body = $('panel-body');
   body.replaceChildren();
-  const back = el('button', { class: 'back-link', type: 'button', text: '\u2190 All parts' });
+  const back = el('button', { class: 'back-link', type: 'button', text: tr('\u2190 All parts') });
   back.addEventListener('click', () => clearSelection(true));
   body.append(
     back,
     el('h2', { text: h.title }),
     el('p', { class: 'lead', text: h.short }),
-    el('h3', { text: 'What it does' }),
+    el('h3', { text: tr('What it does') }),
     el('p', { text: h.what }),
-    el('h3', { text: 'What a technician does' }),
+    el('h3', { text: tr('What a technician does') }),
     el('p', { text: h.technician })
   );
-  if (h.safety) body.append(el('h3', { text: 'Safety' }), el('p', { class: 'safety', text: h.safety }));
-  body.append(el('h3', { text: 'Where to learn' }), el('p', { text: h.learn }));
+  if (h.safety) body.append(el('h3', { text: tr('Safety') }), el('p', { class: 'safety', text: h.safety }));
+  body.append(el('h3', { text: tr('Where to learn') }), el('p', { text: h.learn }));
   if (h.note) body.append(el('p', { class: 'note', text: h.note }));
-  body.append(el('h3', { text: 'Sources' }), sourcesList(h.sources));
+  body.append(el('h3', { text: tr('Sources') }), sourcesList(h.sources));
   $('panel').scrollTop = 0;
 }
 
@@ -743,7 +744,7 @@ function openCareer() {
   const c = state.pack.career;
   openDialog(c.title, (b) => {
     b.append(el('p', { class: 'lead', text: c.lead }), el('ul', {}, c.bullets.map((t) => el('li', { text: t }))),
-      el('p', { class: 'note', text: c.note }), el('h3', { text: 'Sources' }), sourcesList(c.sources));
+      el('p', { class: 'note', text: c.note }), el('h3', { text: tr('Sources') }), sourcesList(c.sources));
     addOutlook(b);
   });
 }
@@ -752,13 +753,12 @@ function openCareer() {
 async function addOutlook(b) {
   const trade = state.pack.id || TRADE_ID;
   try {
-    const res = await fetch('chat/outlook.json', { cache: 'no-cache' });
-    const all = await res.json();
+    const all = await loadJson('chat/outlook.json', { cache: 'no-cache' });
     const items = all[trade] || [];
     if (!items.length || !$('dlg').open) return;
     const box = el('section', { class: 'outlook' }, [
-      el('h2', { text: 'Pay and prospects' }),
-      el('p', { class: 'note', text: 'Official figures are marked. Job-ad and job-portal figures are small samples and are only examples.' }),
+      el('h2', { text: tr('Pay and prospects') }),
+      el('p', { class: 'note', text: tr('Official figures are marked. Job-ad and job-portal figures are small samples and are only examples.') }),
     ]);
     for (const f of items) box.append(el('h3', { text: f.heading }), el('p', { text: f.text }), sourcesList(f.sources));
     b.append(box);
@@ -772,7 +772,7 @@ function openParents() {
     for (const f of p.facts) {
       b.append(el('div', { class: 'fact' }, [el('p', { text: f.text }), sourcesList([f.source])]));
     }
-    b.append(el('p', { class: 'note', text: 'Figures are as reported by the sources above. Check the original source for the latest numbers.' }));
+    b.append(el('p', { class: 'note', text: tr('Figures are as reported by the sources above. Check the original source for the latest numbers.') }));
   });
 }
 
@@ -789,9 +789,9 @@ async function copyLink() {
   const url = location.href.split('?')[0].split('#')[0];
   try {
     await navigator.clipboard.writeText(url);
-    toast('Link copied');
+    toast(tr('Link copied'));
   } catch (e) {
-    toast('Copy the link from the address bar');
+    toast(tr('Copy the link from the address bar'));
   }
 }
 
@@ -824,10 +824,10 @@ function wireTrades() {
   const trades = state.pack.trades;
   const go = (id) => { const u = new URL(location.href); u.searchParams.set('trade', id); location.href = u.toString(); };
   const current = trades.find((t) => t.id === state.pack.id) || trades[0];
-  const btn = el('button', { class: 'dd-btn', type: 'button', 'aria-haspopup': 'listbox', 'aria-expanded': 'false', 'aria-label': 'Choose a trade, now ' + current.label }, [
+  const btn = el('button', { class: 'dd-btn', type: 'button', 'aria-haspopup': 'listbox', 'aria-expanded': 'false', 'aria-label': tr('Choose a trade, now ') + current.label }, [
     el('span', { class: 'dd-label', text: current.label }), el('span', { class: 'dd-caret', 'aria-hidden': 'true' }),
   ]);
-  const list = el('ul', { class: 'dd-list', role: 'listbox', tabindex: '-1', 'aria-label': 'Trades' });
+  const list = el('ul', { class: 'dd-list', role: 'listbox', tabindex: '-1', 'aria-label': tr('Trades') });
   const items = trades.map((t) => {
     const li = el('li', { class: 'dd-item', role: 'option', id: 'dd-' + t.id, 'aria-selected': String(t.id === current.id), 'data-id': t.id }, [el('span', { text: t.label })]);
     if (!t.enabled) { li.setAttribute('aria-disabled', 'true'); li.classList.add('is-off'); }
@@ -899,13 +899,11 @@ function showPending() {
 async function init() {
   wireUI();
   try {
-    const res = await fetch(PACK_URL);
-    if (!res.ok) throw new Error('pack ' + res.status);
-    state.pack = await res.json();
+    state.pack = await loadJson(PACK_URL);
   } catch (e) {
     console.error(e);
     $('loading').hidden = true;
-    showError('The content file could not be loaded. Reload the page.');
+    showError(tr('The content file could not be loaded. Reload the page.'));
     return;
   }
   $('landing-intro').textContent = state.pack.intro;
@@ -916,7 +914,7 @@ async function init() {
   if (state.pack.modelsReady === false && params.get('preview') !== '1') { showPending(); return; }   // ?preview=1 shows models that are not approved yet
   buildHotspots();
   const ok = setupThree();
-  if (!ok) { showError('Your browser could not start 3D graphics.'); return; }
+  if (!ok) { showError(tr('Your browser could not start 3D graphics.')); return; }
   wirePick();
   if (GLASS) await showGlass(); else await showStage('exterior');
   loop();

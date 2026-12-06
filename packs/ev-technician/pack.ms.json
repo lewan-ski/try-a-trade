@@ -1,0 +1,198 @@
+{
+  "id": "ev-technician",
+  "title": "Juruteknik EV",
+  "tagline": "Lihat kerja itu sebelum anda memilihnya.",
+  "intro": "Putar sebuah kereta elektrik, lihat cara ia dibina, dan ketik bahagiannya untuk belajar apa yang sebenarnya dilakukan oleh seorang juruteknik EV.",
+  "models": {
+    "exterior": {
+      "file": "models/ev_car_v2_new_web.glb",
+      "caption": "Sebuah kereta hatchback elektrik generik (ilustrasi dijana AI oleh Hi3D).",
+      "minDist": 0.85,
+      "maxDist": 2.2,
+      "startAz": -35,
+      "startEl": 18,
+      "envIntensity": 1.6,
+      "metalness": 0.55
+    },
+    "inside": {
+      "file": "models/ev_skeleton_web.glb",
+      "caption": "Susun atur EV yang tipikal (ilustrasi dijana AI oleh Hi3D, bukan kereta yang anda lihat tadi).",
+      "minDist": 0.7,
+      "maxDist": 2.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "Sebuah EV lut sinar: cangkerang kaca ialah kereta itu, bahagian di dalamnya ialah model sistem pacuan sebenar (ilustrasi dijana AI oleh Hi3D).",
+    "minDist": 0.5,
+    "scale": 0.857,
+    "widthScale": 0.78,
+    "partDrop": { "power-electronics": -0.04, "hv-cables": -0.025, "rear-axle": -0.055 },
+    "partShift": { "charging-port": [0, -0.07, 0.05] },
+    "offset": [0, -0.060, 0.008],
+    "wheelCutX": 0.2015,
+    "wheelCutZFront": 0.2095,
+    "wheelCutZRear": -0.2105,
+    "hubY": -0.0745,
+    "hubZFront": 0.308,
+    "hubZRear": -0.312,
+    "wheelR": 0.118,
+    "rearWheelExtra": 0.2,
+    "rearInnerX": 0.01,
+    "rearAxleR": 0.05,
+    "frontWheelExtra": 0.05,
+    "frontHubDrop": 0.035,
+    "axleR": 0.035,
+    "tyreInnerX": 0.12,
+    "regions": {
+      "rearZ": 0.29, "hubX": 0.22, "neckX": 0.043, "neckCx": 0.018, "portZ": 0.44, "portY": 0.08, "portX": 0.075,
+      "frontZ": 0.27, "peY": 0.09, "frontX": 0.21,
+      "motorYmin": -0.09, "motorX": 0.22, "motorZmax": 0.5,
+      "topY": -0.02, "midZ": 0.25, "slabZ": 0.27, "slabX": 0.29
+    },
+    "base": 0.10,
+    "rim": 1.15,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },
+  "hotspots": [
+    {
+      "id": "battery",
+      "title": "Pek bateri",
+      "short": "Menyimpan kuasa",
+      "anchor": [0.2, -0.025, -0.05],
+      "facing": [0, 1, 0],
+      "what": "Ini ialah tangki bahan api EV. Ia menyimpan elektrik yang menggerakkan kereta, dan terletak rendah di bawah lantai.",
+      "technician": "Juruteknik mendiagnosis kerosakan bateri, memeriksa bateri dan, apabila perlu, menukar pek bateri tarikan, mengikut manual servis pembuat kereta.",
+      "safety": "Kereta elektrik membawa elektrik voltan tinggi. Latihan juruteknik merangkumi peraturan keselamatan, kesihatan dan alam sekitar, termasuk Akta Keselamatan dan Kesihatan Pekerjaan 1994 (OSHA 1994) Malaysia.",
+      "learn": "Standard kemahiran kebangsaan: Battery Electric Vehicle (BEV) Diagnostic and Rectification, Tahap 3.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, Battery Management System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" },
+        { "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" }
+      ]
+    },
+    {
+      "id": "motor",
+      "title": "Motor elektrik dan kotak gear",
+      "short": "Menukar kuasa kepada pergerakan",
+      "anchor": [0.025, 0.042, 0.4],
+      "facing": [0, 0.5, 0.8],
+      "what": "Motor menukar elektrik kepada pergerakan dan menggerakkan roda.",
+      "technician": "Juruteknik menukar motor tarikan dan menservis transaxle, iaitu kotak gear yang menghantar kuasa ke roda.",
+      "safety": "Latihan itu merangkumi cara mengelakkan bahaya elektrik.",
+      "learn": "Unit standard kemahiran kebangsaan: Electric Drive Train System Rectification (160 jam latihan).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "title": "Elektronik kuasa",
+      "short": "Mengawal kuasa",
+      "anchor": [0.008, 0.11, 0.35],
+      "facing": [0, 1, 0.3],
+      "what": "Penyongsang mengawal berapa banyak kuasa yang pergi ke motor. Pengecas dalam kereta menukar elektrik dinding kepada jenis yang boleh disimpan oleh bateri.",
+      "technician": "Juruteknik menukar unit penyongsang dan pengecas dalam kereta (OBC).",
+      "safety": "Bahagian ini mengendalikan voltan tinggi. Hanya orang yang terlatih bekerja pada bahagian ini.",
+      "learn": "Unit C02 dan C04 standard kemahiran kebangsaan merangkumi penukaran penyongsang dan pengecas dalam kereta.",
+      "note": "Model ini menunjukkan dua kotak di sini. Kami tidak mendakwa kotak yang mana satu.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C04, inverter replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" },
+        { "label": "MySPIKE (JPK): unit C02, on-board charger replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    },
+    {
+      "id": "charging-port",
+      "title": "Port pengecasan",
+      "short": "Tempat anda mencucuk palam",
+      "anchor": [0.018, 0.058, 0.548],
+      "facing": [0, 0.3, 1],
+      "what": "Ini ialah soket tempat anda mencucuk palam untuk mengecas kereta.",
+      "technician": "Standard kemahiran kebangsaan merangkumi satu standard berasingan untuk memasang dan menyelenggara stesen pengecasan EV.",
+      "safety": "Gunakan pengecas yang diluluskan sahaja dan ikut arahan pembuat kereta.",
+      "learn": "JPK dan MARii membangunkan standard kemahiran EV, termasuk pemasangan dan penyelenggaraan stesen pengecasan.",
+      "sources": [
+        { "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards", "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/" }
+      ]
+    },
+    {
+      "id": "hv-cables",
+      "title": "Kabel voltan tinggi oren",
+      "short": "Membawa kuasa",
+      "anchor": [-0.083, 0.117, 0.406],
+      "facing": [0, 0.7, 0.7],
+      "what": "Dalam kebanyakan kereta elektrik, kabel oren menandakan pendawaian voltan tinggi. Kabel ini membawa kuasa antara bateri, penyongsang dan motor.",
+      "technician": "Juruteknik menukar kabel voltan tinggi sebagai sebahagian daripada kerja sistem bateri.",
+      "safety": "Hanya orang yang terlatih bekerja pada bahagian voltan tinggi. Jangan sentuh.",
+      "learn": "Unit C02 standard kemahiran kebangsaan merangkumi penukaran kabel voltan tinggi.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    },
+    {
+      "id": "battery-electronics",
+      "title": "Elektronik bateri",
+      "short": "Membantu mengurus bateri",
+      "anchor": [0.13, 0.06, 0.09],
+      "facing": [0, 1, 0],
+      "what": "Kotak-kotak ini sebahagian daripada elektronik yang disambungkan kepada bateri voltan tinggi.",
+      "technician": "Standard itu menyenaraikan kerja pada sistem pengurusan bateri, sistem kawalan pra-cas dan penukar DC-DC.",
+      "safety": "Bahagian ini disambungkan kepada bateri voltan tinggi. Hanya orang yang terlatih bekerja pada bahagian ini.",
+      "learn": "Unit C02 standard kemahiran kebangsaan (240 jam latihan).",
+      "note": "Model ini tidak menunjukkan kotak yang mana satu, jadi kad ini kekal umum.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, Battery Management System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "Apakah yang dilakukan oleh seorang juruteknik EV?",
+    "lead": "Seorang juruteknik EV memeriksa, mendiagnosis dan membaiki kenderaan elektrik, menukar bahagian seperti bateri, motor dan penyongsang dengan mengikut manual pembuat kereta.",
+    "bullets": [
+      "Standard kemahiran kebangsaan mempunyai lima unit teras: penyelenggaraan berjadual, pengurusan bateri, penyejukan, sistem pacuan elektrik dan penyeliaan bengkel.",
+      "Satu contoh di Kuala Lumpur: kampus ADTEC JTM Kuala Lumpur (ILP Kuala Lumpur) menyenaraikan kursus 18 bulan yang membawa kepada Sijil Kemahiran Malaysia Tahap 3.",
+      "Jawatan yang disenaraikan pada halaman kursus itu: juruteknik servis kenderaan elektrik/hibrid/ringan, penyelia servis dan penasihat servis."
+    ],
+    "note": "Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di halaman rasmi sebelum memohon.",
+    "sources": [
+      { "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list", "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834" },
+      { "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212" }
+    ]
+  },
+  "parents": {
+    "title": "Untuk ibu bapa",
+    "lead": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia.",
+    "facts": [
+      {
+        "text": "Kadar pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 lepasan SPM dari 2020 hingga 2023 tidak meneruskan pengajian ke peringkat lebih tinggi (jumlah bagi empat angka tahunan).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "Standard kemahiran kebangsaan rasmi untuk kerja EV wujud (diagnostik dan pembaikan EV bateri, pemasangan stesen pengecasan, servis EV dan hibrid).",
+        "source": { "label": "Kosmo (7 Dec 2023)", "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/" }
+      }
+    ]
+  },
+  "about": {
+    "title": "Tentang demo ini dan penggunaan AI",
+    "paragraphs": [
+      "Try-a-Trade membolehkan anak muda meneroka satu kemahiran vokasional dalam 3D sebelum memilihnya. Demo ini merangkumi satu bidang: juruteknik EV. Bidang lain boleh ditambah dengan cara yang sama.",
+      "Kedua-dua model 3D dijana dengan Hi3D (hi3d.ai): imej rujukan daripada model imej AI, ditukar kepada 3D dengan Hi3D. Kedua-duanya ialah ilustrasi dijana AI, bukan model kejuruteraan, dan tidak berkaitan dengan mana-mana jenama kereta. Rangka itu menunjukkan susun atur EV yang tipikal dan bukan bahagian bawah kereta yang ditunjukkan dahulu.",
+      "Baris 'apa yang dilakukan juruteknik' pada setiap kad datang daripada dokumen kemahiran rasmi Malaysia, yang dipautkan di bawah Sumber. Baris 'apa fungsinya' yang ringkas ialah penerangan umum yang ditulis dan disemak oleh pasukan kami.",
+      "Kami menjangkakan bahawa melihat sesuatu kemahiran dalam 3D membantu anak muda dan ibu bapa memahaminya. Kami belum mengukur perkara ini.",
+      "Demo ini sendiri tidak mempunyai akaun dan tidak menggunakan penjejakan. Pembantu sembang pilihan menghantar soalan yang anda taip kepada perkhidmatan Gemini Google untuk mendapatkan jawapan, dan pada peringkat percuma Google, teks itu mungkin digunakan untuk menambah baik produknya, jadi sila jangan taip butiran peribadi."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "Juruteknik EV", "enabled": true },
+    { "id": "cnc-operator", "label": "Operator CNC", "enabled": true },
+    { "id": "carpenter-bench", "label": "Tukang Kayu", "enabled": true }
+  ]
+}

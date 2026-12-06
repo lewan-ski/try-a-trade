@@ -1,0 +1,1369 @@
+{
+ "built": "2026-12-05",
+ "trades": {
+  "ev-technician": {
+   "id": "ev-technician",
+   "label": "Juruteknik EV",
+   "person": "seorang juruteknik EV",
+   "like": "Kereta dan teknologi",
+   "why": "Anda suka kereta dan teknologi. Juruteknik EV mengesan masalah dan membaiki kenderaan elektrik: bateri, motor dan elektronik yang mengawalnya.",
+   "line": "memeriksa, mengesan masalah dan membaiki kenderaan elektrik",
+   "work": "memeriksa kenderaan elektrik, mencari kerosakan, dan menukar komponen seperti bateri, motor dan penyongsang dengan mengikut manual pengeluar",
+   "keywords": "car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi juruteknik ev gaji upah kerjaya latihan kursus pengecasan pengecas bengkel mekanik hijau membaiki kerja belajar",
+   "course": "Satu contoh di Kuala Lumpur: kampus ADTEC JTM Kuala Lumpur (ILP Kuala Lumpur) menyenaraikan kursus 18 bulan yang membawa kepada Sijil Kemahiran Malaysia Tahap 3.",
+   "courseSource": {
+    "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+   }
+  },
+  "cnc-operator": {
+   "id": "cnc-operator",
+   "label": "Operator CNC",
+   "person": "seorang operator CNC",
+   "like": "Mesin dan ketepatan",
+   "why": "Anda suka mesin dan ketepatan. Operator CNC menyediakan dan mengendalikan mesin kawalan komputer yang memotong bahagian logam mengikut saiz tepat.",
+   "line": "menyediakan dan mengendalikan mesin kawalan komputer yang memotong bahagian logam mengikut saiz tepat",
+   "work": "membaca lukisan teknikal, menyediakan alat pemotong dan bahan kerja, menjalankan program CNC dan memeriksa bahagian yang siap",
+   "keywords": "machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat operator ketepatan gaji upah kerjaya latihan kursus pengaturcaraan lukisan teknikal pengilangan memotong alat kerja belajar",
+   "course": "Contoh kursus: Sijil Teknologi Pembuatan Pemesinan (SFPP03) di ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. Kursus ini membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 27 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun.",
+   "courseSource": {
+    "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+   }
+  },
+  "carpenter-bench": {
+   "id": "carpenter-bench",
+   "label": "Tukang Kayu",
+   "person": "seorang tukang kayu",
+   "like": "Bekerja dengan kayu",
+   "why": "Anda suka bekerja dengan kayu dan tangan anda. Tukang kayu membentuk, menyambung, memasang dan menyiapkan kayu untuk membina pintu, tingkap, tangga, lantai dan rangka bumbung.",
+   "line": "membentuk, menyambung, memasang dan menyiapkan kayu untuk membina pintu, tingkap, tangga, lantai dan rangka bumbung",
+   "work": "menggunakan alat tangan dan mesin kerja kayu untuk membuat sambungan dan membina rangka kayu, lantai, rangka pintu dan dinding",
+   "keywords": "wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan gaji upah kerjaya latihan kursus rumah alat tangan membina kraf buatan tangan pertukangan kayu kerja belajar",
+   "course": "Contoh kursus: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) di ADTEC Kuala Terengganu. Kursus ini membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 18 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun.",
+   "courseSource": {
+    "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+   }
+  }
+ },
+ "faq": [
+  {
+   "trade": "ev-technician",
+   "key": "do",
+   "q": "Apakah kerja juruteknik EV?",
+   "a": "Juruteknik EV memeriksa, mengesan masalah dan membaiki kenderaan elektrik, dengan menukar komponen seperti bateri, motor dan penyongsang mengikut manual pengeluar.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "key": "train",
+   "q": "Bagaimana saya belajar kerja ini?",
+   "a": "Satu contoh di Kuala Lumpur: kampus ADTEC JTM Kuala Lumpur (ILP Kuala Lumpur) menyenaraikan kursus 18 bulan yang membawa kepada Sijil Kemahiran Malaysia Tahap 3. Ini hanyalah satu contoh, bukan syor. Semak pengambilan semasa dan syarat kemasukan di laman rasmi sebelum memohon. Standard kemahiran kebangsaan dan jawatan kerja ada dalam panel Kerjaya.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "q": "Apa kata angka rasmi untuk ibu bapa?",
+   "a": "Kebolehpasaran graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024. Seramai 565,756 lepasan SPM dari 2020 hingga 2023 tidak menyambung ke pengajian tinggi (jumlah bagi empat angka tahunan). Standard kemahiran kebangsaan rasmi wujud untuk kerja EV (diagnostik dan pembaikan EV bateri, pemasangan stesen pengecasan, servis EV dan hibrid).",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pay",
+   "q": "Berapa gaji kerja ini?",
+   "a": "Tiada angka gaji rasmi untuk juruteknik EV. Iklan kerja untuk juruteknik junior menunjukkan kira-kira RM1,700 hingga RM2,300 sebulan, dan satu iklan juruteknik EV kereta baharu menunjukkan RM2,000 hingga RM3,500. Median DOSM 2025 untuk semua pertukangan ialah RM2,173. Ini ialah contoh sampel kecil, bukan janji. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pathway",
+   "q": "Apa yang boleh saya jadi nanti?",
+   "a": "Laman kursus menyenaraikan juruteknik servis, penyelia servis dan penasihat servis. Untuk pendaftaran MBOT, seorang Qualified Technician memerlukan MQF Tahap 3 hingga 5, kemudian seorang Certified Technician memerlukan 3 tahun pengalaman dan satu penilaian. Tiada sumber rasmi yang memberi langkah kenaikan pangkat yang tepat. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "time",
+   "q": "Berapa lama latihannya?",
+   "a": "Kursus ADTEC Kuala Lumpur mengambil masa 18 bulan (Sijil Kemahiran Malaysia Tahap 3). TVETMARA Jasin merancang diploma EV 3 tahun dari Julai hingga Disember 2026, menunggu kelulusan. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ],
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "demand",
+   "q": "Adakah permintaan untuk kerja ini?",
+   "a": "Malaysia menyasarkan EV sebanyak 15% daripada jualan kenderaan menjelang 2030 (MIDA, 2024), dan jualan EV meningkat daripada 2,631 pada 2022 kepada 10,159 pada 2023. Pada 2023 kerajaan berkata pekerja EV mahir masih kurang. Semua ini tidak menjamin pekerjaan. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "years",
+   "q": "Berapa tahun untuk naik pangkat?",
+   "a": "Tiada bilangan tahun yang rasmi; ia bergantung pada individu dan majikan. Iklan kerja meminta kira-kira 1 tahun untuk penasihat servis, 3 hingga 5 tahun untuk penyelia bengkel, dan 4 tahun ditambah 2 tahun sebagai pengurus untuk pengurus bengkel. Langkah Certified Technician MBOT memerlukan 3 tahun. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "do",
+   "q": "Apakah kerja operator CNC?",
+   "a": "Operator CNC menyediakan dan mengendalikan mesin kawalan komputer yang memotong bahagian logam mengikut saiz pada lukisan. Standard kebangsaan menyenaraikan lapan perkara yang boleh dilakukan oleh orang yang cekap.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "train",
+   "q": "Bagaimana saya belajar kerja ini?",
+   "a": "Contoh kursus: Sijil Teknologi Pembuatan Pemesinan (SFPP03) di ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. Kursus ini membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 27 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Ini hanyalah satu contoh, bukan syor. Semak pengambilan semasa dan syarat kemasukan di laman rasmi sebelum memohon. Standard kemahiran kebangsaan dan jawatan kerja ada dalam panel Kerjaya.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "q": "Apa kata angka rasmi untuk ibu bapa?",
+   "a": "Kebolehpasaran graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024. Seramai 565,756 lepasan SPM dari 2020 hingga 2023 tidak menyambung ke pengajian tinggi (jumlah bagi empat angka tahunan). Pemesinan CNC mempunyai standard kemahiran kebangsaan rasmi dengan laluan berperingkat yang jelas: Tahap 2 pengendalian, Tahap 3 pengendalian CNC, Tahap 4 reka bentuk dan pengaturcaraan, Tahap 5 pengurusan.",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pay",
+   "q": "Berapa gaji kerja ini?",
+   "a": "Tiada angka gaji rasmi untuk operator CNC. Iklan yang mengalu-alukan graduan baharu atau lepasan SPM menunjukkan RM2,000 hingga RM3,000 sebulan. Median DOSM 2025 untuk operator mesin ialah RM2,083. Ini ialah contoh sampel kecil, bukan janji. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pathway",
+   "q": "Apa yang boleh saya jadi nanti?",
+   "a": "Daftar JPK mempunyai tahap CNC 2 hingga 5, sehingga Pembangunan Pengaturcaraan dan Pengurusan. Laman kursus menyenaraikan pekerjaan juruteknik CNC, pengaturcara CNC dan kawalan kualiti. Untuk pendaftaran MBOT: Qualified Technician, kemudian Certified Technician selepas 3 tahun pengalaman. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "time",
+   "q": "Berapa lama latihannya?",
+   "a": "Kursus ADTEC Pasir Gudang mengambil masa 27 bulan (Sijil Kemahiran Malaysia Tahap 3), untuk warganegara Malaysia berumur 17 hingga 35 tahun. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "demand",
+   "q": "Adakah permintaan untuk kerja ini?",
+   "a": "Free Malaysia Today (Disember 2025) berkata NIMP 2030 akan memerlukan jurumesin ketepatan, dan MIDA melaporkan kekurangan tenaga kerja dalam bidang elektronik dan jentera. Tiada ramalan rasmi bilangan jurumesin CNC, dan semua ini tidak menjamin pekerjaan. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "years",
+   "q": "Berapa tahun untuk naik pangkat?",
+   "a": "Tiada bilangan tahun yang rasmi; ia bergantung pada individu dan majikan. Iklan kerja meminta 1 hingga 3 tahun untuk penyedia mesin dan pengaturcara, 3 tahun atau lebih untuk penyelia pengeluaran, dan graduan baharu hingga 2 tahun untuk pemeriksa QC. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "do",
+   "q": "Apakah kerja tukang kayu?",
+   "a": "Tukang kayu membentuk, menyambung, memasang dan menyiapkan kayu untuk membina barangan seperti pintu, tingkap, tangga, lantai dan rangka bumbung.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "train",
+   "q": "Bagaimana saya belajar kerja ini?",
+   "a": "Contoh kursus: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) di ADTEC Kuala Terengganu. Kursus ini membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 18 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Ini hanyalah satu contoh, bukan syor. Semak pengambilan semasa dan syarat kemasukan di laman rasmi sebelum memohon. Unit lain dalam standard itu tidak disemak. Standard kemahiran kebangsaan dan jawatan kerja ada dalam panel Kerjaya.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "q": "Apa kata angka rasmi untuk ibu bapa?",
+   "a": "Kebolehpasaran graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024. Seramai 565,756 lepasan SPM dari 2020 hingga 2023 tidak menyambung ke pengajian tinggi (jumlah bagi empat angka tahunan). Pertukangan kayu dan kerja sambungan kayu mempunyai standard kemahiran kebangsaan rasmi pada Tahap 3, dan standard pengeluaran perabot yang berkaitan pada Tahap 2 hingga 5.",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pay",
+   "q": "Berapa gaji kerja ini?",
+   "a": "Tiada angka gaji rasmi untuk tukang kayu. Satu portal kerja (AJobThing) menunjukkan asas RM1,700 hingga RM3,500 sebulan di Kuala Lumpur dan Selangor, jadi kira-kira RM1,700 ialah panduan terbaik untuk gaji permulaan. Median DOSM 2025 untuk semua pertukangan ialah RM2,173. Contoh sampel kecil, bukan janji. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pathway",
+   "q": "Apa yang boleh saya jadi nanti?",
+   "a": "JPK menyenaraikan Interior Wood Work Carpenter, Senior Carpenter dan Senior Carpenter Supervisor, serta Formwork Carpenter, Formwork Foreman dan Structural Supervisor. CIDB mensijilkan pekerja mahir (SKKP). Tiada sumber rasmi yang membincangkan cara menjadi kontraktor. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "time",
+   "q": "Berapa lama latihannya?",
+   "a": "Kursus ADTEC Kuala Terengganu mengambil masa 18 bulan (Sijil Kemahiran Malaysia Tahap 3), untuk warganegara berumur 17 hingga 35 tahun. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "demand",
+   "q": "Adakah permintaan untuk kerja ini?",
+   "a": "Pelan CAP30 CIDB (2026 hingga 2030) bertujuan mengakreditasi semua pekerja pembinaan, dan akademinya melatih kira-kira 4,000 belia setahun dengan kebolehpasaran kira-kira 85%. Seorang Ahli Parlimen berkata Muar menyumbang 60% eksport perabot. Tiada ramalan rasmi untuk tukang kayu dan tiada jaminan pekerjaan. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "years",
+   "q": "Berapa tahun untuk naik pangkat?",
+   "a": "Tiada bilangan tahun yang rasmi; ia bergantung pada individu dan majikan. Iklan kerja meminta 1 tahun untuk tukang kayu perabot, 3 tahun untuk ketua tukang kayu, dan 5 tahun termasuk 2 tahun menyelia untuk penyelia pengeluaran. Butiran penuh ada dalam panel Kerjaya, di bawah Gaji dan prospek.",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ],
+   "chip": true
+  }
+ ],
+ "chunks": [
+  {
+   "id": "ev-technician:battery",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Pek bateri",
+   "text": "Pek bateri. Menyimpan kuasa. Fungsinya: Ini ialah tangki bahan api EV. Ia menyimpan elektrik yang menggerakkan kereta, dan terletak rendah di bawah lantai. Apa yang dilakukan juruteknik atau pekerja: Juruteknik mendiagnosis kerosakan bateri, memeriksa bateri dan, apabila perlu, menggantikan pek bateri daya tarikan, mengikut manual servis pengeluar. Tempat belajar: Standard kemahiran kebangsaan: Battery Electric Vehicle (BEV) Diagnostic and Rectification, Tahap 3.",
+   "keywords": "EV technician Battery pack juruteknik ev pek bateri kuasa elektrik kereta kenderaan pembaikan servis voltan tinggi simpan kerosakan diagnosis",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:motor",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Motor elektrik dan kotak gear",
+   "text": "Motor elektrik dan kotak gear. Menukar kuasa kepada pergerakan. Fungsinya: Motor menukar elektrik kepada pergerakan dan memacu roda. Apa yang dilakukan juruteknik atau pekerja: Juruteknik menggantikan motor daya tarikan dan menservis transaksel (transaxle), iaitu kotak gear yang menyalurkan kuasa ke roda. Tempat belajar: Unit standard kemahiran kebangsaan: Electric Drive Train System Rectification (160 jam latihan).",
+   "keywords": "EV technician Electric motor and gearbox juruteknik ev motor elektrik kotak gear roda kereta kenderaan pembaikan servis transaksel gerak",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:power-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Elektronik kuasa",
+   "text": "Elektronik kuasa. Mengawal kuasa. Fungsinya: Penyongsang (inverter) mengawal jumlah kuasa yang pergi ke motor. Pengecas terbina dalam menukar elektrik dinding kepada jenis yang boleh disimpan oleh bateri. Apa yang dilakukan juruteknik atau pekerja: Juruteknik menggantikan unit penyongsang dan pengecas terbina dalam (OBC). Tempat belajar: Unit standard kemahiran kebangsaan C02 dan C04 merangkumi penggantian penyongsang dan pengecas terbina dalam. Model ini menunjukkan dua kotak di sini. Kami tidak mendakwa kotak yang mana satu.",
+   "keywords": "EV technician Power electronics juruteknik ev elektronik kuasa penyongsang pengecas bateri motor kereta kenderaan pembaikan servis",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, inverter replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C02, on-board charger replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:charging-port",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Port pengecasan",
+   "text": "Port pengecasan. Tempat anda mencucuk palam. Fungsinya: Ini ialah soket tempat anda mencucuk palam untuk mengecas kereta. Apa yang dilakukan juruteknik atau pekerja: Standard kemahiran kebangsaan termasuk standard berasingan untuk memasang dan menyelenggara stesen pengecasan EV. Tempat belajar: JPK dan MARii membangunkan standard kemahiran EV, termasuk pemasangan dan penyelenggaraan stesen pengecasan.",
+   "keywords": "EV technician Charging port juruteknik ev port pengecasan pengecas cas soket palam stesen kereta kenderaan elektrik pemasangan penyelenggaraan",
+   "sources": [
+    {
+     "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:hv-cables",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Kabel voltan tinggi oren",
+   "text": "Kabel voltan tinggi oren. Membawa kuasa. Fungsinya: Dalam kebanyakan kereta elektrik, kabel oren menandakan pendawaian voltan tinggi. Kabel ini membawa kuasa antara bateri, penyongsang dan motor. Apa yang dilakukan juruteknik atau pekerja: Juruteknik menggantikan kabel voltan tinggi sebagai sebahagian daripada kerja sistem bateri. Tempat belajar: Unit standard kemahiran kebangsaan C02 termasuk penggantian kabel voltan tinggi.",
+   "keywords": "EV technician Orange high-voltage cables juruteknik ev kabel voltan tinggi oren wayar pendawaian kuasa bateri penyongsang motor kereta elektrik keselamatan",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:battery-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "Juruteknik EV: Elektronik bateri",
+   "text": "Elektronik bateri. Membantu mengurus bateri. Fungsinya: Kotak-kotak ini ialah sebahagian daripada elektronik yang disambungkan kepada bateri voltan tinggi. Apa yang dilakukan juruteknik atau pekerja: Standard ini menyenaraikan kerja pada sistem pengurusan bateri, sistem kawalan pra-cas dan penukar DC-DC. Tempat belajar: Unit standard kemahiran kebangsaan C02 (240 jam latihan). Model ini tidak menunjukkan kotak yang mana satu, jadi kad ini kekal umum.",
+   "keywords": "EV technician Battery electronics juruteknik ev elektronik bateri pengurusan sistem voltan tinggi penukar kereta kenderaan elektrik pembaikan",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:career",
+   "trade": "ev-technician",
+   "type": "career",
+   "title": "Juruteknik EV: pekerjaan dan laluan latihan",
+   "text": "Apakah yang dilakukan seorang juruteknik EV? Seorang juruteknik EV memeriksa, mendiagnosis dan membaiki kenderaan elektrik, menggantikan bahagian seperti bateri, motor dan penyongsang dengan mengikut manual pengeluar. Standard kemahiran kebangsaan mempunyai lima unit teras: penyelenggaraan berjadual, pengurusan bateri, penyejukan, sistem pemacu elektrik dan penyeliaan bengkel. Satu contoh di Kuala Lumpur: kampus ADTEC JTM Kuala Lumpur (ILP Kuala Lumpur) menyenaraikan kursus 18 bulan yang membawa kepada Sijil Kemahiran Malaysia Tahap 3. Jawatan yang disenaraikan pada halaman kursus itu: juruteknik servis kenderaan elektrik/hibrid/ringan, penyelia servis dan penasihat servis. Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di halaman rasmi sebelum memohon.",
+   "keywords": "EV technician job career course training study level skill certificate apply entry car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi juruteknik ev pekerjaan kerja laluan kerjaya latihan kursus belajar sijil kemahiran syarat kemasukan mohon bengkel penyelia penasihat servis hibrid",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:parents",
+   "trade": "ev-technician",
+   "type": "parents",
+   "title": "Juruteknik EV: fakta untuk ibu bapa",
+   "text": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia. Kadar pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024. Seramai 565,756 lepasan SPM dari 2020 hingga 2023 tidak melanjutkan pelajaran ke pendidikan tinggi (jumlah empat angka tahunan). Standard kemahiran kebangsaan rasmi untuk kerja EV wujud (diagnostik dan pembaikan EV bateri, pemasangan stesen pengecasan, servis EV dan hibrid).",
+   "keywords": "EV technician parents parent employment jobs graduates TVET SPM ibu bapa mak ayah penjaga pekerjaan kerja graduan tvet spm lepasan peluang kerjaya anak",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:interests",
+   "trade": "ev-technician",
+   "type": "interest",
+   "title": "Juruteknik EV: sesuai untuk siapa",
+   "text": "Anda suka kereta dan teknologi. Juruteknik EV mendiagnosis dan membaiki kenderaan elektrik: bateri, motor dan elektronik yang mengawalnya.",
+   "keywords": "EV technician interest interests like suit suits car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi minat suka sesuai kereta kenderaan elektrik bateri motor enjin pengecas teknologi baiki bengkel hijau juruteknik",
+   "sources": []
+  },
+  {
+   "id": "ev-technician:outlook-pay",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "Juruteknik EV: gaji dan pendapatan",
+   "text": "Gaji: demo ini tiada angka gaji rasmi untuk juruteknik EV. DOSM tidak menerbitkannya. Sebagai panduan kasar sahaja, angka DOSM 2025 untuk kumpulan luas pekerja kraf dan pekerjaan berkaitan (semua kerja kraf di Malaysia, bukan khusus EV) ialah median RM2,173 sebulan dan purata RM2,619. Median 2025 bagi semua pekerja ialah RM2,940. Kumpulan DOSM yang berasingan bernama juruteknik mempunyai median RM3,852 dan purata RM4,256. Peringkat permulaan, daripada iklan kerja dan portal kerja (bukan rasmi): iklan juruteknik junior di Indeed Malaysia menunjukkan RM1,900 hingga RM2,300 sebulan di Kuching dan RM1,700 hingga RM2,200 di Kuantan, dan satu iklan juruteknik EV atau automotif untuk kereta baharu di Kuala Lumpur menunjukkan RM2,000 hingga RM3,500. Satu iklan Maukerja untuk juruteknik automotif junior yang mengalu-alukan graduan baharu menunjukkan RM1,700 hingga RM4,500 serta kerja lebih masa, iaitu julat yang sangat luas. Jobstreet menunjukkan RM2,800 hingga RM4,000 sebulan bagi kerja juruteknik di sebuah syarikat EV, dipurata daripada iklan lepasnya. Ini ialah angka iklan kerja dan portal kerja daripada sebilangan kecil halaman, bukan statistik rasmi, dan iklan berubah. Gaji bergantung pada majikan, tempat dan pengalaman, dan tiada apa di sini merupakan janji gaji.",
+   "keywords": "EV technician gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean gaji upah pendapatan bayaran berapa ringgit sebulan permulaan pengalaman median purata juruteknik elektrik kereta lebih masa elaun",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean gaji upah pendapatan bayaran berapa ringgit sebulan bergaji dibayar pendapatan elaun",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-pathway",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "Juruteknik EV: peranan masa depan dan cara naik pangkat",
+   "text": "Peranan masa depan dan cara naik pangkat: halaman kursus menyenaraikan jawatan juruteknik servis kenderaan elektrik, hibrid atau ringan, penyelia servis dan penasihat servis. Pendaftaran dengan MBOT, Lembaga Teknologis Malaysia: seorang Qualified Technician (juruteknik bertauliah) memerlukan kelayakan dari MQF Tahap 3 hingga Diploma Lanjutan pada MQF Tahap 5; seorang Certified Technician (juruteknik perakuan) kemudian memerlukan sekurang-kurangnya 3 tahun pengalaman kerja dalam bidang teknologi berkaitan serta penilaian. Seseorang yang mempunyai ijazah sarjana muda boleh mendaftar sebagai Graduate Technologist (teknologis graduan). Demo ini tiada sumber rasmi untuk langkah kenaikan pangkat yang tepat, seperti bilangan tahun untuk menjadi pengurus bengkel atau membuka bengkel sendiri.",
+   "keywords": "EV technician kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become peranan masa depan naik pangkat peluang kerjaya laluan kenaikan jawatan penyelia pengurus bengkel sendiri perniagaan diploma ijazah teknologis pendaftaran menjadi apa",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become kerjaya masa depan peluang naik pangkat peranan laluan kenaikan jawatan penyelia pengurus bengkel sendiri perniagaan diploma ijazah teknologis pendaftaran menjadi apa",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-time",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "Juruteknik EV: berapa lama latihan",
+   "text": "Berapa lama: kursus contoh di ADTEC JTM Kuala Lumpur (STEH03) mengambil masa 18 bulan dan membawa kepada Sijil Kemahiran Malaysia Tahap 3. Laluan berbeza: TVETMARA Jasin merancang diploma 3 tahun dalam teknologi kejuruteraan automotif komersial (kenderaan elektrik), dengan 6 bulan latihan industri. Pengambilan pertamanya dirancang pada Julai hingga Disember 2026 dengan 20 pelajar, menunggu kelulusan MQA (RTM Berita, 18 Jun 2026). Semak halaman rasmi untuk pengambilan semasa.",
+   "keywords": "EV technician tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length tempoh berapa lama bulan tahun masa latihan belajar diploma kursus pengambilan sijil kemahiran",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length tempoh berapa lama bulan tahun masa latihan belajar diploma kursus pengajian",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-demand",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "Juruteknik EV: permintaan dan prospek kerja",
+   "text": "Permintaan: sasaran Malaysia ialah kenderaan elektrik mencapai 15% daripada jumlah volum industri menjelang 2030 dan 80% menjelang 2050, dan 10,000 titik pengecasan awam menjelang 2025 (MIDA, 29 April 2024; halaman yang sama memetik sasaran lain iaitu 20% menjelang 2030, jadi sasaran tidak seragam). Persatuan Automotif Malaysia melaporkan 10,159 EV dijual pada 2023, meningkat daripada 2,631 pada 2022 (MIDA, Disember 2024). Pada November 2023 menteri perdagangan dan industri berkata kekurangan pekerja mahir EV mesti ditangani. Laporan yang sama menyatakan hanya seorang di peringkat kebangsaan yang layak memasang dan menyelenggara stesen pengecasan EV, menurut jawapan bertulis Menteri Sumber Manusia pada Oktober 2023. Tiada satu pun daripada ini menjamin pekerjaan.",
+   "keywords": "EV technician permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it permintaan peluang pekerjaan kerja pasaran masa depan prospek kekurangan pekerja mahir pertumbuhan diperlukan ambil bekerja berbaloi jaminan",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it permintaan peluang pekerjaan kerja pasaran masa depan prospek kekurangan pertumbuhan diperlukan berbaloi jaminan kerjaya",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-years",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "Juruteknik EV: berapa tahun untuk naik pangkat",
+   "text": "Berapa tahun untuk naik pangkat: Tiada angka tahun yang rasmi: ia bergantung pada individu, majikan, tempat kerja dan kemahiran yang ditunjukkan. Angka di bawah ialah pengalaman minimum yang ditulis majikan Malaysia dalam iklan kerja, iaitu sampel kecil, jadi anggaplah sebagai contoh sahaja. Iklan meminta kira-kira 1 tahun pengalaman khidmat pelanggan (diutamakan) untuk penasihat servis di pengedar, 3 hingga 5 tahun untuk penyelia bengkel, dan 4 tahun operasi bengkel serta 2 tahun sebagai pengurus bengkel untuk jawatan pengurus bengkel. Untuk pendaftaran MBOT, seorang Certified Technician memerlukan sekurang-kurangnya 3 tahun pengalaman kerja.",
+   "keywords": "EV technician how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor berapa tahun lama naik pangkat kenaikan pengalaman diperlukan syarat penyelia kanan pengurus bengkel penasihat servis kerjaya",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor berapa tahun lama naik pangkat kenaikan pengalaman diperlukan syarat penyelia kanan kerjaya",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:spindle",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Gelendong dan motor",
+   "text": "Gelendong dan motor. Memutarkan alat pemotong. Fungsinya: Motor di atas memutarkan gelendong. Gelendong memegang alat pemotong dan memutarkannya dengan sangat laju supaya boleh memotong logam. Apa yang dilakukan juruteknik atau pekerja: Dalam pusat mesin CNC, alat pemotong berputar dan bahan kerja kekal diapit di tempatnya. Juruteknik menyediakan alat pemotong dan aksesori sebelum kerja dimulakan. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+   "keywords": "CNC operator Spindle and motor operator cnc gelendong motor alat pemotong mesin logam putar potong bahan kerja pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-changer",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Penukar alat automatik",
+   "text": "Penukar alat automatik. Menukar alat pemotong. Fungsinya: Magazin bulat memegang banyak alat. Mesin memilih alat yang diperlukan untuk setiap langkah, jadi satu mesin boleh menggerudi, memotong dan membentuk tanpa berhenti. Apa yang dilakukan juruteknik atau pekerja: Standard ini menerangkan pusat mesin sebagai mempunyai penukar alat automatik. Juruteknik menyediakan alat pemotong dan aksesori. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+   "keywords": "CNC operator Automatic tool changer operator cnc penukar alat automatik magazin mesin logam gerudi potong bentuk pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-holder",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Pemegang alat",
+   "text": "Pemegang alat. Mencengkam satu alat pemotong. Fungsinya: Pemegang alat mencengkam alat pemotong supaya duduk lurus dan ketat dalam gelendong. Apa yang dilakukan juruteknik atau pekerja: Menyediakan alat pemotong dan aksesori ialah satu daripada lapan perkara yang dinyatakan oleh standard bahawa seseorang yang cekap mesti mampu lakukan. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan). Standard ini tidak menyebut pemegang alat, jadi kad ini kekal umum.",
+   "keywords": "CNC operator Tool holder operator cnc pemegang alat pemotong gelendong mesin logam cengkam pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:vise",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Ragum",
+   "text": "Ragum. Memegang logam supaya tidak bergerak. Fungsinya: Ragum ialah pengapit kuat yang memegang kepingan logam di tempatnya semasa alat memotongnya. Apa yang dilakukan juruteknik atau pekerja: Juruteknik menyediakan bahan kerja pada mesin. Standard ini menerangkan meja yang mengapit bahan kerja di tempatnya. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+   "keywords": "CNC operator Vise operator cnc ragum pengapit logam bahan kerja meja mesin pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:work-table",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Meja, rel dan skru bebola",
+   "text": "Meja, rel dan skru bebola. Menggerakkan bahan kerja dengan tepat. Fungsinya: Meja membawa ragum dan logam. Rel memandunya dan skru bebola menggerakkannya sebanyak jumlah yang sangat kecil dan tepat. Apa yang dilakukan juruteknik atau pekerja: Juruteknik menyediakan bahan kerja, menjalankan mesin dan memeriksa produk siap berdasarkan lukisan. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan). Standard ini tidak menyebut rel atau skru bebola, jadi kad ini kekal umum.",
+   "keywords": "CNC operator Table, rails and ball screw operator cnc meja rel skru bebola ragum logam bahan kerja tepat lukisan mesin pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:control-panel",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Panel kawalan",
+   "text": "Panel kawalan. Tempat operator mengambil alih kawalan. Fungsinya: Skrin dan butang ialah cara operator memuatkan atur cara, memulakan mesin dan menghentikannya. Butang merah yang besar ialah butang henti kecemasan. Apa yang dilakukan juruteknik atau pekerja: Juruteknik mendapatkan semula atur cara CNC dan menjalankan operasi pusat mesin. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan).",
+   "keywords": "CNC operator Control panel operator cnc panel kawalan skrin butang atur cara program komputer henti kecemasan mesin pemesinan kilang keselamatan",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:coolant",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Muncung penyejuk",
+   "text": "Muncung penyejuk. Memastikan potongan sejuk. Fungsinya: Paip biru yang boleh dibengkokkan mengarahkan cecair penyejuk ke alat pemotong. Ia menyejukkan alat dan membasuh serpihan logam. Apa yang dilakukan juruteknik atau pekerja: Standard ini menyenaraikan penyelenggaraan mesin harian sebagai sebahagian daripada kerja. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan). Standard ini tidak menyebut muncung penyejuk, jadi kad ini kekal umum.",
+   "keywords": "CNC operator Coolant nozzles operator cnc muncung penyejuk cecair sejuk paip serpihan logam penyelenggaraan mesin pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:chip-conveyor",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "Operator CNC: Penghantar serpihan",
+   "text": "Penghantar serpihan. Membawa serpihan logam keluar. Fungsinya: Pemotongan menghasilkan banyak serpihan logam yang kecil. Penghantar membawanya keluar dari mesin supaya tidak bertimbun. Apa yang dilakukan juruteknik atau pekerja: Standard ini menyenaraikan kebersihan harian pusat mesin sebagai sebahagian daripada kerja. Tempat belajar: Unit standard kemahiran kebangsaan: CNC Machine Centre Operation (340 jam latihan). Standard ini tidak menyebut penghantar serpihan, jadi kad ini kekal umum.",
+   "keywords": "CNC operator Chip conveyor operator cnc penghantar serpihan logam konveyor kebersihan mesin pemesinan kilang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:career",
+   "trade": "cnc-operator",
+   "type": "career",
+   "title": "Operator CNC: pekerjaan dan laluan latihan",
+   "text": "Apakah yang dilakukan seorang operator CNC? Seorang operator CNC menyediakan dan menjalankan mesin kawalan komputer yang memotong bahagian logam mengikut saiz pada lukisan. Standard kebangsaan menyenaraikan lapan perkara yang boleh dilakukan oleh orang yang cekap. Penyelenggaraan mesin harian, membaca lukisan teknikal, menyediakan alat pemotong, menyediakan bahan kerja. Mendapatkan semula atur cara CNC, menjalankan mesin, memeriksa produk siap dan kebersihan harian. Standard kebangsaan \"CNC Machining Operation\" (C259-006-3:2020) ialah Tahap 3. Daftar yang sama menyenaraikan Machining Operation Tahap 2, Machining Design and Programming Development Tahap 4, dan Machining Design and Programming Management Tahap 5. Satu contoh kursus: Sijil Teknologi Pembuatan Pemesinan (SFPP03) di ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. Ia membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 27 bulan. Kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Jawatan yang disenaraikan pada halaman kursus itu termasuk juruteknik CNC dan pemesinan, pengatur cara CNC, kawalan kualiti dan penyelenggaraan mesin. Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di halaman rasmi sebelum memohon.",
+   "keywords": "CNC operator job career course training study level skill certificate apply entry machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat operator cnc pekerjaan kerja laluan kerjaya latihan kursus belajar sijil kemahiran syarat kemasukan mohon mesin logam kilang pemesinan lukisan pengatur cara",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:parents",
+   "trade": "cnc-operator",
+   "type": "parents",
+   "title": "Operator CNC: fakta untuk ibu bapa",
+   "text": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia. Kadar pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT mencatat 96.5% pada 2024. Seramai 565,756 lepasan SPM dari 2020 hingga 2023 tidak melanjutkan pelajaran ke pendidikan tinggi (jumlah empat angka tahunan). Pemesinan CNC mempunyai standard kemahiran kebangsaan rasmi dengan laluan langkah demi langkah yang jelas: operasi Tahap 2, operasi CNC Tahap 3, reka bentuk dan pengaturcaraan Tahap 4, pengurusan Tahap 5.",
+   "keywords": "CNC operator parents parent employment jobs graduates TVET SPM ibu bapa mak ayah penjaga pekerjaan kerja graduan tvet spm lepasan peluang kerjaya anak",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:interests",
+   "trade": "cnc-operator",
+   "type": "interest",
+   "title": "Operator CNC: sesuai untuk siapa",
+   "text": "Anda suka mesin dan ketepatan. Operator CNC menyediakan dan menjalankan mesin kawalan komputer yang memotong bahagian logam mengikut saiz yang tepat.",
+   "keywords": "CNC operator interest interests like suit suits machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat minat suka sesuai mesin komputer logam kilang pemesinan kejuruteraan tepat ketepatan lukisan operator cnc pengaturcaraan",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-pay",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "Operator CNC: gaji dan upah",
+   "text": "Gaji: demo ini tiada angka gaji rasmi untuk operator CNC. DOSM tidak menerbitkannya. Sebagai panduan kasar sahaja, angka DOSM 2025 ialah: operator loji dan mesin serta pemasang, median RM2,083 sebulan dan purata RM2,488; pekerja kemahiran dan pekerja berkaitan, median RM2,173 dan purata RM2,619. Ini kumpulan yang luas, bukan khusus untuk CNC. Median 2025 bagi semua pekerja ialah RM2,940. Kumpulan DOSM yang dipanggil juruteknik mempunyai median RM3,852 dan purata RM4,256. Peringkat permulaan, daripada iklan kerja dan portal kerja (bukan rasmi): dua iklan operator CNC yang mengalu-alukan graduan baharu atau lepasan SPM, satu di Kuala Lumpur dan satu di Pasir Gudang, mengiklankan RM2,000 hingga RM3,000 sebulan. Iklan yang meminta pengalaman 2 tahun atau lebih mengiklankan julat yang lebih luas, iaitu RM2,000 hingga RM4,000 dan RM2,500 hingga RM5,000. Jobstreet menunjukkan anggaran industri RM2,500 hingga RM3,500 bagi seorang tukang mesin pengilangan CNC di sebuah majikan. Ini ialah angka iklan kerja dan portal kerja daripada sebilangan kecil halaman, bukan statistik rasmi, dan iklan sentiasa berubah. Gaji bergantung pada majikan, tempat dan pengalaman, dan tiada apa-apa di sini yang menjadi janji gaji.",
+   "keywords": "CNC operator gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean upah operator bayaran bulanan berapa duit pendapatan permulaan pengalaman purata kilang",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean upah bayaran bulanan berapa duit permulaan pengalaman purata",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-pathway",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "Operator CNC: peranan masa depan dan cara naik pangkat",
+   "text": "Peranan masa depan dan cara naik pangkat: daftar JPK menyenaraikan pemesinan CNC pada beberapa tahap: Tahap 2 Machining Operation, Tahap 3 CNC Machining Operation, Tahap 4 Machining Design and Programming Development, dan Tahap 5 Machining Design and Programming Management. Halaman kursus contoh menyenaraikan jawatan termasuk juruteknik CNC dan pemesinan, pengaturcara CNC, kawalan kualiti dan penyelenggaraan mesin. Pendaftaran dengan MBOT, Lembaga Teknologis Malaysia (Malaysian Board of Technologists): seorang Juruteknik Bertauliah (Qualified Technician) memerlukan kelayakan daripada MQF Tahap 3 hingga Diploma Lanjutan pada MQF Tahap 5; seorang Juruteknik Disahkan (Certified Technician) kemudian memerlukan sekurang-kurangnya 3 tahun pengalaman bekerja dalam bidang teknologi berkaitan serta satu penilaian; pemegang ijazah sarjana muda boleh mendaftar sebagai Teknologis Graduan (Graduate Technologist). Demo ini tiada sumber rasmi tentang berapa tahun yang diambil bagi setiap langkah di kilang.",
+   "keywords": "CNC operator kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become laluan kerjaya peranan penyelia pengaturcara juruteknik tahap ijazah pendaftaran menjadi apa boleh jadi",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become laluan peranan penyelia pengaturcara juruteknik tahap ijazah pendaftaran menjadi",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-time",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "Operator CNC: berapa lama latihan diambil",
+   "text": "Berapa lama: kursus contoh Sijil Teknologi Pembuatan Pemesinan (SFPP03) di ADTEC JTM Pasir Gudang di Johor mengambil masa 27 bulan dan membawa kepada Sijil Kemahiran Malaysia Tahap 3. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Semak laman rasmi untuk pengambilan semasa.",
+   "keywords": "CNC operator tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length latihan kursus belajar masa sijil lama mana tempoh latihan",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length latihan kursus belajar masa sijil",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-demand",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "Operator CNC: permintaan kerja dan prospek",
+   "text": "Permintaan: laporan Free Malaysia Today (31 Disember 2025) menyatakan Pelan Induk Perindustrian Baharu 2030 Malaysia (National Industrial Master Plan 2030) akan memerlukan tukang mesin ketepatan, bersama juruteknik robotik dan pakar semikonduktor, dan RM7.9 bilion diperuntukkan kepada TVET dalam Bajet 2026. MIDA (31 Julai 2025) menyatakan bengkel tentang bakat untuk industri elektrik dan elektronik serta industri jentera dan peralatan membincangkan kekurangan tenaga kerja, dan ia memaparkan profil sebuah firma kejuruteraan ketepatan di Pulau Pinang yang mengkhusus dalam pemesinan CNC. Senarai 66 pekerjaan kritikal TalentCorp 2024/2025 meletakkan operator loji dan mesin sebagai permintaan tinggi di Wilayah Utara dan operator mesin di Wilayah Selatan; ia tidak menamakan tukang mesin CNC sebagai satu pekerjaan. Demo ini tiada ramalan rasmi bilangan pekerja untuk tukang mesin CNC, dan tiada satu pun daripada ini menjamin pekerjaan.",
+   "keywords": "CNC operator permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it kerja peluang kerja prospek masa depan kekurangan pekerja kilang industri berbaloi jaminan ada kerja",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it kerja prospek masa depan kekurangan pekerja kilang berbaloi jaminan",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-years",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "Operator CNC: berapa tahun untuk naik pangkat",
+   "text": "Berapa tahun untuk naik pangkat: Tiada nombor tahun yang rasmi: ia bergantung pada individu, majikan, tempat kerja dan kemahiran yang ditunjukkan. Angka di bawah ialah pengalaman minimum yang ditulis majikan Malaysia dalam iklan kerja, satu sampel kecil, jadi anggaplah ia sebagai contoh sahaja. Iklan penyedia mesin CNC (CNC setter) meminta 1 hingga 2 tahun sehingga 3 tahun pengalaman. Iklan pengaturcara CNC meminta 1 tahun (diutamakan) sehingga 3 tahun, atau tahap SPM. Iklan penyelia pengeluaran untuk pemesinan CNC meminta 3 tahun atau lebih. Iklan pemeriksa QC meminta graduan baharu sehingga 1 hingga 2 tahun. Bagi pendaftaran MBOT, seorang Juruteknik Disahkan memerlukan sekurang-kurangnya 3 tahun pengalaman bekerja.",
+   "keywords": "CNC operator how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector berapa tahun naik pangkat penyelia kanan syarat pengalaman pemeriksa pengaturcara kenaikan pangkat",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector berapa tahun naik pangkat penyelia kanan syarat pemeriksa pengaturcara",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:jack-plane",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Ketam kasar (jack plane)",
+   "text": "Ketam kasar (jack plane). Melicinkan dan membentuk kayu. Fungsinya: Ketam mengikis kulit kayu yang nipis daripada papan. Tukang kayu menggunakannya untuk menjadikan kayu rata, licin dan setebal yang betul. Apa yang dilakukan juruteknik atau pekerja: Kerja kemasan kayu ialah unit teras standard kebangsaan. Ia merangkumi kerja hiasan, kerja kemasan dan kerja pemulihan, yang dilakukan dengan memilih dan menggunakan alat serta peralatan. Tempat belajar: Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C06, Timber Finish Works (120 jam latihan). Standard itu tidak menamakan ketam, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Jack plane ketam kasar ketam kayu tukang kayu licin rata papan alat pertukangan kayu melicinkan",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:chisels",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Pahat",
+   "text": "Pahat. Memotong tanggam dan membersihkannya. Fungsinya: Pahat memotong sedikit kayu. Tukang kayu menggunakan pahat untuk membentuk tanggam supaya dua keping kayu padan dengan ketat. Apa yang dilakukan juruteknik atau pekerja: Keterangan kursus Sijil Teknologi Binaan Berasaskan Kayu menyenaraikan pembuatan tanggam sebagai sebahagian daripada latihan. Tempat belajar: Kursus contoh: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3). Halaman kursus itu tidak menamakan pahat, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Chisels pahat tanggam tukang kayu alat pertukangan kayu memahat potong kayu",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:back-saw",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Gergaji belakang",
+   "text": "Gergaji belakang. Membuat potongan yang lurus dan kemas. Fungsinya: Gergaji belakang mempunyai jalur logam yang keras di sepanjang tepi atasnya supaya ia memotong dengan lurus. Tukang kayu menggunakannya untuk potongan halus pada tanggam. Apa yang dilakukan juruteknik atau pekerja: Keterangan kursus menyenaraikan pembuatan tanggam serta pembinaan rangka kayu, lantai dan pintu sebagai sebahagian daripada latihan. Tempat belajar: Kursus contoh: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3). Halaman kursus itu tidak menamakan gergaji, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Back saw gergaji belakang gergaji tukang kayu alat pertukangan kayu potong lurus tanggam menggergaji",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:mallet",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Tukul kayu",
+   "text": "Tukul kayu. Mengetuk tanpa merosakkan. Fungsinya: Tukul kayu ialah tukul yang lembut. Tukang kayu mengetuk pahat dengannya dan mengetuk tanggam supaya bercantum tanpa menghancurkan kayu. Apa yang dilakukan juruteknik atau pekerja: Keterangan kursus menyenaraikan pembuatan tanggam sebagai sebahagian daripada latihan. Tempat belajar: Kursus contoh: SCBK03 di ADTEC Kuala Terengganu (18 bulan, Sijil Kemahiran Malaysia Tahap 3). Halaman kursus itu tidak menamakan tukul, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Wooden mallet tukul kayu tukul tukang kayu alat pertukangan kayu ketuk tanggam pahat",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bar-clamp",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Pengapit bar",
+   "text": "Pengapit bar. Memegang kepingan bersama. Fungsinya: Pengapit menekan kepingan kayu bersama sementara gam kering atau semasa kayu dipotong dan dipasang. Apa yang dilakukan juruteknik atau pekerja: Standard kebangsaan merangkumi kerja pemasangan kayu, seperti memasang pintu, tingkap dan tangga, yang memerlukan bahagian dipegang dan dipasang dengan tepat. Tempat belajar: Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan). Standard itu tidak menamakan pengapit, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Bar clamp pengapit bar pengapit klem tukang kayu alat pertukangan kayu gam pasang pegang",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:try-square",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Penyiku (try square)",
+   "text": "Penyiku (try square). Menyemak sama ada sudut betul-betul siku. Fungsinya: Penyiku mempunyai dua tepi yang tepat membentuk sudut tegak. Tukang kayu menggunakannya untuk menanda garisan dan menyemak bahawa sudut adalah siku. Apa yang dilakukan juruteknik atau pekerja: Standard itu menyatakan kerja pemasangan kayu bagi pintu dan tingkap memerlukan kemahiran dalam pengukuran yang tepat. Tempat belajar: Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan). Standard itu tidak menamakan penyiku, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Try square penyiku siku tukang kayu alat pertukangan kayu ukur tanda garisan sudut tepat",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:marking-gauge",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Tolok penanda",
+   "text": "Tolok penanda. Menggores garisan pada jarak yang ditetapkan. Fungsinya: Tolok penanda menggores garisan di sepanjang papan pada jarak yang tepat dari tepi, supaya setiap potongan bermula daripada panduan yang sama. Apa yang dilakukan juruteknik atau pekerja: Standard itu menyatakan kerja pemasangan kayu memerlukan kemahiran dalam pengukuran yang tepat. Tempat belajar: Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3. Unit C05, Timber Installation Works (90 jam latihan). Standard itu tidak menamakan tolok penanda, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Marking gauge tolok penanda tolok tukang kayu alat pertukangan kayu tanda garisan ukur jarak tepat",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bench-vise",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Tukang Kayu: Ragum meja",
+   "text": "Ragum meja. Memegang kayu supaya tidak bergerak. Fungsinya: Ragum mencengkam papan dengan kuat supaya kedua-dua tangan tukang kayu bebas untuk menggergaji, mengetam atau memahatnya. Apa yang dilakukan juruteknik atau pekerja: Pertukangan kayu merangkumi pemasangan pintu, tingkap dan tangga, serta kemasan kerja kayu. Tempat belajar: Standard kemahiran kebangsaan: Timber Carpentry and Joinery, Tahap 3 (unit C05 dan C06 disahkan). Standard itu tidak menamakan ragum, jadi kad ini kekal umum.",
+   "keywords": "Carpenter Bench vise ragum meja ragum tukang kayu alat pertukangan kayu pegang cengkam kayu bengkel",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:career",
+   "trade": "carpenter-bench",
+   "type": "career",
+   "title": "Tukang Kayu: kerja dan laluan latihan",
+   "text": "Apakah yang dilakukan oleh seorang tukang kayu? Seorang tukang kayu membentuk, menyambung, memasang dan mengemas kayu untuk membina sesuatu seperti pintu, tingkap, tangga, lantai dan rangka bumbung. Standard kebangsaan \"Timber Carpentry and Joinery\" (BC-035-3:2016) berada pada Tahap 3. Daftar yang sama menyenaraikan standard perabot Tahap 3 (Furniture Production Operation, RB-050-3:2012). Dua unitnya telah disahkan: Timber Installation Works (pintu, tingkap dan tangga kayu, 90 jam latihan) dan Timber Finish Works (kerja hiasan, kemasan dan pemulihan, 120 jam latihan). Satu kursus contoh: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) di ADTEC Kuala Terengganu. Ia membawa kepada Sijil Kemahiran Malaysia Tahap 3 dan mengambil masa 18 bulan. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Halaman kursus menyenaraikan mesin kerja kayu, pembuatan tanggam, dan pembinaan rangka bumbung kayu, lantai, bingkai pintu dan dinding. Laluan kerjayanya termasuk pembina bangunan berasaskan kayu, dan pembuat hiasan atau perabot. Ini hanyalah satu contoh, bukan sokongan. Semak pengambilan semasa dan syarat kemasukan di laman rasmi sebelum memohon. Unit-unit lain dalam standard itu tidak disemak.",
+   "keywords": "Carpenter job career course training study level skill certificate apply entry wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan kerja kerjaya kursus latihan belajar tahap sijil mohon syarat kemasukan rumah alat tangan reka bentuk buatan tangan laluan kerjaya",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:parents",
+   "trade": "carpenter-bench",
+   "type": "parents",
+   "title": "Tukang Kayu: fakta untuk ibu bapa",
+   "text": "Inilah yang dinyatakan oleh angka rasmi tentang latihan kemahiran di Malaysia. Pekerjaan graduan TVET melebihi 95% dalam kebanyakan bidang. Graduan ICT berada pada 96.5% pada 2024. 565,756 lepasan SPM dari 2020 hingga 2023 tidak melanjutkan pelajaran ke pendidikan tinggi (jumlah empat angka tahunan). Pertukangan kayu mempunyai standard kemahiran kebangsaan rasmi pada Tahap 3, dan standard pengeluaran perabot yang berkaitan pada Tahap 2 hingga 5.",
+   "keywords": "Carpenter parents parent employment jobs graduates TVET SPM ibu bapa mak ayah ibu ayah penjaga pekerjaan kerja graduan lepasan SPM kemahiran masa depan anak",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:interests",
+   "trade": "carpenter-bench",
+   "type": "interest",
+   "title": "Tukang Kayu: sesuai untuk siapa",
+   "text": "Anda suka bekerja dengan kayu dan tangan anda. Tukang kayu membentuk, menyambung, memasang dan mengemas kayu untuk membina pintu, tingkap, tangga, lantai dan rangka bumbung.",
+   "keywords": "Carpenter interest interests like suit suits wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan minat suka sesuai kerja tangan buatan tangan alat tangan reka bentuk luar",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-pay",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Tukang Kayu: gaji dan upah",
+   "text": "Gaji: demo ini tiada angka gaji rasmi untuk tukang kayu. DOSM tidak menerbitkannya: datanya hanya mempunyai kumpulan yang luas. Sebagai panduan kasar sahaja, angka DOSM 2025 bagi pekerja kemahiran dan pekerja berkaitan (semua kemahiran vokasional, bukan tukang kayu sahaja) ialah median RM2,173 sebulan dan purata RM2,619, bagi kira-kira 723,900 pekerja. Median 2025 bagi semua pekerja ialah RM2,940. Daripada portal kerja (bukan rasmi): alat gaji AJobThing menunjukkan garis dasar tukang kayu RM1,700 hingga RM3,500 sebulan dengan purata RM2,500 di Kuala Lumpur dan Selangor, dan garis dasar RM1,700 hingga RM2,500 dengan purata RM2,000 di Perak, yang diterangkan sebagai jumlah pendapatan bulanan. Ia tidak memberi angka peringkat permulaan yang berasingan, jadi hujung bawah kira-kira RM1,700 ialah panduan terdekat untuk gaji permulaan. Ini ialah angka iklan kerja dan portal kerja daripada sebilangan kecil halaman, bukan statistik rasmi, dan iklan sentiasa berubah. Gaji bergantung pada majikan, tempat, kerja lebih masa dan pengalaman, dan tiada apa-apa di sini yang menjadi janji gaji.",
+   "keywords": "Carpenter gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean upah tukang kayu bayaran bulanan berapa duit pendapatan permulaan pengalaman purata kerja lebih masa",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean upah bayaran bulanan berapa duit permulaan pengalaman purata",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-pathway",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Tukang Kayu: peranan masa depan dan cara naik pangkat",
+   "text": "Peranan masa depan dan cara naik pangkat: Daftar Standard JPK bertarikh 19 Mei 2026 menyenaraikan Timber Carpentry and Joinery (BC-035-3:2016) pada Tahap 3 (halaman 79). Dalam bidang pertukangan kayu yang lain, ia menyenaraikan tangga jawatan: Interior Wood Work Carpenter, kemudian Senior Carpenter, kemudian Senior Carpenter Supervisor (RB-051 tahap 1 hingga 3, halaman 81); dan Formwork Carpenter, kemudian Formwork Foreman, kemudian Structural Supervisor (BC-010 tahap 1 hingga 3, halaman 190). Ia juga menyenaraikan Wood Machinist (A-021-3, halaman 81). Halaman kursus contoh menyenaraikan laluan kerjaya seperti pembina bangunan berasaskan kayu, dan pembuat hiasan atau perabot. CIDB, lembaga pembinaan, menyatakan pekerja binaan mahir mesti diakreditasi dan disijilkan, dan peserta latihan menerima Sijil Kecekapan Kemahiran Pembinaan (SKKP) di Akademi Binaan Malaysia; program belia mereka adalah untuk umur 17 hingga 35 tahun. Demo ini tiada sumber rasmi tentang berapa tahun yang diambil bagi setiap langkah, atau tentang menjadi kontraktor atau menjalankan perniagaan sendiri.",
+   "keywords": "Carpenter kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp laluan kerjaya peranan penyelia kontraktor perniagaan sendiri pembuat perabot menjadi apa boleh jadi",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp laluan peranan penyelia kontraktor perniagaan sendiri pembuat perabot menjadi",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-time",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Tukang Kayu: berapa lama latihan diambil",
+   "text": "Berapa lama: kursus contoh Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) di ADTEC Kuala Terengganu mengambil masa 18 bulan dan membawa kepada Sijil Kemahiran Malaysia Tahap 3. Syarat kemasukan: warganegara Malaysia berumur 17 hingga 35 tahun. Semak laman rasmi untuk pengambilan semasa.",
+   "keywords": "Carpenter tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length latihan kursus belajar masa sijil lama mana tempoh latihan tukang kayu",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length latihan kursus belajar masa sijil",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-demand",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Tukang Kayu: permintaan kerja dan prospek",
+   "text": "Permintaan: pelan lembaga pembinaan CIDB untuk 2026 hingga 2030, yang dipanggil CAP30, bertujuan supaya semua pekerja binaan diakreditasi dan kurang bergantung pada buruh asing dengan meningkatkan kemahiran penduduk tempatan (The Star, 25 Februari 2026). Bernama (29 Ogos 2026) melaporkan bahawa Akademi Binaan Malaysia CIDB melatih kira-kira 4,000 graduan belia setahun dengan kira-kira 85% kebolehpasaran. Dalam sektor perabot, seorang Ahli Parlimen berkata bandar Muar menyumbang 60% eksport perabot, bernilai lebih RM11 bilion setahun, dan majikan sukar mencari pekerja tempatan (The Vibes, 5 Ogos 2025). Demo ini tiada ramalan rasmi bilangan pekerja untuk tukang kayu, dan tiada satu pun daripada ini menjamin pekerjaan.",
+   "keywords": "Carpenter permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it kerja peluang kerja prospek masa depan kekurangan pekerja pembinaan perabot berbaloi jaminan ada kerja tukang kayu",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it kerja prospek masa depan kekurangan pekerja pembinaan perabot berbaloi jaminan",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-years",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Tukang Kayu: berapa tahun untuk naik pangkat",
+   "text": "Berapa tahun untuk naik pangkat: Tiada nombor tahun yang rasmi: ia bergantung pada individu, majikan, tempat kerja dan kemahiran yang ditunjukkan. Angka di bawah ialah pengalaman minimum yang ditulis majikan Malaysia dalam iklan kerja, satu sampel kecil, jadi anggaplah ia sebagai contoh sahaja. Satu iklan tukang kayu di sebuah syarikat perabot meminta 1 tahun pengalaman dalam industri perabot. Satu iklan ketua tukang kayu meminta 3 tahun dalam pertukangan kayu, kerja kayu, pembuatan kabinet atau pembuatan perabot. Satu iklan penyelia pengeluaran di sebuah pengilang meminta 5 tahun dalam pembuatan, termasuk sekurang-kurangnya 2 tahun menyelia.",
+   "keywords": "Carpenter how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead berapa tahun naik pangkat penyelia kanan syarat pengalaman ketua tukang kayu kenaikan pangkat",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead berapa tahun naik pangkat penyelia kanan syarat ketua",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ]
+  },
+  {
+   "id": "demo:outlook-gaps",
+   "trade": "all",
+   "type": "outlook",
+   "title": "Apa yang demo ini tidak tahu tentang gaji dan pekerjaan",
+   "text": "Sumber demo ini tidak memberi gaji rasmi untuk juruteknik EV, operator CNC atau tukang kayu secara khusus, hanya kumpulan luas DOSM untuk 2025: pekerja kemahiran dan pekerja berkaitan median RM2,173, operator loji dan mesin median RM2,083, juruteknik median RM3,852, semua pekerja median RM2,940 sebulan. Ia tiada angka pekerjaan yang dijamin dan tiada bilangan tahun yang tepat untuk menjadi penyelia atau menjalankan perniagaan. Untuk gaji dan kekosongan terkini, semak MyFutureJobs dan majikan.",
+   "keywords": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies upah berapa duit prospek masa depan kerja jaminan berbaloi kerjaya kekosongan jawatan majikan",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies upah berapa duit prospek masa depan kerja jaminan berbaloi kerjaya kekosongan jawatan",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    }
+   ]
+  },
+  {
+   "id": "demo:about",
+   "trade": "all",
+   "type": "demo",
+   "title": "Tentang Try-a-Trade",
+   "text": "Try-a-Trade ialah demo oleh Team Meow untuk ATOX x TAMAPUSC Malaysia AI Hackathon 2026. Ia membolehkan anak muda meneroka kemahiran vokasional dalam 3D sebelum memilihnya. Ia merangkumi tiga bidang kemahiran: juruteknik EV, operator CNC dan tukang kayu. Putar model lut sinar, ketik satu bahagian untuk mengetahui apa yang dilakukan pekerja, dan buka Kerjaya atau Untuk ibu bapa untuk laluan latihan dan fakta rasmi. Model 3D ialah ilustrasi dijana AI yang dibuat dengan Hi3D. Setiap kad dipautkan kepada sumber rasminya.",
+   "keywords": "demo try-a-trade trade trades about help how use app website team meow hackathon trades three models 3d hi3d tentang bantuan cara guna aplikasi laman web kemahiran vokasional bidang kemahiran tiga model ilustrasi",
+   "sources": []
+  },
+  {
+   "id": "demo:scope",
+   "trade": "all",
+   "type": "demo",
+   "title": "Apa yang boleh dan tidak boleh dijawab oleh pembantu",
+   "text": "Pembantu ini menjawab soalan tentang tiga bidang kemahiran dalam demo ini, bahagian yang ditunjukkan pada setiap kad, standard kemahiran kebangsaan dan kursus contoh. Ia memberi gaji hanya sebagai angka rasmi DOSM untuk kumpulan pekerjaan yang luas, dan menyatakan dengan jelas apabila sesuatu angka ialah anggaran portal kerja. Ia tidak boleh memberi jaminan pekerjaan, gaji tepat untuk satu bidang kemahiran, tarikh pengambilan semasa atau nasihat tentang pekerjaan lain, kerana sumber tidak memberikannya. Semak halaman kursus rasmi sebelum memohon.",
+   "keywords": "helper chatbot chat salary salaries pay money intake dates apply guarantee limits scope cannot pembantu bot sembang gaji duit tarikh pengambilan mohon jaminan had skop tidak boleh jawab soalan",
+   "sources": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Untuk ibu bapa",
+  "lead": "Ibu bapa sering bertanya sama ada AI akan mengambil pekerjaan anak mereka. Tiada sesiapa dapat berjanji bahawa sesuatu pekerjaan itu selamat, dan kami tidak akan berjanji. Inilah apa yang sebenarnya dinyatakan oleh sumber yang kami baca, dalam bahasa yang mudah.",
+  "sections": [
+    {
+      "title": "Keselamatan pekerjaan: bagaimana AI mengubah kerja",
+      "paragraphs": [
+        "AI biasanya mengubah tugas dalam sesuatu pekerjaan sebelum ia menghapuskan pekerjaan itu. Kajian International Labour Organization pada 2025 mendapati bahawa seorang daripada empat pekerja di seluruh dunia berada dalam pekerjaan yang terdedah sedikit kepada AI generatif. Kajian itu menyatakan perubahan bentuk pekerjaan, bukan penggantian, ialah kesan yang paling mungkin, kerana kebanyakan pekerjaan masih memerlukan sumbangan manusia. IMF menganggarkan pada 2024 bahawa kira-kira 40% pekerjaan di seluruh dunia terdedah kepada AI. Terdedah tidak sama dengan kehilangan pekerjaan."
+      ],
+      "bullets": [
+        "Risiko yang sebenar: tugas berulang hilang dahulu. Seorang eksekutif Jabil Malaysia menulis dalam New Straits Times (2026) bahawa kilang di Pulau Pinang mengautomasikan tugas seperti pick-and-place dan pematerian manual. IMF juga memberi amaran bahawa dalam sesetengah pekerjaan yang terdedah, AI boleh mengurangkan permintaan atau gaji.",
+        "Apa yang boleh dilakukan pelajar: belajar sisi digital kemahiran vokasional itu, terus belajar selepas kelayakan pertama, dan menyasarkan kerja yang melibatkan mencari dan membetulkan masalah, bukan sekadar mengulang satu tugas. Ini nasihat kami, bukan dapatan daripada sumber."
+      ]
+    },
+    {
+      "title": "Apa yang sukar digantikan oleh AI: kemahiran insan",
+      "paragraphs": [
+        "Majikan Malaysia yang dipetik dalam The Star (Mei 2026) dan New Straits Times (Jun 2026) berkata mereka mahukan kemahiran teknikal bersama penyelesaian masalah, komunikasi, kerja berpasukan dan kefasihan digital. Kami tidak dapat menunjukkan daripada sumber ini bahawa mana-mana satu tugas itu selamat. Inilah kemahiran yang majikan katakan sedang mereka cari."
+      ],
+      "bullets": [
+        "Dalam kerja yang ditunjukkan oleh tiga laluan kami, ini bermaksud: menilai apa yang perlu dilakukan apabila sesuatu tidak berfungsi seperti yang dinyatakan dalam manual, bekerja dengan selamat menggunakan alat dan mesin, menerangkan kerosakan atau rancangan kepada pelanggan atau rakan sekerja, dan menyesuaikan kerja dengan tempat yang sebenar. Ini pembacaan kami terhadap kad pekerjaan."
+      ]
+    },
+    {
+      "title": "Peranan pekerjaan masa depan yang berkaitan dengan tiga laluan kami",
+      "paragraphs": [],
+      "bullets": [
+        "Juruteknik EV: Malaysia menyasarkan kenderaan elektrik mencapai 15% daripada jualan kenderaan menjelang 2030 dan 80% menjelang 2050, dan jualan EV meningkat daripada 2,631 pada 2022 kepada 10,159 pada 2023 (MIDA, 2024). Pada 2023 seorang menteri berkata kekurangan pekerja EV yang mahir mesti ditangani. Peranan pada halaman kursus: juruteknik servis kenderaan elektrik, hibrid atau ringan, penyelia servis dan penasihat servis.",
+        "Operator CNC: laporan Free Malaysia Today (Disember 2025) menyenaraikan tukang mesin ketepatan dan juruteknik robotik antara peranan yang akan diperlukan oleh Pelan Induk Perindustrian Baharu 2030, dan The Star (Mei 2026) menamakan juruteknik automasi dan operator mesin industri sebagai kritikal. Peranan pada halaman kursus: juruteknik CNC, pengaturcara CNC dan kawalan kualiti.",
+        "Tukang kayu: The Star (Mei 2026) menyenaraikan pembinaan antara sektor yang mendorong permintaan terhadap graduan TVET, dan pelan CAP30 milik lembaga pembinaan CIDB menyasarkan semua pekerja binaan diakreditasi (The Star, Februari 2026). Daftar kemahiran kebangsaan menyenaraikan peranan seperti tukang kayu kanan, penyelia pertukangan kayu dan mandur acuan konkrit."
+      ],
+      "after": "Ini ialah arah aliran, bukan janji. Gaji, tempoh latihan dan permintaan bagi setiap laluan ada dalam panel Kerjaya masing-masing, bersama sumbernya."
+    }
+  ],
+  "sources": [
+    { "label": "ILO: Generative AI and Jobs: A Refined Global Index of Occupational Exposure (Working Paper 140), 20 May 2025", "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" },
+    { "label": "IMF: AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity, 14 Jan 2024", "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity" },
+    { "label": "New Straits Times: Advancing manufacturing talent in the age of automation (opinion column), 24 Jun 2026", "url": "https://www.nst.com.my/amp/business/insight/2026/06/1471304/advancing-manufacturing-talent-age-automation" },
+    { "label": "The Star: Industrial boom fuels TVET talent demand, 6 May 2026", "url": "https://www.thestar.com.my/news/nation/2026/05/06/industrial-boom-fuels-tvet-talent-demand" },
+    { "label": "MIDA: Powering the Future of Electric Mobility: Advancing Innovation through TVET Excellence, 2 Dec 2024", "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/" },
+    { "label": "The Star: Zafrul: address lack of skilled EV workers quickly, 23 Nov 2023", "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly" },
+    { "label": "Free Malaysia Today: TVET and STEM to spearhead Malaysia's NIMP 2030 push, 31 Dec 2025", "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push" },
+    { "label": "The Star: CIDB plan for the construction sector (CAP30), 25 Feb 2026", "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe" },
+    { "label": "JPK Standard Registry, version 19 May 2026 (job titles and levels)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+    { "label": "TVET Madani: example courses STEH03 (EV), SFPP03 (CNC) and SCBK03 (carpentry)", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212" }
+  ],
+  "sourcesNote": "Sebahagiannya ialah laporan berita atau ruangan pendapat, jadi ia menunjukkan apa yang dikatakan oleh orang dalam industri, bukan hasil yang dijamin."
+}
