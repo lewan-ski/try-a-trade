@@ -46,13 +46,18 @@ const VAGUE = new Set(['malaysia', 'malaysian', 'job', 'career', 'work', 'worker
 const ROLES = new Set(['supervisor', 'foreman', 'manager', 'setter', 'programmer', 'advisor', 'senior', 'lead', 'inspector', 'promoted']);
 const DEICTIC = /\b(this|that|my)\s+(job|trade|career|work|course|role)\b|\bthis one\b/i;
 
+const OUTLOOK_FILLER = new Set(tokens('expected expect prospect prospects prospective prospectives typical average starting entry possible chance chances opportunity opportunities progress advance grow growth earning earnings'));
 function retrieve(question, trade) {
   const q = [...new Set(tokens(question))];
   if (!q.length) return { ok: false, score: 0, coverage: 0, hits: [] };
   const known = q.filter((w) => VOCAB.has(w));
   const roleWord = !!trade && q.some((w) => ROLES.has(w));   // on a trade page, "how many years to become a supervisor" is about that trade
-  const topical = roleWord || known.some((w) => !INTENT.has(w) && !VAGUE.has(w) && !/^[0-9]+$/.test(w)) || (!!trade && DEICTIC.test(question));
   const coverage = known.length / q.length;
+  // on a trade page, "how much will I earn?" or "what is my expected salary?" is about that trade (pay, future, training words) as long as enough of the question is understood
+  // every word we do not know must be harmless filler, so "how much does a doctor earn" is still refused
+  const personal = /\b(i|my|me|this|that job|it|they|someone|a person|workers?)\b/i.test(question);   // "how much will I earn", not "which job pays the most"
+  const askingAboutIt = !!trade && personal && known.some((w) => INTENT.has(w)) && q.every((w) => (VOCAB.has(w) && !/^[0-9]+$/.test(w)) || OUTLOOK_FILLER.has(w));
+  const topical = roleWord || askingAboutIt || known.some((w) => !INTENT.has(w) && !VAGUE.has(w) && !/^[0-9]+$/.test(w)) || (!!trade && DEICTIC.test(question));
   const k1 = 1.2, b = 0.75;
   const scored = DOCS.map((d) => {
     let s = 0;
