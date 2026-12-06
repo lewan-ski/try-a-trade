@@ -4,6 +4,7 @@
 // Only free questions about the jobs go to /api/chat. Everything is added with textContent, never innerHTML.
 import { t as tr, loadJson, LANG } from './i18n.js';
 const PAGE = document.body.classList.contains('home-page');
+const withZh = (re, zh) => new RegExp(re.source + '|' + zh, re.flags);
 const TRADE_ID = (new URLSearchParams(location.search).get('trade')) || 'ev-technician';
 const API_CAP = 20;                          // AI questions per page load
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -54,16 +55,16 @@ function norm(s) { return String(s).toLowerCase().replace(/[^\p{L}\p{N}\s'-]/gu,
 function stem(w) { return w.length > 4 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w; }
 const words = (s) => norm(s).split(' ').filter(Boolean).map(stem);
 
-const RESTART = /\b(start over|restart|reset|begin again|new chat|from the start|from scratch|mula semula|mulakan semula|set semula|dari awal)\b/;
-const CHANGE = /\b(actually|changed my mind|change my mind|something else|instead|on second thought|never mind|nevermind|scratch that|tukar|tukar fikiran|ubah fikiran|sebenarnya|lupakan|sebaliknya)\b/;
-const UNSURE = /\b(not sure|unsure|don'?t know|dont know|no idea|anything|whatever|help me (choose|decide|pick|find)|confused|undecided|can'?t decide|cant decide|tak pasti|tidak pasti|belum pasti|keliru|entah|tak tahu|tidak tahu|bantu saya (memilih|pilih|memutuskan|putuskan)|apa-apa|mana-mana)\b/;
-const OTHER_OPTIONS = /\b(other|another|more|different|else|alternative)\b.{0,25}\b(options?|jobs?|careers?|paths?|trades?|roles?|choices?|fields?|work|things?)\b|\bwhat else\b|\b(show|list|see) (me )?(all |the )?(options|paths|jobs|careers|trades)\b|\bany(thing)? else\b|\b(pilihan|kerja|pekerjaan|kerjaya|laluan|bidang) (yang )?lain\b|\bapa lagi\b|\bada lagi\b|\bapa (pilihan|kerja|pekerjaan|kerjaya|laluan) lagi\b/;
-const ALL_PATHS = /\b(jobs?|careers?|paths?|trades?|roles?|options?|courses?)\b.{0,25}\b(you|u|meow|this (site|app|website))\b.{0,12}\b(have|offer|cover|got|provide|teach)\b|\bwhat (jobs?|careers?|paths?|trades?|roles?|options?)\b|\b(tell|show|explain|list)( me)?( about| all)?( the| your| all)? ?(jobs?|careers?|paths?|trades?|options)\b|\bwhat do you (offer|cover)\b|\b(kerja|pekerjaan|kerjaya|laluan|bidang|pilihan) (apa|yang) .{0,20}(ada|tawar|sediakan)\b|\bapa (kerja|pekerjaan|kerjaya|laluan|bidang|pilihan)\b|\b(ceritakan|terangkan|senaraikan) (tentang |semua )?(kerja|pekerjaan|kerjaya|laluan|bidang)\b|\btunjuk(kan)? (laluan|kerja|pekerjaan|pilihan)\b|\bapa yang (anda|awak|kamu) tawar\b/;
-const GREET = /^(hi|hello|hey|hai|helo|salam|assalamualaikum|yo|hiya|selamat (pagi|petang|tengah hari|malam)|good (morning|afternoon|evening))\b[\s!.,?]*$/;
-const YES = /^(yes|yeah|yep|yup|sure|ok|okay|please|let'?s go|go ahead|show me|sounds good|ya|ye|boleh|ok boleh|baiklah|baik|okey|jom|mahu|nak|tunjukkan|teruskan)\b/;
-const NO = /^(no|nope|nah|not now|no thanks|no thank you|tak|tidak|taknak|tak nak|tak apa|tidak mengapa|bukan sekarang|tidak perlu)\b/;
-const QUESTION = /\?|^(what|how|why|when|where|who|which|can|could|is|are|do|does|will|should|tell me|explain|berapa|apa|apakah|bagaimana|macam mana|kenapa|mengapa|siapa|bila|di mana|mana|adakah|bolehkah|boleh|ceritakan|terangkan|jelaskan)\b|\b(salary|pay|paid|earn|income|course|train|training|study|years|demand|future|career|job|jobs|gaji|upah|pendapatan|kursus|latihan|belajar|tahun|permintaan|masa depan|kerjaya|pekerjaan)\b/;
-const INTEREST_PHRASE = /(?:\bi (?:really |just )?(?:like|love|enjoy|prefer)|\bi (?:want|wanna|would like|'d like) to (?:be|become|learn|study|do|work (?:as|in|with))|\bi am (?:interested in|into)|\bi'?m (?:interested in|into)|\binterested in|\bsaya (?:sangat |amat )?(?:suka|minat|gemar|berminat dengan|berminat dalam|berminat|mahu jadi|mahu menjadi|nak jadi|ingin jadi|ingin menjadi)|\bsuka|\bminat)\s+(.+)/;
+const RESTART = withZh(/\b(start over|restart|reset|begin again|new chat|from the start|from scratch|mula semula|mulakan semula|set semula|dari awal)\b/, '重新开始|重头开始|重来|从头开始');
+const CHANGE = withZh(/\b(actually|changed my mind|change my mind|something else|instead|on second thought|never mind|nevermind|scratch that|tukar|tukar fikiran|ubah fikiran|sebenarnya|lupakan|sebaliknya)\b/, '改变主意|换个主意|改主意|换一个|不想要这个|其实');
+const UNSURE = withZh(/\b(not sure|unsure|don'?t know|dont know|no idea|anything|whatever|help me (choose|decide|pick|find)|confused|undecided|can'?t decide|cant decide|tak pasti|tidak pasti|belum pasti|keliru|entah|tak tahu|tidak tahu|bantu saya (memilih|pilih|memutuskan|putuskan)|apa-apa|mana-mana)\b/, '不确定|不太确定|不知道|不清楚|没想法|没主意|帮我选|帮我决定|迷茫|纠结|随便');
+const OTHER_OPTIONS = withZh(/\b(other|another|more|different|else|alternative)\b.{0,25}\b(options?|jobs?|careers?|paths?|trades?|roles?|choices?|fields?|work|things?)\b|\bwhat else\b|\b(show|list|see) (me )?(all |the )?(options|paths|jobs|careers|trades)\b|\bany(thing)? else\b|\b(pilihan|kerja|pekerjaan|kerjaya|laluan|bidang) (yang )?lain\b|\bapa lagi\b|\bada lagi\b|\bapa (pilihan|kerja|pekerjaan|kerjaya|laluan) lagi\b/, '(?:其他|别的|另外|还有)的?(?:选择|选项|职业|工作|路径|行业|方向)|还有什么|还有哪些|还有别的');
+const ALL_PATHS = withZh(/\b(jobs?|careers?|paths?|trades?|roles?|options?|courses?)\b.{0,25}\b(you|u|meow|this (site|app|website))\b.{0,12}\b(have|offer|cover|got|provide|teach)\b|\bwhat (jobs?|careers?|paths?|trades?|roles?|options?)\b|\b(tell|show|explain|list)( me)?( about| all)?( the| your| all)? ?(jobs?|careers?|paths?|trades?|options)\b|\bwhat do you (offer|cover)\b|\b(kerja|pekerjaan|kerjaya|laluan|bidang|pilihan) (apa|yang) .{0,20}(ada|tawar|sediakan)\b|\bapa (kerja|pekerjaan|kerjaya|laluan|bidang|pilihan)\b|\b(ceritakan|terangkan|senaraikan) (tentang |semua )?(kerja|pekerjaan|kerjaya|laluan|bidang)\b|\btunjuk(kan)? (laluan|kerja|pekerjaan|pilihan)\b|\bapa yang (anda|awak|kamu) tawar\b/, '(?:有|提供|开设)(?:哪些|什么)(?:职业|工作|路径|行业|选择|课程)|你们?有(?:什么|哪些)(?:职业|工作|路径|行业)|介绍(?:一下)?(?:这些)?(?:职业|工作|路径|行业)|(?:显示|列出|告诉我)(?:所有)?(?:职业|工作|路径|行业|选项)');
+const GREET = withZh(/^(hi|hello|hey|hai|helo|salam|assalamualaikum|yo|hiya|selamat (pagi|petang|tengah hari|malam)|good (morning|afternoon|evening))\b[\s!.,?]*$/, '^(?:你好|您好|嗨|哈喽|早安|早上好|午安|下午好|晚上好|晚安)[\\s!！。.,，?？]*$');
+const YES = withZh(/^(yes|yeah|yep|yup|sure|ok|okay|please|let'?s go|go ahead|show me|sounds good|ya|ye|boleh|ok boleh|baiklah|baik|okey|jom|mahu|nak|tunjukkan|teruskan)\b/, '^(?:好的?|是的?|对|行|可以|要|嗯|没问题|带我去看|开始吧|看看|想)');
+const NO = withZh(/^(no|nope|nah|not now|no thanks|no thank you|tak|tidak|taknak|tak nak|tak apa|tidak mengapa|bukan sekarang|tidak perlu)\b/, '^(?:不用|不要|不了|不必|不想|算了|不需要|暂时不|谢谢不用|不是)');
+const QUESTION = withZh(/\?|^(what|how|why|when|where|who|which|can|could|is|are|do|does|will|should|tell me|explain|berapa|apa|apakah|bagaimana|macam mana|kenapa|mengapa|siapa|bila|di mana|mana|adakah|bolehkah|boleh|ceritakan|terangkan|jelaskan)\b|\b(salary|pay|paid|earn|income|course|train|training|study|years|demand|future|career|job|jobs|gaji|upah|pendapatan|kursus|latihan|belajar|tahun|permintaan|masa depan|kerjaya|pekerjaan)\b/, '什么|怎么|怎样|如何|为什么|多少|吗|呢|工资|薪水|薪资|收入|课程|培训|学习|需求|前景|未来|职业|工作');
+const INTEREST_PHRASE = withZh(/(?:\bi (?:really |just )?(?:like|love|enjoy|prefer)|\bi (?:want|wanna|would like|'d like) to (?:be|become|learn|study|do|work (?:as|in|with))|\bi am (?:interested in|into)|\bi'?m (?:interested in|into)|\binterested in|\bsaya (?:sangat |amat )?(?:suka|minat|gemar|berminat dengan|berminat dalam|berminat|mahu jadi|mahu menjadi|nak jadi|ingin jadi|ingin menjadi)|\bsuka|\bminat)\s+(.+)/, '我(?:真的|很|特别)?(?:喜欢|爱|热爱|享受|想当|想成为|想做|想学|想从事)\\s*(.+)|我对\\s*(.+?)(?:很|非常|十分)?(?:感兴趣|有兴趣)');
 
 // interests we do not offer yet: [pattern, name used in the reply]
 const NOT_OFFERED = [
@@ -95,7 +96,7 @@ function trackScores(text) {
   const out = {};
   for (const tr of trades()) {
     let s = 0;
-    for (const k of words(tr.keywords || '')) if (toks.has(k)) s += 1;
+    for (const k of words(tr.keywords || '')) if (toks.has(k) || (/[\u4e00-\u9fff]/.test(k) && t.includes(k))) s += 1;
     if (TRACK_HINTS[tr.id] && TRACK_HINTS[tr.id].test(t)) s += 3;
     out[tr.id] = s;
   }
@@ -172,7 +173,7 @@ function link(href, label, disabled) {
 }
 
 /* ------------------------------------------------------- the conversation */
-const OPENING = () => tr('Welcome! What kind of work are you curious about? We have three main paths: {list} and {last}.', { list: trades().map((x) => x.label).slice(0, -1).join(', '), last: trades().slice(-1)[0].label });
+const OPENING = () => tr('Welcome! What kind of work are you curious about? We have three main paths: {list} and {last}.', { list: trades().map((x) => x.label).slice(0, -1).join(LANG === 'zh' ? '、' : ', '), last: trades().slice(-1)[0].label });
 const trackChips = () => trades().map((t) => ({ label: t.label, run: () => pickTrack(t.id, t.label) })).concat([{ label: 'I\'m not sure', run: () => userSays('I\'m not sure') }]);
 
 // typed text: the visitor's bubble joins the same queue, so it never lands above a message Meow is still typing
@@ -304,6 +305,46 @@ function unknownInterest(what) {
   bot(tr('{what} sounds like a fun interest! I may not have a path built around it, but a few quick questions can show which of our paths could suit you.', { what: cap(what) }));
   askQ(0);
 }
+
+// Chinese words for the typed-answer patterns (JS \\b does not work next to Chinese characters)
+(() => {
+  const NOT = {
+    'coding and software': '编程|程序员|软件|网站|网络安全|数据科学|人工智能',
+    'medicine and healthcare': '医生|护士|医学|牙医|药剂师|医疗|外科',
+    'teaching': '老师|教师|教学|讲师',
+    'law': '律师|法律',
+    'cooking and food': '厨师|烹饪|做饭|烘焙|咖啡师|做菜',
+    'business and finance': '商业|创业|营销|会计|金融|银行|销售',
+    'the arts and creative media': '音乐|歌手|唱歌|舞蹈|跳舞|演员|电影|摄影|时尚|化妆|动画|绘画|画画|平面设计',
+    'sports': '足球|运动员|体育|健身',
+    'transport and aviation': '飞行员|航空|司机|驾驶|卡车|空姐',
+    'public service and uniformed work': '警察|军人|消防|军队',
+    'farming': '农民|农业|种植|渔业',
+    'science and research': '科学家|研究|生物|化学|物理',
+    'media and content creation': '记者|网红|主播|内容创作|博主',
+    'other building trades': '电工|水管工|焊工|泥水匠|油漆工|瓦工',
+  };
+  NOT_OFFERED.forEach((e) => { if (NOT[e[1]]) e[0] = withZh(e[0], NOT[e[1]]); });
+  TRACK_HINTS['ev-technician'] = withZh(TRACK_HINTS['ev-technician'], '电动车|电动汽车|电动|电池|充电|混合动力|电车');
+  TRACK_HINTS['cnc-operator'] = withZh(TRACK_HINTS['cnc-operator'], '数控|机床|机械加工|金属加工|金属|车床|铣床|铣削|机械');
+  TRACK_HINTS['carpenter-bench'] = withZh(TRACK_HINTS['carpenter-bench'], '木工|木头|木材|木制|木匠|家具|刨|凿子|锯|屋顶|门窗|楼梯');
+  const Q = [
+    { building: '动手|制作|做东西|建造|修理|组装|工具|手工|做', puzzles: '谜|解谜|逻辑|思考|解决问题|找出|推理', design: '设计|外观|手感|视觉|风格|艺术|美' },
+    { numbers: '数字|数学|计算|测量|算|数据', people: '人|帮助|聊天|朋友|团队|客户|社交|沟通', creativity: '创意|创造力|想象|点子|设计|创作' },
+    { new: '新|创造|制作|建造|发明', protect: '保护|维护|保养|修理|改善|现有|保持|维修|修' },
+  ];
+  QUESTIONS.forEach((q, i) => { for (const k of Object.keys(Q[i])) q.match[k] = withZh(q.match[k], Q[i][k]); });
+  const G = [
+    ['谜题|解谜|猜谜|益智|逻辑|推理|数独|象棋|解决问题', ['为什么|停止运作|坏了|故障|修理|修|找出|侦探', '精确|尺寸|角度|测量|数字|准确', '拼|零件|建造|组装|拼图|乐高']],
+    ['数学|数字|计算|几何|代数|统计|算术', ['仪表|检测|结果|车辆|汽车|读取', '编程|编写|切削|精确|测量|机器', '材料|木头|木材|合用|测量|切割']],
+    ['科技|技术|电子|机器人|电脑|计算机|游戏|无人机|电路|小工具', ['电动|车辆|汽车|电池|电动车', '机器|程序|指令|数控|机器人', '手|动手|制作|木头|屏幕']],
+    ['动手|手工|做东西|修东西|制作东西|拼装|乐高|diy', ['电机|电线|电动|发动机|引擎|摩托|单车', '金属|零件|精确|光亮|钢', '木头|木制|木材|家具|桌子|椅子']],
+    ['帮助别人|帮助人|团队合作|团队|朋友|社交|客户|喜欢人|与人', ['车辆|汽车|安全|运作|驾驶', '零件|精密|依靠|机器', '建造|房子|家|门|家具|居住']],
+    ['户外|大自然|运动型|活动|体力|锻炼|健行|露营|不想坐着|不坐办公室', ['汽车|车辆|修理厂|工作坊|车间', '工厂|机器|车间', '建筑|工地|木工|户外']],
+    ['创意|创造力|有创意|艺术性|想象力|发明', ['修理|问题|车辆|汽车|巧妙', '规划|计划|加工|零件|棘手', '设计|收尾|木头|家具|装饰']],
+  ];
+  GENERAL.forEach((g, i) => { if (!G[i]) return; g.rx = withZh(g.rx, G[i][0]); g.opts.forEach((o, j) => { o[1] = withZh(o[1], G[i][1][j]); }); });
+})();
 
 function startB() {
   S.flow = 'q1'; S.answers = {}; S.bonus = {}; S.why = {};
@@ -456,7 +497,7 @@ async function route(raw) {
   if (!QUESTION.test(t)) {
     const m = t.match(INTEREST_PHRASE);
     if (m) {
-      let what = m[1].replace(/^(to be |to |be |a |an |the |being )+/, '').replace(/[.!?,;:]+$/, '').slice(0, 40).trim();
+      let what = (m[1] || m[2] || m[3] || '').replace(/^(to be |to |be |a |an |the |being )+/, '').replace(/[.!?,;:]+$/, '').slice(0, 40).trim();
       if (what) return unknownInterest(what);
     }
     bot('I am not sure I understood. Tell me what kind of work you like, or pick a path.');
@@ -544,7 +585,7 @@ function bindPanel() {
       close,
     ]),
     log, form,
-    el('p', { class: 'chat-note' }, [document.createTextNode(tr('Powered by ')), el('strong', { text: 'Gemini' })]),
+    el('p', { class: 'chat-note' }, [document.createTextNode(tr('Powered by ')), el('strong', { text: 'Gemini' }), document.createTextNode(LANG === 'zh' ? ' 提供支持' : '')]),
   ]);
   document.body.append(fab, panel);
   els.log = log; els.input = input; els.form = form; els.newBtn = fresh;

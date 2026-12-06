@@ -1,0 +1,329 @@
+{
+  "id": "cnc-operator",
+  "title": "CNC操作员",
+  "tagline": "先看清这份工作，再做选择。",
+  "intro": "看看CNC加工中心的内部，点击各个部件，了解一名CNC操作员实际做些什么。",
+  "steps": [
+    "转动透明的CNC机器。",
+    "看看里面负责切削的部件。",
+    "点击一个部件，了解CNC操作员如何使用它。"
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/cnc_cabinet_glass_web.glb",
+      "caption": "一台普通的CNC加工中心（由Hi3D生成的AI插图）。",
+      "loadText": "正在载入机器",
+      "noCenter": true,
+      "minDist": 1,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 16,
+      "envIntensity": 1.3,
+      "metalness": 0.4
+    },
+    "inside": {
+      "file": "models/cnc_parts_placed_web.glb",
+      "caption": "CNC加工中心的主要部件（由Hi3D生成的AI插图）。",
+      "loadText": "正在载入部件",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "透明的CNC加工中心：玻璃是机器外壳，里面的部件是实际的工作部件（由Hi3D生成的AI插图）。",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.1,
+    "rim": 1.1,
+    "rimPower": 1.7,
+    "tint": [
+      0.8,
+      0.91,
+      1
+    ]
+  },
+  "hotspots": [
+    {
+      "id": "spindle",
+      "title": "主轴和电机",
+      "short": "带动刀具旋转",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "what": "顶部的电机带动主轴转动。主轴夹住切削刀具并高速旋转，这样才能切削金属。",
+      "technician": "在CNC加工中心里，是刀具旋转，工件则夹紧不动。技术员在工作开始前设置好切削刀具和配件。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "tool-changer",
+      "title": "自动换刀装置",
+      "short": "更换切削刀具",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "what": "圆形刀库存放许多刀具。机器会为每个步骤挑选所需的刀具，所以一台机器可以不停顿地钻孔、切削和成型。",
+      "technician": "标准把加工中心描述为配有自动换刀装置。技术员负责设置切削刀具和配件。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "tool-holder",
+      "title": "刀柄",
+      "short": "夹住一把刀具",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "what": "刀柄夹住切削刀具，让它端正、牢固地装在主轴上。",
+      "technician": "设置切削刀具和配件，是标准规定合格人员必须能完成的八项工作之一。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "note": "标准没有提到刀柄，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "vise",
+      "title": "虎钳",
+      "short": "固定金属",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "虎钳是一个坚固的夹具，在刀具切削时把金属件固定在原位。",
+      "technician": "技术员在机器上设置工件。标准描述了一个把工件夹紧在原位的工作台。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "work-table",
+      "title": "工作台、导轨和滚珠丝杠",
+      "short": "精确移动工件",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "工作台承载虎钳和金属件。导轨为它导向，滚珠丝杠让它以极细微、精确的幅度移动。",
+      "technician": "技术员设置工件、操作机器，并对照图纸检查成品。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "note": "标准没有提到导轨或滚珠丝杠，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "control-panel",
+      "title": "控制面板",
+      "short": "操作员掌控的地方",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "what": "操作员通过屏幕和按钮载入程序、启动和停止机器。那个大红按钮是紧急停止钮。",
+      "technician": "技术员调取CNC程序并操作加工中心。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "title": "冷却液喷嘴",
+      "short": "为切削降温",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "what": "弯曲的蓝色管子把冷却液对准切削刀具，为刀具降温，并冲走金属碎屑。",
+      "technician": "标准把每日机器保养列为这份工作的一部分。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "note": "标准没有提到冷却液喷嘴，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "chip-conveyor",
+      "title": "排屑输送机",
+      "short": "把金属碎屑送出去",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        1,
+        0,
+        0
+      ],
+      "what": "切削会产生大量细小的金属碎屑。输送机把碎屑送出机器，避免堆积。",
+      "technician": "标准把加工中心的每日整理清洁列为这份工作的一部分。",
+      "learn": "国家技能标准单元：CNC加工中心操作（340培训小时）。",
+      "note": "标准没有提到排屑输送机，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+          "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+        }
+      ]
+    }
+  ],
+  "career": {
+    "title": "一名CNC操作员做什么？",
+    "lead": "CNC操作员负责设置并操作电脑控制的机器，按照图纸上的尺寸切削金属零件。国家标准列出了合格人员能完成的八项工作。",
+    "bullets": [
+      "每日机器保养、阅读技术图纸、设置切削刀具、设置工件。",
+      "调取CNC程序、操作机器、检查成品以及每日整理清洁。",
+      "国家标准「CNC加工操作」(C259-006-3:2020) 为3级。同一份登记册还列有2级加工操作、4级加工设计与编程开发，以及5级加工设计与编程管理。",
+      "一个课程例子：柔佛 ADTEC JTM 巴西古当 (ILP 巴西古当) 的 Sijil Teknologi Pembuatan Pemesinan (SFPP03)。学员可获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，课程为期27个月。入学资格：17至35岁的马来西亚公民。",
+      "该课程页面列出的职位包括CNC与加工技术员、CNC程序员、质量控制和机器保养。"
+    ],
+    "note": "这只是一个例子，不是推荐。申请前请到官方网页查看最新的招生和入学要求。",
+    "sources": [
+      {
+        "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+        "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+      },
+      {
+        "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+        "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+      },
+      {
+        "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+        "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+      }
+    ]
+  },
+  "parents": {
+    "title": "给家长",
+    "lead": "以下是官方数据显示的马来西亚技能培训情况，供您参考。",
+    "facts": [
+      {
+        "text": "技职教育 (TVET) 毕业生的就业率在大多数领域超过95%。2024年，ICT毕业生的就业率为96.5%。",
+        "source": {
+          "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+          "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+        }
+      },
+      {
+        "text": "2020年至2023年间，有565,756名SPM毕业生没有继续接受高等教育（四个年度数字的总和）。",
+        "source": {
+          "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+          "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+        }
+      },
+      {
+        "text": "CNC加工设有官方国家技能标准，并有清晰的逐级路径：2级操作、3级CNC操作、4级设计与编程、5级管理。",
+        "source": {
+          "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+          "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": "关于这个示范与AI的使用",
+    "paragraphs": [
+      "Try-a-Trade 让年轻人在选择之前，先用3D探索一项技能行业。这个示范目前涵盖两个行业：电动车技术员和CNC操作员。其他行业也可以用同样的方式加入。",
+      "这些3D模型由Hi3D (hi3d.ai) 生成：参考图像再由Hi3D转换成3D。它们是AI生成的插图，不是工程模型，也与任何机器品牌无关。",
+      "每张卡片上「技术员的工作」这几行内容，来自马来西亚官方的技能文件，链接列在「来源」之下。简单的「它的作用」这几行是我们团队撰写的一般性说明，仍需团队做最后审核。",
+      "我们预期，用3D了解一个行业，能帮助年轻人和家长理解它。我们还没有衡量过这一点。",
+      "这个示范本身没有账户，也不使用追踪。可选的聊天助手会把你输入的问题发送到Google的Gemini服务以获取回答，而在Google的免费方案下，这些文字可能被用来改进其产品，所以请不要输入个人资料。"
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    {
+      "id": "ev-technician",
+      "label": "电动车技术员",
+      "enabled": true
+    },
+    {
+      "id": "cnc-operator",
+      "label": "CNC操作员",
+      "enabled": true
+    },
+    {
+      "id": "carpenter-bench",
+      "label": "木工",
+      "enabled": true
+    }
+  ]
+}

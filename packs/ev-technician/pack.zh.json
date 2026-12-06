@@ -1,0 +1,328 @@
+{
+  "id": "ev-technician",
+  "title": "电动车技术员",
+  "tagline": "先看清这份工作，再做选择。",
+  "intro": "转动一辆电动车，看看它的构造，点击各个部件，了解一名电动车技术员实际做些什么。",
+  "models": {
+    "exterior": {
+      "file": "models/ev_car_v2_new_web.glb",
+      "caption": "一辆普通的电动掀背车（由Hi3D生成的AI插图）。",
+      "minDist": 0.85,
+      "maxDist": 2.2,
+      "startAz": -35,
+      "startEl": 18,
+      "envIntensity": 1.6,
+      "metalness": 0.55
+    },
+    "inside": {
+      "file": "models/ev_skeleton_web.glb",
+      "caption": "典型的电动车布局（由Hi3D生成的AI插图，并非你刚才看到的那辆车）。",
+      "minDist": 0.7,
+      "maxDist": 2,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "透明的电动车：玻璃外壳是车身，里面的部件是真实的动力系统模型（由Hi3D生成的AI插图）。",
+    "minDist": 0.5,
+    "scale": 0.857,
+    "widthScale": 0.78,
+    "partDrop": {
+      "power-electronics": -0.04,
+      "hv-cables": -0.025,
+      "rear-axle": -0.055
+    },
+    "partShift": {
+      "charging-port": [
+        0,
+        -0.07,
+        0.05
+      ]
+    },
+    "offset": [
+      0,
+      -0.06,
+      0.008
+    ],
+    "wheelCutX": 0.2015,
+    "wheelCutZFront": 0.2095,
+    "wheelCutZRear": -0.2105,
+    "hubY": -0.0745,
+    "hubZFront": 0.308,
+    "hubZRear": -0.312,
+    "wheelR": 0.118,
+    "rearWheelExtra": 0.2,
+    "rearInnerX": 0.01,
+    "rearAxleR": 0.05,
+    "frontWheelExtra": 0.05,
+    "frontHubDrop": 0.035,
+    "axleR": 0.035,
+    "tyreInnerX": 0.12,
+    "regions": {
+      "rearZ": 0.29,
+      "hubX": 0.22,
+      "neckX": 0.043,
+      "neckCx": 0.018,
+      "portZ": 0.44,
+      "portY": 0.08,
+      "portX": 0.075,
+      "frontZ": 0.27,
+      "peY": 0.09,
+      "frontX": 0.21,
+      "motorYmin": -0.09,
+      "motorX": 0.22,
+      "motorZmax": 0.5,
+      "topY": -0.02,
+      "midZ": 0.25,
+      "slabZ": 0.27,
+      "slabX": 0.29
+    },
+    "base": 0.1,
+    "rim": 1.15,
+    "rimPower": 1.7,
+    "tint": [
+      0.8,
+      0.91,
+      1
+    ]
+  },
+  "hotspots": [
+    {
+      "id": "battery",
+      "title": "电池组",
+      "short": "储存电力",
+      "anchor": [
+        0.2,
+        -0.025,
+        -0.05
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "这是电动车的「油箱」。它储存驱动汽车的电力，安装在车底地板下方较低的位置。",
+      "technician": "技术员会诊断电池故障、检查电池，必要时按照厂家的维修手册更换动力电池组。",
+      "safety": "电动车带有高压电。技术员培训包括安全、健康与环境规则，其中包括马来西亚的1994年职业安全与健康法令 (Occupational Safety and Health Act 1994)。",
+      "learn": "国家技能标准：纯电动车 (BEV) 诊断与修复，3级。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+        },
+        {
+          "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+        }
+      ]
+    },
+    {
+      "id": "motor",
+      "title": "电动机和变速箱",
+      "short": "把电能变成动力",
+      "anchor": [
+        0.025,
+        0.042,
+        0.4
+      ],
+      "facing": [
+        0,
+        0.5,
+        0.8
+      ],
+      "what": "电动机把电能变成动力，驱动车轮。",
+      "technician": "技术员负责更换驱动电机，并维修变速驱动桥 (transaxle)，也就是把动力传给车轮的变速箱。",
+      "safety": "培训内容包括如何避免电气危险。",
+      "learn": "国家技能标准单元：电动传动系统修复（160培训小时）。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+        }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "title": "电力电子装置",
+      "short": "控制电力",
+      "anchor": [
+        0.008,
+        0.11,
+        0.35
+      ],
+      "facing": [
+        0,
+        1,
+        0.3
+      ],
+      "what": "逆变器控制输送给电动机的电量。车载充电器把市电转换成电池可以储存的类型。",
+      "technician": "技术员负责更换逆变器和车载充电器 (OBC)。",
+      "safety": "这些部件处理高压电，只有受过培训的人才能处理。",
+      "learn": "国家技能标准单元 C02 和 C04 涵盖逆变器和车载充电器的更换。",
+      "note": "模型在这里显示了两个盒子。我们不说明哪个盒子是哪一个。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C04, inverter replacement",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+        },
+        {
+          "label": "MySPIKE (JPK): unit C02, on-board charger replacement",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+        }
+      ]
+    },
+    {
+      "id": "charging-port",
+      "title": "充电口",
+      "short": "插电的地方",
+      "anchor": [
+        0.018,
+        0.058,
+        0.548
+      ],
+      "facing": [
+        0,
+        0.3,
+        1
+      ],
+      "what": "这是给汽车充电时插入的插座。",
+      "technician": "国家技能标准包括一项独立的标准，涉及电动车充电站的安装与维护。",
+      "safety": "只使用经认可的充电器，并遵照汽车厂家的说明。",
+      "learn": "JPK 和 MARii 制定了电动车技能标准，包括充电站的安装与维护。",
+      "sources": [
+        {
+          "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards",
+          "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+        }
+      ]
+    },
+    {
+      "id": "hv-cables",
+      "title": "橙色高压电缆",
+      "short": "输送电力",
+      "anchor": [
+        -0.083,
+        0.117,
+        0.406
+      ],
+      "facing": [
+        0,
+        0.7,
+        0.7
+      ],
+      "what": "在大多数电动车中，橙色电缆代表高压线路，在电池、逆变器和电动机之间输送电力。",
+      "technician": "技术员在电池系统工作中负责更换高压电缆。",
+      "safety": "只有受过培训的人才能处理高压部件，请勿触碰。",
+      "learn": "国家技能标准单元 C02 包括高压电缆的更换。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+        }
+      ]
+    },
+    {
+      "id": "battery-electronics",
+      "title": "电池电子系统",
+      "short": "协助管理电池",
+      "anchor": [
+        0.13,
+        0.06,
+        0.09
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "这些盒子是连接高压电池的电子系统的一部分。",
+      "technician": "标准列明的工作包括电池管理系统、预充电控制系统和直流-直流转换器 (DC-DC converter)。",
+      "safety": "这些部件连接着高压电池，只有受过培训的人才能处理。",
+      "learn": "国家技能标准单元 C02（240培训小时）。",
+      "note": "模型没有显示哪个盒子是哪一个，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+          "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+        }
+      ]
+    }
+  ],
+  "career": {
+    "title": "一名电动车技术员做什么？",
+    "lead": "电动车技术员负责检查、诊断和修理电动车，并按照厂家手册更换电池、电动机和逆变器等部件。",
+    "bullets": [
+      "国家技能标准有五个核心单元：定期保养、电池管理、冷却、电动传动系统和车间监督。",
+      "吉隆坡的例子：ADTEC JTM 吉隆坡校区 (ILP 吉隆坡) 开办一项为期18个月的课程，学员可获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。",
+      "该课程页面列出的职位包括：电动车／混合动力车／轻型车辆服务技术员、服务主管和服务顾问。"
+    ],
+    "note": "这只是一个例子，不是推荐。申请前请到官方网页查看最新的招生和入学要求。",
+    "sources": [
+      {
+        "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+        "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+      },
+      {
+        "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+        "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+      }
+    ]
+  },
+  "parents": {
+    "title": "给家长",
+    "lead": "以下是官方数据显示的马来西亚技能培训情况，供您参考。",
+    "facts": [
+      {
+        "text": "技职教育 (TVET) 毕业生的就业率在大多数领域超过95%。2024年，ICT毕业生的就业率为96.5%。",
+        "source": {
+          "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+          "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+        }
+      },
+      {
+        "text": "2020年至2023年间，有565,756名SPM毕业生没有继续接受高等教育（四个年度数字的总和）。",
+        "source": {
+          "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+          "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+        }
+      },
+      {
+        "text": "国家已设有电动车相关工作的官方技能标准（纯电动车诊断与修复、充电站安装、电动车和混合动力车维修）。",
+        "source": {
+          "label": "Kosmo (7 Dec 2023)",
+          "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": "关于这个示范与AI的使用",
+    "paragraphs": [
+      "Try-a-Trade 让年轻人在选择之前，先用3D探索一项技能行业。这个示范涵盖一个行业：电动车技术员。其他行业也可以用同样的方式加入。",
+      "这两个3D模型由Hi3D (hi3d.ai) 生成：参考图像来自AI图像模型，再由Hi3D转换成3D。它们是AI生成的插图，不是工程模型，也与任何汽车品牌无关。骨架图显示的是典型的电动车布局，并不是首先看到的那辆车的车底。",
+      "每张卡片上「技术员的工作」这几行内容，来自马来西亚官方的技能文件，链接列在「来源」之下。简单的「它的作用」这几行是我们团队撰写并审核的一般性说明。",
+      "我们预期，用3D了解一个行业，能帮助年轻人和家长理解它。我们还没有衡量过这一点。",
+      "这个示范本身没有账户，也不使用追踪。可选的聊天助手会把你输入的问题发送到Google的Gemini服务以获取回答，而在Google的免费方案下，这些文字可能被用来改进其产品，所以请不要输入个人资料。"
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    {
+      "id": "ev-technician",
+      "label": "电动车技术员",
+      "enabled": true
+    },
+    {
+      "id": "cnc-operator",
+      "label": "CNC操作员",
+      "enabled": true
+    },
+    {
+      "id": "carpenter-bench",
+      "label": "木工",
+      "enabled": true
+    }
+  ]
+}

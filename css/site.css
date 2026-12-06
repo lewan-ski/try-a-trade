@@ -282,10 +282,20 @@ body.is-chat .chat-view .chat-log { padding-bottom: 190px; }
 .dd-item.is-off { opacity: 0.5; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) { .dd-list, .dd-caret, .dd-btn { transition: none; } }
 
-/* ---------- language switch: EN | BM ---------- */
-.lang { display: inline-flex; align-items: center; margin: 0 4px 0 8px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3); }
-.lang button { min-width: 44px; min-height: 38px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: 13.5px; letter-spacing: 0.04em; cursor: pointer; transition: background 220ms var(--ease), color 220ms var(--ease), transform 220ms var(--spring); }
-.lang button:hover { background: rgba(255, 255, 255, 0.22); }
-.lang button[aria-pressed="true"] { background: #fff; color: var(--blue); box-shadow: 0 4px 12px rgba(3, 30, 54, 0.25); }
-.lang button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-@media (max-width: 640px) { .lang { margin: 0 2px; } .lang button { min-width: 44px; padding: 0 8px; } }
+/* ---------- language dropdown (EN, BM, 中文) ---------- */
+.lang-dd { margin: 0 4px 0 8px; }
+.lang-dd .dd-btn { min-width: 76px; justify-content: space-between; }
+.lang-dd .dd-list { left: auto; right: 0; min-width: 200px; transform-origin: top right; }
+.lang-dd .dd-item .dd-code { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-soft); }
+.lang-dd .dd-item[aria-selected="true"] .dd-code { margin-left: auto; margin-right: 10px; color: var(--blue); }
+.lang-dd .dd-item[aria-selected="true"]::after { margin-left: 0; }
+@media (max-width: 640px) { .lang-dd { margin: 0 2px; } }
+
+/* ---------- Chinese: use fonts that draw Chinese characters well (the site fonts only cover Latin letters) ---------- */
+:lang(zh-Hans) body, :lang(zh-Hans) button, :lang(zh-Hans) input, :lang(zh-Hans) select, :lang(zh-Hans) textarea,
+:lang(zh-Hans) h1, :lang(zh-Hans) h2, :lang(zh-Hans) h3, :lang(zh-Hans) strong, :lang(zh-Hans) .dd-btn, :lang(zh-Hans) .meow-btn {
+  font-family: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Hiragino Sans GB", "Source Han Sans SC", system-ui, sans-serif;
+}
+:lang(zh-Hans) h1, :lang(zh-Hans) h2 { letter-spacing: 0; line-height: 1.25; }
+:lang(zh-Hans) .hero-copy h1 { max-width: 14em; line-height: 1.22; }
+:lang(zh-Hans) .chat-msg p, :lang(zh-Hans) .tab-section p, :lang(zh-Hans) .panel p { line-height: 1.7; }

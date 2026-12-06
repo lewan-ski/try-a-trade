@@ -1,0 +1,264 @@
+{
+ "ev-technician": [
+  {
+   "heading": "薪资",
+   "text": "本示范网站没有电动车技术员的官方薪资数字，马来西亚统计局 (DOSM) 也没有公布。以下只是粗略参考：DOSM 2025年的数据中，较广泛的「工艺及相关行业工人」类别（指马来西亚所有工艺行业，并非只限电动车）月薪中位数为RM2,173，平均数为RM2,619。2025年所有雇员的中位数是RM2,940。DOSM 另一个称为「技术员」的类别，中位数为RM3,852，平均数为RM4,256。入门级薪资来自招聘广告和求职网站（并非官方数据）：Indeed Malaysia 上的初级技术员广告，在古晋显示月薪RM1,900至RM2,300，在关丹为RM1,700至RM2,200；吉隆坡一则新车电动车或汽车技术员广告显示RM2,000至RM3,500。Maukerja 上一则欢迎应届毕业生的初级汽车技术员广告显示RM1,700至RM4,500另加加班费，范围非常大。Jobstreet 根据过去的广告平均，显示某家电动车公司的技术员职位月薪为RM2,800至RM4,000。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资因雇主、地点和经验而异，这里的任何内容都不是薪资保证。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ]
+  },
+  {
+   "heading": "未来职位",
+   "text": "课程页面列出的职位有电动、混合动力或轻型车辆维修技术员、维修主管和维修顾问。关于向马来西亚技术员委员会 (MBOT) 注册：合格技术员 (Qualified Technician) 需要持有 MQF 第3级至 MQF 第5级高级文凭的资格；认证技术员 (Certified Technician) 则需要在相关技术领域至少有3年工作经验，并通过评估。拥有学士学位者可以注册为毕业技术专家 (Graduate Technologist)。本示范网站没有关于确切晋升步骤的官方资料，例如要多少年才能成为车间经理或开设自己的车间。",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "heading": "晋升所需年数",
+   "text": "没有官方规定的年数：这因人而异，也取决于雇主、工作场所和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验要求，样本很少，所以只能当作例子。经销商的维修顾问广告要求约1年客户服务经验（优先），车间主管要求3至5年，车间经理职位则要求4年车间运营经验加2年车间经理经验。关于 MBOT 注册，认证技术员需要至少3年工作经验。",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "heading": "培训时间",
+   "text": "吉隆坡 ADTEC JTM 的示范课程 (STEH03) 需时18个月，毕业后获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 第3级。另一条路径：TVETMARA 野新计划开办3年的商用汽车工程技术（电动车）文凭，包括6个月的工业培训。首批招生计划在2026年7月至12月，共20名学生，有待马来西亚资格认证机构 (MQA) 批准（RTM Berita，2026年6月18日）。请查看官方页面了解最新的招生时间。",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ]
+  },
+  {
+   "heading": "需求",
+   "text": "马来西亚的目标是在2030年让电动车占整体行业销量的15%，2050年达到80%，并在2025年前设立10,000个公共充电站（MIDA，2024年4月29日；同一页面还引述另一个2030年达到20%的目标，所以这些目标并不一致）。马来西亚汽车协会报告，2023年售出10,159辆电动车，高于2022年的2,631辆（MIDA，2024年12月）。2023年11月，贸工部长表示必须解决电动车技术工人短缺的问题。同一份报道指出，根据人力资源部长2023年10月的书面答复，全国只有一人具备安装和维修电动车充电站的资格。这一切都不保证你能找到工作。",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ]
+  }
+ ],
+ "cnc-operator": [
+  {
+   "heading": "薪资",
+   "text": "本示范网站没有CNC操作员的官方薪资数字，马来西亚统计局 (DOSM) 也没有公布。以下只是粗略参考，DOSM 2025年的数据是：厂房与机器操作员及装配员，月薪中位数RM2,083，平均数RM2,488；工艺及相关行业工人，中位数RM2,173，平均数RM2,619。这些都是较广泛的类别，并非只限CNC。2025年所有雇员的中位数是RM2,940。DOSM 称为「技术员」的类别，中位数为RM3,852，平均数为RM4,256。入门级薪资来自招聘广告和求职网站（并非官方数据）：两则欢迎应届毕业生或SPM毕业生的CNC操作员广告，一则在吉隆坡，一则在巴西古当，月薪为RM2,000至RM3,000。要求2年或以上经验的广告，薪资范围较宽，分别为RM2,000至RM4,000和RM2,500至RM5,000。Jobstreet 显示某雇主的CNC铣床机械师的行业估计为RM2,500至RM3,500。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资因雇主、地点和经验而异，这里的任何内容都不是薪资保证。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ]
+  },
+  {
+   "heading": "未来职位",
+   "text": "JPK 标准注册册列出CNC机械加工的几个级别：第2级机械加工操作、第3级CNC机械加工操作、第4级机械加工设计与编程开发，以及第5级机械加工设计与编程管理。示范课程页面列出的职位包括CNC与机械加工技术员、CNC编程员、质量控制和机器维修。关于向马来西亚技术员委员会 (MBOT) 注册：合格技术员 (Qualified Technician) 需要持有 MQF 第3级至 MQF 第5级高级文凭的资格；认证技术员 (Certified Technician) 则需要在相关技术领域至少有3年工作经验，并通过评估；拥有学士学位者可以注册为毕业技术专家 (Graduate Technologist)。本示范网站没有关于工厂里每一步需要多少年的官方资料。",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "heading": "晋升所需年数",
+   "text": "没有官方规定的年数：这因人而异，也取决于雇主、工作场所和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验要求，样本很少，所以只能当作例子。CNC调机员广告要求1至2年，最高3年经验。CNC编程员广告要求1年（优先）至3年经验，或SPM程度。CNC机械加工的生产主管广告要求3年或以上。QC检验员广告的要求从应届毕业生到1至2年经验不等。关于 MBOT 注册，认证技术员需要至少3年工作经验。",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "heading": "培训时间",
+   "text": "柔佛巴西古当 ADTEC JTM 的示范课程 Sijil Teknologi Pembuatan Pemesinan (SFPP03) 需时27个月，毕业后获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 第3级。入学条件：17至35岁的马来西亚公民。请查看官方页面了解最新的招生时间。",
+   "sources": []
+  },
+  {
+   "heading": "需求",
+   "text": "自由马来西亚今日 (FMT) 的一则报道（2025年12月31日）指出，马来西亚的2030年国家工业大蓝图将需要精密机械师，以及机器人技术员和半导体专才，并表示2026年财政预算案拨出RM79亿给技职教育。MIDA（2025年7月31日）表示，针对电气与电子以及机械与设备行业的人才工作坊讨论了劳动力短缺问题，并介绍了一家专门从事CNC机械加工的槟城精密工程公司。人才企业 (TalentCorp) 的2024/2025年66项关键职业清单中，北部地区的厂房与机器操作员需求高，南部地区的机器操作员需求高；清单没有把CNC机械师列为一项职业。本示范网站没有CNC机械师的官方人数预测，而且这一切都不保证你能找到工作。",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ]
+  }
+ ],
+ "carpenter-bench": [
+  {
+   "heading": "薪资",
+   "text": "本示范网站没有木工的官方薪资数字，马来西亚统计局 (DOSM) 也没有公布：它的数据只有较广泛的类别。以下只是粗略参考，DOSM 2025年工艺及相关行业工人（所有工艺行业，并非只限木工）的月薪中位数为RM2,173，平均数为RM2,619，涵盖约723,900名雇员。2025年所有雇员的中位数是RM2,940。来自求职网站（并非官方数据）：AJobThing 薪资工具显示，吉隆坡和雪兰莪的木工基本薪资为每月RM1,700至RM3,500，平均RM2,500；霹雳的基本薪资为RM1,700至RM2,500，平均RM2,000，说明为每月总收入。它没有另列入门级数字，所以约RM1,700的低端数字最接近起薪的参考。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资因雇主、地点、加班和经验而异，这里的任何内容都不是薪资保证。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ]
+  },
+  {
+   "heading": "未来职位",
+   "text": "2026年5月19日的 JPK 标准注册册列出第3级的 Timber Carpentry and Joinery (BC-035-3:2016)（第79页）。在其他木工领域，它列出一系列职位阶梯：室内木工 (Interior Wood Work Carpenter)，然后是高级木工 (Senior Carpenter)，再到高级木工主管 (Senior Carpenter Supervisor)（RB-051 第1至3级，第81页）；以及模板木工 (Formwork Carpenter)，然后是模板领班 (Formwork Foreman)，再到结构主管 (Structural Supervisor)（BC-010 第1至3级，第190页）。它也列出木材机械师 (Wood Machinist)（A-021-3，第81页）。示范课程页面列出的职业路径有木质建筑工匠，以及装饰或家具制作人。建筑业发展局 (CIDB) 表示，技术建筑工人必须取得认证，学员会在马来西亚建筑学院 (Akademi Binaan Malaysia) 获得建筑技能能力证书 (SKKP)；其青年计划适合17至35岁者。本示范网站没有关于每一步需要多少年，或成为承包商、经营自己生意的官方资料。",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ]
+  },
+  {
+   "heading": "晋升所需年数",
+   "text": "没有官方规定的年数：这因人而异，也取决于雇主、工作场所和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验要求，样本很少，所以只能当作例子。一家家具公司的木工广告要求1年家具业经验。一则领班木工广告要求3年木工、木制品、橱柜或家具制作经验。一家制造商的生产主管广告要求5年制造业经验，其中至少2年是督导工作。",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ]
+  },
+  {
+   "heading": "培训时间",
+   "text": "瓜拉登嘉楼 ADTEC 的示范课程 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) 需时18个月，毕业后获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 第3级。入学条件：17至35岁的马来西亚公民。请查看官方页面了解最新的招生时间。",
+   "sources": []
+  },
+  {
+   "heading": "需求",
+   "text": "建筑业发展局 (CIDB) 的2026年至2030年计划称为 CAP30，目标是让所有建筑工人都取得认证，并通过提升本地人的技能来减少对外劳的依赖（The Star，2026年2月25日）。Bernama（2026年8月29日）报道，CIDB 的马来西亚建筑学院每年培训约4,000名青年毕业生，就业率约85%。在家具业方面，一名国会议员表示，麻坡占家具出口的60%，每年价值超过RM110亿，而雇主很难找到本地工人（The Vibes，2025年8月5日）。本示范网站没有木工的官方人数预测，而且这一切都不保证你能找到工作。",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ]
+  }
+ ]
+}

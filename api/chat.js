@@ -5,6 +5,7 @@
 // Environment variables (set in Vercel, never in the code): GEMINI_API_KEY (required), GEMINI_MODEL (optional).
 const KB = require('../chat/kb.json');
 const KB_MS = require('../chat/kb.ms.json');
+const KB_ZH = require('../chat/kb.zh.json');
 
 const MAX_Q = 300;          // characters per question
 const MAX_HISTORY = 4;      // earlier turns sent to the model
@@ -26,6 +27,12 @@ const TEXT = {
     rate: 'Anda bertanya terlalu laju. Sila tunggu seminit dan cuba lagi.',
     resting: 'Pembantu sembang sedang berehat sekarang. Cuba salah satu soalan yang dicadangkan, atau buka kad bahagian untuk membaca sumbernya.',
   },
+  zh: {
+    refusal: '这个演示的资料里没有这方面的内容。我可以帮你了解三个行业：电动车技术员、CNC操作员和木工。你可以问问某个部件、这份工作做什么、怎样接受培训、薪资，或这个职业能发展到哪里。',
+    greeting: '你好！我可以帮你探索这个演示里的三个行业：电动车技术员、CNC操作员和木工。告诉我你喜欢做什么，或者问问某个部件有什么功能。',
+    rate: '你问得太快了。请等一分钟再试。',
+    resting: '聊天小帮手现在正在休息。请试试建议的问题，或打开部件卡片阅读它的来源。',
+  },
 };
 const REFUSAL = TEXT.en.refusal;
 
@@ -42,12 +49,46 @@ function stem(w) {
   if (w.endsWith('s') && !w.endsWith('ss') && w.length > 3) return w.slice(0, -1);
   return w;
 }
+// Chinese has no spaces between words, so a run of Chinese characters becomes overlapping pairs of characters
+// (木工的工资 -> 木工 工资). Pairs that contain a filler character (的 了 是 吗 什 么 ...) are dropped.
+const ZH_DROP = new Set('的了是在吗呢吧啊呀嘛和与及也都就要会能可有我你他她它请问怎么什如何这那些个样哪份到为做得着过很最钱'.split(''));
+const CJK = /[㐀-鿿]/;
 function tokens(s) {
-  return (String(s).toLowerCase().match(/[\p{L}\p{N}]+/gu) || []).filter((w) => w.length > 1 && !STOP.has(w)).map(stem);
+  const out = [];
+  for (const w of (String(s).toLowerCase().match(/[\p{L}\p{N}]+/gu) || [])) {
+    if (!CJK.test(w)) { if (w.length > 1 && !STOP.has(w)) out.push(stem(w)); continue; }
+    for (const piece of (w.match(/[㐀-鿿]+|[^㐀-鿿]+/g) || [])) {
+      if (CJK.test(piece)) {
+        for (let i = 0; i < piece.length - 1; i++) { const a = piece[i], b = piece[i + 1]; if (!ZH_DROP.has(a) && !ZH_DROP.has(b)) out.push(a + b); }
+      } else if (piece.length > 1 && !STOP.has(piece)) out.push(stem(piece));
+    }
+  }
+  return out;
+}
+
+// A question is read differently from a note: Chinese words in it are only kept when the knowledge base (or a list of harmless words) knows them,
+// so pairs that cross a word boundary do not count as unknown words. Characters no known word covers become unknown words
+// (医生, 飞行员, 天气), which is how off-topic Chinese questions are refused.
+function queryTokens(question, ix) {
+  const out = [];
+  const known = (w) => ix.VOCAB.has(w) || OUTLOOK_FILLER.has(w) || VAGUE.has(w) || ROLES.has(w);
+  for (const w of (String(question).toLowerCase().match(/[\p{L}\p{N}]+/gu) || [])) {
+    for (const piece of (w.match(/[㐀-鿿]+|[^㐀-鿿]+/g) || [])) {
+      if (!CJK.test(piece)) { if (piece.length > 1 && !STOP.has(piece)) out.push(stem(piece)); continue; }
+      const cov = new Array(piece.length).fill(false);
+      for (let i = 0; i < piece.length - 1; i++) { const bg = piece[i] + piece[i + 1]; if (known(bg)) { out.push(bg); cov[i] = cov[i + 1] = true; } }
+      let run = '';
+      for (let i = 0; i <= piece.length; i++) {
+        const c = piece[i];
+        if (c !== undefined && !cov[i] && !ZH_DROP.has(c)) run += c; else { if (run.length >= 2) out.push(run); run = ''; }
+      }
+    }
+  }
+  return out;
 }
 
 // ---- keyword index (BM25) built once per cold start, one for each language ----
-function buildIndex(kb) {
+function buildIndex(kb, intentWords) {
   const DOCS = kb.chunks.map((c) => {
     const t = tokens(`${c.title} ${c.title} ${c.keywords} ${c.text}`);
     const tf = new Map(); t.forEach((w) => tf.set(w, (tf.get(w) || 0) + 1));
@@ -58,22 +99,26 @@ function buildIndex(kb) {
   const VOCAB = new Set(DF.keys());
   // Words like pay, salary, demand or "how long" only describe what is being asked. They match many chunks, so on their own they must not
   // count as a trade topic: "how much does a doctor earn" has no trade word and is refused.
-  const INTENT = new Set(); kb.chunks.forEach((c) => { if (c.generic) tokens(c.generic).forEach((w) => INTENT.add(w)); });
+  const INTENT = new Set(); if (intentWords) tokens(intentWords).forEach((w) => INTENT.add(w)); else kb.chunks.forEach((c) => { if (c.generic) tokens(c.generic).forEach((w) => INTENT.add(w)); });
   const BYID = new Map(kb.chunks.map((c) => [c.id, c]));
   return { DOCS, AVG, DF, N: DOCS.length, VOCAB, INTENT, BYID };
 }
-const IDX = { en: buildIndex(KB), ms: buildIndex(KB_MS) };
+// Chinese: the words that only describe what is asked (pay, years, training...), so they never count as a trade topic on their own
+const ZH_INTENT = '薪资 工资 薪水 收入 月薪 起薪 待遇 多少 多久 几年 年数 中位 位数 平均 均数 前景 发展 晋升 升职 未来 机会 需求 培训 课程 学习 时间 要求 条件 职业 职位 路径 以后 将来';
+const IDX = { en: buildIndex(KB), ms: buildIndex(KB_MS), zh: buildIndex(KB_ZH, ZH_INTENT) };
 
 const VAGUE = new Set(['malaysia', 'malaysian', 'job', 'career', 'work', 'worker', 'worke', 'skill', 'good', 'best', 'high', 'year', 'level', 'young', 'student',
-  'kerja', 'pekerjaan', 'kerjaya', 'pekerja', 'kemahiran', 'baik', 'terbaik', 'tinggi', 'tahun', 'tahap', 'muda', 'pelajar']);   // too general to show the question is about one of the trades
+  'kerja', 'pekerjaan', 'kerjaya', 'pekerja', 'kemahiran', 'baik', 'terbaik', 'tinggi', 'tahun', 'tahap', 'muda', 'pelajar',
+  ...tokens('工作 职业 技能 马来西亚 学生 青年 年轻 最好')]);   // too general to show the question is about one of the trades
 const ROLES = new Set(['supervisor', 'foreman', 'manager', 'setter', 'programmer', 'advisor', 'senior', 'lead', 'inspector', 'promoted',
-  'penyelia', 'mandur', 'pengurus', 'penasihat', 'juruperiksa', 'kanan', 'pangkat']);
-const DEICTIC = /\b(this|that|my)\s+(job|trade|career|work|course|role)\b|\bthis one\b|\b(kerja|pekerjaan|kerjaya|bidang|kursus|peranan)\s+(ini|itu)\b/i;
-const PERSONAL = /\b(i|my|me|this|that job|it|they|someone|a person|workers?|saya|aku|ini|itu|pekerja|seseorang)\b/i;   // "how much will I earn", not "which job pays the most"
-const OUTLOOK_FILLER = new Set(tokens('expected expect prospect prospects prospective prospectives typical average starting entry possible chance chances opportunity opportunities progress advance grow growth earning earnings jangkaan dijangka prospek purata permulaan peluang kemajuan kemungkinan biasa mula nanti kelak mungkin agak'));
+  'penyelia', 'mandur', 'pengurus', 'penasihat', 'juruperiksa', 'kanan', 'pangkat',
+  ...tokens('主管 经理 领班 督导 检查员 高级 晋升 升职')]);
+const DEICTIC = /\b(this|that|my)\s+(job|trade|career|work|course|role)\b|\bthis one\b|\b(kerja|pekerjaan|kerjaya|bidang|kursus|peranan)\s+(ini|itu)\b|[这该]个?[份门种]?(工作|职业|行业|课程|职位)|这个/i;
+const PERSONAL = /\b(i|my|me|this|that job|it|they|someone|a person|workers?|saya|aku|ini|itu|pekerja|seseorang)\b|我|这份|这个|它|他们|工人|工作者/i;   // "how much will I earn", not "which job pays the most"
+const OUTLOOK_FILLER = new Set(tokens('预期 预计 前景 平均 起薪 入门 可能 机会 发展 增长 大概 大约 以后 将来 未来 expected expect prospect prospects prospective prospectives typical average starting entry possible chance chances opportunity opportunities progress advance grow growth earning earnings jangkaan dijangka prospek purata permulaan peluang kemajuan kemungkinan biasa mula nanti kelak mungkin agak'));
 
 function retrieveIn(ix, question, trade) {
-  const q = [...new Set(tokens(question))];
+  const q = [...new Set(queryTokens(question, ix))];
   if (!q.length) return { ok: false, score: 0, coverage: 0, hits: [] };
   const known = q.filter((w) => ix.VOCAB.has(w));
   const roleWord = !!trade && q.some((w) => ROLES.has(w));   // on a trade page, "how many years to become a supervisor" is about that trade
@@ -94,17 +139,17 @@ function retrieveIn(ix, question, trade) {
     return { chunk: d.chunk, score: s };
   }).filter((x) => x.score > 0).sort((a, b2) => b2.score - a.score);
   const top = scored[0] ? scored[0].score : 0;
-  return { ok: topical && top >= MIN_SCORE && coverage >= MIN_COVERAGE, score: +top.toFixed(2), coverage: +coverage.toFixed(2), hits: scored.slice(0, TOP_K) };
+  return { ok: topical && top >= MIN_SCORE && coverage >= (ix === IDX.zh ? 0.6 : MIN_COVERAGE), score: +top.toFixed(2), coverage: +coverage.toFixed(2), hits: scored.slice(0, TOP_K) };
 }
 
 // English questions are searched in the English notes. In Malay mode the question is searched in both, the better match wins,
 // and the text handed to the AI is always the Malay version of the matching notes (the same ids exist in both).
 function retrieve(question, trade, lang) {
   const en = retrieveIn(IDX.en, question, trade);
-  if (lang !== 'ms') return en;
-  const ms = retrieveIn(IDX.ms, question, trade);
-  const pick = (en.ok && !ms.ok) ? en : (ms.ok && !en.ok) ? ms : (en.score > ms.score ? en : ms);
-  return { ...pick, hits: pick.hits.map((h) => ({ chunk: IDX.ms.BYID.get(h.chunk.id) || h.chunk, score: h.score })) };
+  if (lang !== 'ms' && lang !== 'zh') return en;
+  const other = retrieveIn(IDX[lang], question, trade);
+  const pick = (en.ok && !other.ok) ? en : (other.ok && !en.ok) ? other : (en.score > other.score ? en : other);
+  return { ...pick, hits: pick.hits.map((h) => ({ chunk: IDX[lang].BYID.get(h.chunk.id) || h.chunk, score: h.score })) };
 }
 
 // ---- small per-IP limiter (best effort: serverless instances do not share memory) ----
@@ -128,6 +173,7 @@ Rules you must always follow:
 const LANGUAGE = {
   en: 'Reply in the same language as the question (English or Malay).',
   ms: 'Reply in Bahasa Melayu (standard Malaysian Malay) in simple everyday words, whatever language the question uses. Keep names such as EV, CNC, DOSM, ADTEC, JPK and course titles as they are written in the context.',
+  zh: 'Reply in Simplified Chinese as used in Malaysia (简体中文) in simple everyday words, whatever language the question uses. Keep names such as EV, CNC, DOSM, ADTEC, JPK, RM amounts and course titles as they are written in the context.',
 };
 
 async function askGemini(question, history, hits, lang) {
@@ -169,12 +215,12 @@ async function handler(req, res) {
   if (!body || typeof body.message !== 'string') { res.statusCode = 400; return res.end(JSON.stringify({ error: 'bad_request' })); }
   const question = body.message.trim().slice(0, MAX_Q);
   if (!question) { res.statusCode = 400; return res.end(JSON.stringify({ error: 'empty' })); }
-  const lang = body.lang === 'ms' ? 'ms' : 'en';
+  const lang = body.lang === 'ms' || body.lang === 'zh' ? body.lang : 'en';
   const say = TEXT[lang];
   const ip = String((req.headers && (req.headers['x-forwarded-for'] || '')) || '').split(',')[0].trim() || 'unknown';
   res.setHeader('Content-Type', 'application/json');
   if (limited(ip)) { res.statusCode = 429; return res.end(JSON.stringify({ error: 'rate', answer: say.rate })); }
-  if (/^\s*(hi|hello|hey|hai|helo|salam|assalamualaikum|selamat (pagi|petang|malam)|good (morning|afternoon|evening)|thanks?|thank you|terima kasih)\b[\s!.,?]*$/i.test(question)) {
+  if (/^\s*(hi|hello|hey|hai|helo|salam|assalamualaikum|selamat (pagi|petang|malam)|good (morning|afternoon|evening)|thanks?|thank you|terima kasih)\b[\s!.,?]*$|^\s*(你好|您好|嗨|哈喽|谢谢|多谢)[\s!！。.,，?？]*$/i.test(question)) {
     return res.end(JSON.stringify({ answer: say.greeting, sources: [], refused: false }));
   }
   const history = Array.isArray(body.history) ? body.history.filter((m) => m && typeof m.text === 'string' && (m.role === 'user' || m.role === 'assistant')) : [];

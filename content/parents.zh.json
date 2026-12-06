@@ -1,0 +1,78 @@
+{
+  "title": "给家长",
+  "lead": "家长常常问，人工智能 (AI) 会不会抢走孩子的饭碗。没有人能保证任何一份工作绝对安全，我们也不会这样保证。以下用简单的话，告诉您我们读到的资料实际上怎么说。",
+  "sections": [
+    {
+      "title": "工作保障：AI 如何改变工作",
+      "paragraphs": [
+        "AI 通常是先改变一份工作里的任务，然后才会取代这份工作。国际劳工组织 (ILO) 2025年的研究发现，全球每四名工人中，就有一人所属的职业在某种程度上接触到生成式 AI。研究指出，最有可能出现的影响是工作转型，而不是被取代，因为大多数职业仍然需要人的参与。国际货币基金组织 (IMF) 在2024年估计，全球约40%的工作会接触到 AI。接触到 AI，并不等于失去工作。"
+      ],
+      "bullets": [
+        "真实的风险：重复性的任务会最先被取代。Jabil Malaysia 的一名高层在 New Straits Times（2026年）撰文指出，槟城的工厂正在把取放和人工焊接等任务自动化。IMF 也警告，在一些接触到 AI 的工作中，AI 可能会降低需求或工资。",
+        "学生可以做什么：学习该行业的数码技能，在取得第一个资格后继续学习，并争取从事需要发现和解决问题的工作，而不只是重复同一项任务。这是我们的建议，不是资料来源中的研究结果。"
+      ]
+    },
+    {
+      "title": "AI 不容易取代的东西：人的技能",
+      "paragraphs": [
+        "The Star（2026年5月）和 New Straits Times（2026年6月）引述的马来西亚雇主表示，他们希望员工具备技术技能，同时也有排除故障、沟通、团队合作和数码应用能力。我们无法从这些资料来源证明任何一项任务是安全的。这些只是雇主说他们正在寻找的技能。"
+      ],
+      "bullets": [
+        "在我们的三条路径所展示的工作中，这些技能体现在：当情况和手册所说的不一样时，判断该怎么做；安全地使用工具和机器；向客户或同事说明故障或计划；以及让工作配合实际的地点。这是我们对职业卡内容的解读。"
+      ]
+    },
+    {
+      "title": "与我们的三条路径相关的未来职位",
+      "paragraphs": [],
+      "bullets": [
+        "电动车技术员：马来西亚的目标是在2030年让电动车占汽车销量的15%，2050年达到80%，电动车销量也从2022年的2,631辆增加到2023年的10,159辆（MIDA，2024年）。2023年，一名部长表示必须解决电动车技术工人短缺的问题。课程页面上的职位有：电动、混合动力或轻型车辆维修技术员、维修主管和维修顾问。",
+        "CNC操作员：自由马来西亚今日 (Free Malaysia Today) 的一则报道（2025年12月）列出，精密机械师和机器人技术员是2030年国家工业大蓝图所需要的职位；The Star（2026年5月）也把自动化技术员和工业机器操作员列为关键职位。课程页面上的职位有：CNC技术员、CNC编程员和质量控制。",
+        "木工：The Star（2026年5月）把建筑业列为带动技职教育毕业生需求的行业之一，而建筑业发展局 (CIDB) 的 CAP30 计划，目标是让所有建筑工人都取得认证（The Star，2026年2月）。国家技能注册册列出的职位有高级木工、木工主管和模板领班等。"
+      ],
+      "after": "这些只是方向，不是保证。每条路径的薪资、培训时间和需求，都在它的「职业」面板里，并附有资料来源。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ILO: Generative AI and Jobs: A Refined Global Index of Occupational Exposure (Working Paper 140), 20 May 2025",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+    },
+    {
+      "label": "IMF: AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity, 14 Jan 2024",
+      "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity"
+    },
+    {
+      "label": "New Straits Times: Advancing manufacturing talent in the age of automation (opinion column), 24 Jun 2026",
+      "url": "https://www.nst.com.my/amp/business/insight/2026/06/1471304/advancing-manufacturing-talent-age-automation"
+    },
+    {
+      "label": "The Star: Industrial boom fuels TVET talent demand, 6 May 2026",
+      "url": "https://www.thestar.com.my/news/nation/2026/05/06/industrial-boom-fuels-tvet-talent-demand"
+    },
+    {
+      "label": "MIDA: Powering the Future of Electric Mobility: Advancing Innovation through TVET Excellence, 2 Dec 2024",
+      "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    },
+    {
+      "label": "The Star: Zafrul: address lack of skilled EV workers quickly, 23 Nov 2023",
+      "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+      "label": "Free Malaysia Today: TVET and STEM to spearhead Malaysia's NIMP 2030 push, 31 Dec 2025",
+      "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+      "label": "The Star: CIDB plan for the construction sector (CAP30), 25 Feb 2026",
+      "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+      "label": "JPK Standard Registry, version 19 May 2026 (job titles and levels)",
+      "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+      "label": "TVET Madani: example courses STEH03 (EV), SFPP03 (CNC) and SCBK03 (carpentry)",
+      "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+  ],
+  "sourcesNote": "其中有些是新闻报道或评论专栏，所以它们反映的是业内人士的说法，而不是有保证的结果。"
+}

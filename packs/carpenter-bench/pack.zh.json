@@ -1,0 +1,340 @@
+{
+  "id": "carpenter-bench",
+  "title": "木工",
+  "tagline": "先看清这份工作，再做选择。",
+  "intro": "看看木工的工作台，点击各件工具，了解一名木工实际做些什么。",
+  "steps": [
+    "转动透明的工作台。",
+    "看看摆在上面的工具。",
+    "点击一件工具，了解木工如何使用它。"
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/bench_glass_web.glb",
+      "caption": "一张传统的木工工作台（由Hi3D生成的AI插图）。",
+      "loadText": "正在载入工作台",
+      "noCenter": true,
+      "minDist": 1,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 18,
+      "envIntensity": 1.3,
+      "metalness": 0.2
+    },
+    "inside": {
+      "file": "models/bench_tools_placed_web.glb",
+      "caption": "木工的手工工具（由Hi3D生成的AI插图）。",
+      "loadText": "正在载入工具",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "透明的工作台：只显示轮廓，上面的工具是实心的（由Hi3D生成的AI插图）。",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.06,
+    "rim": 1.2,
+    "rimPower": 1.7,
+    "tint": [
+      0.8,
+      0.91,
+      1
+    ]
+  },
+  "hotspots": [
+    {
+      "id": "jack-plane",
+      "title": "粗刨",
+      "short": "刨平并塑形木材",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "刨子能从木板上刨下薄薄的刨花。木工用它把木头刨得平整、光滑，并达到合适的厚度。",
+      "technician": "木材修饰是国家标准的核心单元，包括装饰工作、修饰工作和修复工作，需要选择并使用工具和设备来完成。",
+      "learn": "国家技能标准：木工与细木工，3级。单元 C06，木材修饰工程（120培训小时）。",
+      "note": "标准没有提到刨子，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+          "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "chisels",
+      "title": "凿子",
+      "short": "凿出榫接并修整",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "凿子能削去少量木头。木工用凿子修整榫接，让两块木头紧密吻合。",
+      "technician": "Sijil Teknologi Binaan Berasaskan Kayu 的课程说明，把制作榫接 (tanggam) 列为培训内容之一。",
+      "learn": "课程例子：瓜拉登嘉楼 ADTEC 的 SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。",
+      "note": "课程页面没有提到凿子，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+          "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+        }
+      ]
+    },
+    {
+      "id": "back-saw",
+      "title": "夹背锯",
+      "short": "锯得直又整齐",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "夹背锯的上边有一条坚硬的金属条，所以能锯得笔直。木工用它锯榫接里的精细切口。",
+      "technician": "课程说明把制作榫接 (tanggam)，以及建造木框架、地板和门，列为培训内容。",
+      "learn": "课程例子：瓜拉登嘉楼 ADTEC 的 SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。",
+      "note": "课程页面没有提到锯子，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+          "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+        }
+      ]
+    },
+    {
+      "id": "mallet",
+      "title": "木槌",
+      "short": "敲打而不伤木",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "木槌是一种软锤。木工用它敲打凿子，也用它把榫接敲合，不会压坏木头。",
+      "technician": "课程说明把制作榫接 (tanggam) 列为培训内容之一。",
+      "learn": "课程例子：瓜拉登嘉楼 ADTEC 的 SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。",
+      "note": "课程页面没有提到木槌，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+          "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+        }
+      ]
+    },
+    {
+      "id": "bar-clamp",
+      "title": "条形夹",
+      "short": "把木件夹在一起",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "夹具在胶水变干时，或在切割和安装木件时，把木块压紧在一起。",
+      "technician": "国家标准包括木材安装工程，例如安装门、窗和楼梯，这些工作需要把部件准确地固定并安装。",
+      "learn": "国家技能标准：木工与细木工，3级。单元 C05，木材安装工程（90培训小时）。",
+      "note": "标准没有提到夹具，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+          "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "try-square",
+      "title": "直角尺",
+      "short": "检查角是否成直角",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "直角尺有两条边，刚好成直角。木工用它画线，并检查角是否成直角。",
+      "technician": "标准指出，门窗的木材安装工作需要精确测量的技能。",
+      "learn": "国家技能标准：木工与细木工，3级。单元 C05，木材安装工程（90培训小时）。",
+      "note": "标准没有提到直角尺，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+          "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "marking-gauge",
+      "title": "划线规",
+      "short": "按设定距离划线",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "划线规能在木板上，距边缘一个精确的距离处划出一条线，让每一刀都从同一条基准线开始。",
+      "technician": "标准指出，木材安装工作需要精确测量的技能。",
+      "learn": "国家技能标准：木工与细木工，3级。单元 C05，木材安装工程（90培训小时）。",
+      "note": "标准没有提到划线规，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+          "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+        }
+      ]
+    },
+    {
+      "id": "bench-vise",
+      "title": "台虎钳",
+      "short": "固定木头",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "facing": [
+        0,
+        1,
+        0
+      ],
+      "what": "台虎钳牢牢夹住木板，让木工的双手都空出来锯、刨或凿。",
+      "technician": "木工与细木工涵盖门、窗和楼梯的安装，以及木工的修饰工作。",
+      "learn": "国家技能标准：木工与细木工，3级（已确认单元 C05 和 C06）。",
+      "note": "标准没有提到台虎钳，所以这张卡片只作一般说明。",
+      "sources": [
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+          "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+        },
+        {
+          "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+          "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+        }
+      ]
+    }
+  ],
+  "career": {
+    "title": "一名木工做什么？",
+    "lead": "木工负责塑形、拼接、安装和修饰木材，建造门、窗、楼梯、地板和屋顶框架等。",
+    "bullets": [
+      "国家标准「木工与细木工」(BC-035-3:2016) 为3级。同一份登记册还列有一项3级家具标准（家具生产操作，RB-050-3:2012）。",
+      "其中两个单元已获确认：木材安装工程（门、窗和木楼梯，90培训小时）和木材修饰工程（装饰、修饰和修复工作，120培训小时）。",
+      "一个课程例子：瓜拉登嘉楼 ADTEC JTM 的 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03)。学员可获得马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，课程为期18个月。入学资格：17至35岁的马来西亚公民。",
+      "课程页面列出木工机械、制作榫接，以及建造木屋顶框架、地板、门框和墙壁。其职业路径包括木结构建筑工人，以及装饰或家具制作人员。"
+    ],
+    "note": "这只是一个例子，不是推荐。申请前请到官方网页查看最新的招生和入学要求。标准中的其他单元没有经过查核。",
+    "sources": [
+      {
+        "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+        "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+      },
+      {
+        "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+        "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+      },
+      {
+        "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+        "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+      },
+      {
+        "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+        "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+      }
+    ]
+  },
+  "parents": {
+    "title": "给家长",
+    "lead": "以下是官方数据显示的马来西亚技能培训情况，供您参考。",
+    "facts": [
+      {
+        "text": "技职教育 (TVET) 毕业生的就业率在大多数领域超过95%。2024年，ICT毕业生的就业率为96.5%。",
+        "source": {
+          "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+          "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+        }
+      },
+      {
+        "text": "2020年至2023年间，有565,756名SPM毕业生没有继续接受高等教育（四个年度数字的总和）。",
+        "source": {
+          "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+          "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+        }
+      },
+      {
+        "text": "木工与细木工设有3级的官方国家技能标准，另有相关的家具生产标准，涵盖2至5级。",
+        "source": {
+          "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+          "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": "关于这个示范与AI的使用",
+    "paragraphs": [
+      "Try-a-Trade 让年轻人在选择之前，先用3D探索一项技能行业。这个示范目前涵盖三个行业：电动车技术员、CNC操作员和木工。其他行业也可以用同样的方式加入。",
+      "这些3D模型由Hi3D (hi3d.ai) 生成：参考图像再由Hi3D转换成3D。它们是AI生成的插图，不是工程模型，也与任何品牌无关。",
+      "每张卡片上「技术员的工作」这几行内容，来自马来西亚官方的技能文件，链接列在「来源」之下。简单的「它的作用」这几行是我们团队撰写的一般性说明，仍需团队做最后审核。",
+      "我们预期，用3D了解一个行业，能帮助年轻人和家长理解它。我们还没有衡量过这一点。",
+      "这个示范本身没有账户，也不使用追踪。可选的聊天助手会把你输入的问题发送到Google的Gemini服务以获取回答，而在Google的免费方案下，这些文字可能被用来改进其产品，所以请不要输入个人资料。"
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    {
+      "id": "ev-technician",
+      "label": "电动车技术员",
+      "enabled": true
+    },
+    {
+      "id": "cnc-operator",
+      "label": "CNC操作员",
+      "enabled": true
+    },
+    {
+      "id": "carpenter-bench",
+      "label": "木工",
+      "enabled": true
+    }
+  ]
+}

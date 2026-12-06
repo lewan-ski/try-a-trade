@@ -1,0 +1,1369 @@
+{
+ "built": "2026-12-05",
+ "trades": {
+  "ev-technician": {
+   "id": "ev-technician",
+   "label": "电动车技术员",
+   "person": "一名电动车技术员",
+   "like": "汽车与科技",
+   "why": "你喜欢汽车和科技。电动车技术员负责诊断和维修电动车：电池、电动机，以及控制它们的电子系统。",
+   "line": "检查、诊断和维修电动车",
+   "work": "检查电动车、找出故障，并按照厂商手册更换电池、电动机和逆变器等零件",
+   "keywords": "car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi 电动车 汽车 电池 电动机 充电 电子 科技 维修 修理 技术员 机械 车厂 环保 故障 诊断 零件 逆变器 新能源",
+   "course": "吉隆坡的一个例子：ADTEC JTM 吉隆坡校区 (ILP Kuala Lumpur) 开设了一个为期18个月的课程，毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。",
+   "courseSource": {
+    "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+   }
+  },
+  "cnc-operator": {
+   "id": "cnc-operator",
+   "label": "CNC操作员",
+   "person": "一名CNC操作员",
+   "like": "机器与精准",
+   "why": "你喜欢机器和精准。CNC操作员负责设置并操作由计算机控制的机器，把金属零件切削成精确的尺寸。",
+   "line": "设置并操作由计算机控制的机器，把金属零件切削成精确的尺寸",
+   "work": "阅读技术图纸，安装切削刀具和工件，运行CNC程序并检查完成的零件",
+   "keywords": "machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat 机器 机械 计算机 电脑 编程 程序 精准 金属 工厂 制造 工程 图纸 切削 铣床 车床 机器人 测量 零件",
+   "course": "一个课程例子：位于柔佛巴西古当的 ADTEC JTM 巴西古当 (ILP Pasir Gudang) 开设的 Sijil Teknologi Pembuatan Pemesinan (SFPP03)。毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，修读期为27个月。入学条件：17至35岁的马来西亚公民。",
+   "courseSource": {
+    "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+   }
+  },
+  "carpenter-bench": {
+   "id": "carpenter-bench",
+   "label": "木工",
+   "person": "一名木工",
+   "like": "木工手艺",
+   "why": "你喜欢木工活，也喜欢动手。木工负责把木材塑形、接合、安装和修饰，用来做门、窗、楼梯、地板和屋顶框架。",
+   "line": "把木材塑形、接合、安装和修饰，用来做门、窗、楼梯、地板和屋顶框架",
+   "work": "使用手工具和木工机器制作榫接，并建造木框架、地板、门框和墙壁",
+   "keywords": "wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan 木工 木材 木头 家具 建筑 房子 门窗 楼梯 手工 手艺 工具 设计 制作 屋顶 地板 木匠",
+   "course": "一个课程例子：位于瓜拉登嘉楼的 ADTEC 瓜拉登嘉楼 (ADTEC Kuala Terengganu) 开设的 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03)。毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，修读期为18个月。入学条件：17至35岁的马来西亚公民。",
+   "courseSource": {
+    "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+   }
+  }
+ },
+ "faq": [
+  {
+   "trade": "ev-technician",
+   "key": "do",
+   "q": "电动车技术员做什么？",
+   "a": "电动车技术员负责检查、诊断和维修电动车，并按照厂商手册更换电池、电动机和逆变器等零件。",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "key": "train",
+   "q": "怎样接受培训？",
+   "a": "吉隆坡的一个例子：ADTEC JTM 吉隆坡校区 (ILP Kuala Lumpur) 开设了一个为期18个月的课程，毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。这只是一个例子，不是推荐。申请前，请到官方页面查看最新的招生和入学条件。国家技能标准和职位名称在「职业」面板里。",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "q": "官方数据怎么说？",
+   "a": "大多数领域的技职教育 (TVET) 毕业生就业率超过95%。信息通信科技 (ICT) 毕业生在2024年的就业率为96.5%。2020年至2023年间，有565,756名SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。电动车工作也有官方的国家技能标准（包括纯电动车诊断与维修、充电站安装，以及电动车和混合动力车的保养）。",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pay",
+   "q": "这份工作薪资多少？",
+   "a": "电动车技术员没有官方的薪资数据。初级技术员的招聘广告显示每月约RM1,700至RM2,300，另有一则新车电动车技术员的广告显示RM2,000至RM3,500。马来西亚统计局 (DOSM) 2025年所有手艺行业的中位数是RM2,173。这些只是小样本的例子，不是保证。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pathway",
+   "q": "以后能晋升到什么职位？",
+   "a": "课程页面列出了服务技术员、服务主管和服务顾问。若要向 MBOT 注册，合格技术员 (Qualified Technician) 需要 MQF 3级至5级的资格，之后认证技术员 (Certified Technician) 需要3年工作经验并通过评估。没有官方资料说明确切的晋升步骤。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "time",
+   "q": "培训要多久？",
+   "a": "ADTEC 吉隆坡的课程为期18个月（马来西亚技能证书 3级）。TVETMARA 野新计划在2026年7月至12月开办3年制的电动车文凭课程，目前仍待批准。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ],
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "demand",
+   "q": "这份工作有需求吗？",
+   "a": "马来西亚的目标是在2030年让电动车占车辆销量的15%（MIDA，2024年），而电动车销量已从2022年的2,631辆增加到2023年的10,159辆。2023年，政府表示熟练的电动车人才供不应求。这些都不能保证你一定有工作。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "years",
+   "q": "晋升要多少年？",
+   "a": "官方没有规定确切的年数，因人而异，也要看雇主。招聘广告要求：服务顾问约1年经验，维修车间主管3至5年，维修车间经理则要4年加上2年经理经验。MBOT 的认证技术员 (Certified Technician) 阶段需要3年。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "do",
+   "q": "CNC操作员做什么？",
+   "a": "CNC操作员负责设置并操作由计算机控制的机器，把金属零件切削成图纸上的尺寸。国家标准列出了称职的人能做到的八项工作。",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "train",
+   "q": "怎样接受培训？",
+   "a": "一个课程例子：位于柔佛巴西古当的 ADTEC JTM 巴西古当 (ILP Pasir Gudang) 开设的 Sijil Teknologi Pembuatan Pemesinan (SFPP03)。毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，修读期为27个月。入学条件：17至35岁的马来西亚公民。这只是一个例子，不是推荐。申请前，请到官方页面查看最新的招生和入学条件。国家技能标准和职位名称在「职业」面板里。",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "q": "官方数据怎么说？",
+   "a": "大多数领域的技职教育 (TVET) 毕业生就业率超过95%。信息通信科技 (ICT) 毕业生在2024年的就业率为96.5%。2020年至2023年间，有565,756名SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。CNC机械加工有官方的国家技能标准，路径清晰、循序渐进：2级操作、3级CNC操作、4级设计与编程、5级管理。",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pay",
+   "q": "这份工作薪资多少？",
+   "a": "CNC操作员没有官方的薪资数据。欢迎应届毕业生或SPM毕业生的招聘广告显示每月RM2,000至RM3,000。马来西亚统计局 (DOSM) 2025年机器操作员的中位数是RM2,083。这些只是小样本的例子，不是保证。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pathway",
+   "q": "以后能晋升到什么职位？",
+   "a": "JPK 的登记册列有2级至5级的CNC技能，最高到编程开发与管理。课程页面列出了CNC技术员、CNC程序员和品质管制的工作。若要向 MBOT 注册：先成为合格技术员 (Qualified Technician)，有3年工作经验后可成为认证技术员 (Certified Technician)。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "time",
+   "q": "培训要多久？",
+   "a": "ADTEC 巴西古当的课程为期27个月（马来西亚技能证书 3级），招收17至35岁的马来西亚公民。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "demand",
+   "q": "这份工作有需求吗？",
+   "a": "Free Malaysia Today（2025年12月）指出，NIMP 2030 将需要精密机械技工，而 MIDA 也报告电子和机械领域人手短缺。目前没有针对CNC机械技工的官方人数预测，这些也都不能保证你一定有工作。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "years",
+   "q": "晋升要多少年？",
+   "a": "官方没有规定确切的年数，因人而异，也要看雇主。招聘广告要求：调机员和程序员1至3年经验，生产主管3年或以上，品管检验员则是应届毕业生至最多2年经验。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "do",
+   "q": "木工做什么？",
+   "a": "木工负责把木材塑形、接合、安装和修饰，用来做门、窗、楼梯、地板和屋顶框架等东西。",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "train",
+   "q": "怎样接受培训？",
+   "a": "一个课程例子：位于瓜拉登嘉楼的 ADTEC 瓜拉登嘉楼 (ADTEC Kuala Terengganu) 开设的 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03)。毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，修读期为18个月。入学条件：17至35岁的马来西亚公民。这只是一个例子，不是推荐。申请前，请到官方页面查看最新的招生和入学条件。该标准的其他单元没有查证过。国家技能标准和职位名称在「职业」面板里。",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "q": "官方数据怎么说？",
+   "a": "大多数领域的技职教育 (TVET) 毕业生就业率超过95%。信息通信科技 (ICT) 毕业生在2024年的就业率为96.5%。2020年至2023年间，有565,756名SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。木材木工和细木工有官方的3级国家技能标准，另有相关的家具生产标准，涵盖2级至5级。",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pay",
+   "q": "这份工作薪资多少？",
+   "a": "木工没有官方的薪资数据。求职网站 AJobThing 显示，吉隆坡和雪兰莪的基本月薪为RM1,700至RM3,500，所以约RM1,700是起薪的最佳参考。马来西亚统计局 (DOSM) 2025年手艺行业的中位数是RM2,173。这些只是小样本的例子，不是保证。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pathway",
+   "q": "以后能晋升到什么职位？",
+   "a": "JPK 列出的职位有室内木工、高级木工和高级木工主管，以及模板木工、模板领班和结构主管。CIDB 为熟练工人提供认证 (SKKP)。目前没有官方资料说明如何成为承包商。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "time",
+   "q": "培训要多久？",
+   "a": "ADTEC 瓜拉登嘉楼的课程为期18个月（马来西亚技能证书 3级），招收17至35岁的公民。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "demand",
+   "q": "这份工作有需求吗？",
+   "a": "CIDB 的 CAP30 计划（2026年至2030年）旨在认证所有建筑工人，其学院每年培训约4,000名青年，就业率约85%。一位国会议员表示，麻坡占了家具出口的60%。目前没有针对木工的官方预测，也没有就业保证。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "years",
+   "q": "晋升要多少年？",
+   "a": "官方没有规定确切的年数，因人而异，也要看雇主。招聘广告要求：家具木工1年经验，主力木工3年，生产主管则要5年，其中包括2年的督导经验。详细内容在「职业」面板的「薪资与前景」里。",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ],
+   "chip": true
+  }
+ ],
+ "chunks": [
+  {
+   "id": "ev-technician:battery",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：电池组",
+   "text": "电池组。储存电力。功能：这是电动车的“油箱”。它储存驱动汽车的电力，位于车底地板下方较低的位置。技术员或工人的工作：技术员诊断电池故障，检查电池，必要时按照制造商的维修手册更换牵引电池组。学习途径：国家技能标准：纯电动车 (BEV) 诊断与修复，3级。",
+   "keywords": "EV technician Battery pack 电动车技术员 电池组 电池 储存 电力 故障 诊断 更换 维修 电动车 汽车 学习 培训 技能标准 车底",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:motor",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：电动机和变速箱",
+   "text": "电动机和变速箱。把电力变成动力。功能：电动机把电力变成运动，并驱动车轮。技术员或工人的工作：技术员更换牵引电机，并保养传动桥 (transaxle)，也就是把动力传到车轮的变速箱。学习途径：国家技能标准单元：电动传动系统修复（160培训小时）。",
+   "keywords": "EV technician Electric motor and gearbox 电动车技术员 电动机 变速箱 电机 马达 驱动 车轮 动力 传动 更换 保养 汽车 学习 培训 技能标准 电动车",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:power-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：电力电子装置",
+   "text": "电力电子装置。控制电力。功能：逆变器控制送往电动机的电力多少。车载充电器把市电转换成电池可以储存的类型。技术员或工人的工作：技术员更换逆变器单元和车载充电器 (OBC)。学习途径：国家技能标准单元 C02 和 C04 涵盖逆变器和车载充电器的更换。模型在这里显示了两个盒子。我们不声称哪个盒子是哪个。",
+   "keywords": "EV technician Power electronics 电动车技术员 电力电子 逆变器 充电器 车载充电器 电子 控制 电力 更换 电动机 电池 汽车 学习 培训 技能标准",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, inverter replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C02, on-board charger replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:charging-port",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：充电口",
+   "text": "充电口。插上充电的地方。功能：这是你插上插头为汽车充电的插座。技术员或工人的工作：国家技能标准包括一项单独的标准，涵盖电动车充电站的安装与维护。学习途径：JPK 和 MARii 制定了电动车技能标准，包括充电站的安装与维护。",
+   "keywords": "EV technician Charging port 电动车技术员 充电口 充电 充电站 插座 插头 安装 维护 电动车 汽车 学习 培训 技能标准 电力",
+   "sources": [
+    {
+     "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:hv-cables",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：橙色高压电缆",
+   "text": "橙色高压电缆。输送电力。功能：在大多数电动车中，橙色电缆标示高压线路。它们在电池、逆变器和电动机之间输送电力。技术员或工人的工作：技术员在电池系统工作中更换高压电缆。学习途径：国家技能标准单元 C02 包括高压电缆更换。",
+   "keywords": "EV technician Orange high-voltage cables 电动车技术员 橙色电缆 高压电缆 高压 电缆 电线 线路 电池 逆变器 电动机 更换 汽车 学习 培训 技能标准 安全",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:battery-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "电动车技术员：电池电子系统",
+   "text": "电池电子系统。协助管理电池。功能：这些盒子是连接高压电池的电子系统的一部分。技术员或工人的工作：标准列出了电池管理系统、预充电控制系统和 DC-DC 转换器的相关工作。学习途径：国家技能标准单元 C02（240培训小时）。模型没有显示哪个盒子是哪个，所以这张卡片保持一般性说明。",
+   "keywords": "EV technician Battery electronics 电动车技术员 电池电子 电池管理系统 预充电 转换器 电子 高压电池 电池 电子系统 汽车 学习 培训 技能标准 电动车",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:career",
+   "trade": "ev-technician",
+   "type": "career",
+   "title": "电动车技术员：工作与培训路径",
+   "text": "电动车技术员做什么？一名电动车技术员按照制造商手册检查、诊断和修理电动车，更换电池、电动机和逆变器等零件。国家技能标准有5个核心单元：定期保养、电池管理、冷却、电动传动系统和车间监督。吉隆坡的例子：ADTEC JTM Kuala Lumpur 校区 (ILP Kuala Lumpur) 开办一项18个月的课程，毕业后获颁马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。该课程页面列出的职称有：电动/混合动力/轻型车辆维修技术员、维修主管和维修顾问。这只是一个例子，不是推荐。申请前，请到官方网页查看最新的招生和入学条件。",
+   "keywords": "EV technician job career course training study level skill certificate apply entry car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi 电动车技术员 工作 职业 课程 培训 学习 证书 技能证书 申请 入学 要求 汽车 电动车 电池 电动机 充电 电子 维修 修理 技术 绿色 车间 吉隆坡 ADTEC",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:parents",
+   "trade": "ev-technician",
+   "type": "parents",
+   "title": "电动车技术员：给家长的资料",
+   "text": "以下是官方数据对马来西亚技能培训的说明。大多数领域的技职教育 (TVET) 毕业生就业率超过95%。信息与通信技术 (ICT) 毕业生在2024年达到96.5%。2020年至2023年间，有565,756名 SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。电动车工作已有官方国家技能标准（纯电动车诊断与修复、充电站安装、电动车和混合动力车维修）。",
+   "keywords": "EV technician parents parent employment jobs graduates TVET SPM 电动车技术员 家长 父母 就业 就业率 毕业生 技职教育 工作 前景 官方 数据 国家技能标准 升学 高等教育 SPM",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:interests",
+   "trade": "ev-technician",
+   "type": "interest",
+   "title": "电动车技术员：适合谁",
+   "text": "你喜欢汽车和科技。电动车技术员诊断和修理电动车：电池、电动机，以及控制它们的电子系统。",
+   "keywords": "EV technician interest interests like suit suits car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi 电动车技术员 兴趣 喜欢 适合 汽车 科技 电动车 电池 电动机 电子 修理 维修 技术 绿色 车间",
+   "sources": []
+  },
+  {
+   "id": "ev-technician:outlook-pay",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "电动车技术员：薪资与工资",
+   "text": "薪资：本演示没有电动车技术员的官方薪资数字。马来西亚统计局 (DOSM) 也没有公布。仅作粗略参考，DOSM 2025年针对较广泛的“工艺及相关行业工人”组别（马来西亚所有工艺行业，并非专指电动车）的数字是：每月中位数 RM2,173，平均数 RM2,619。2025年所有雇员的中位数是 RM2,940。DOSM 另一个称为“技术员”的组别，中位数为 RM3,852，平均数为 RM4,256。入门级数据来自招聘广告和求职网站（非官方）：Indeed Malaysia 上的初级技术员广告，在古晋显示每月 RM1,900 至 RM2,300，在关丹显示 RM1,700 至 RM2,200；吉隆坡一则新车电动车或汽车技术员的广告显示 RM2,000 至 RM3,500。Maukerja 上一则欢迎应届毕业生的初级汽车技术员广告显示 RM1,700 至 RM4,500 加加班费，范围非常大。Jobstreet 显示一家电动车公司的技术员职位每月 RM2,800 至 RM4,000，这是根据过往广告取的平均值。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资取决于雇主、地点和经验，这里的一切都不是薪资保证。",
+   "keywords": "EV technician gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 电动车技术员 薪资 工资 收入 多少钱 月薪 起薪 赚钱 待遇 中位数 平均数 薪水 马币 令吉 技术员",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 薪资 工资 收入 多少 多少钱 月薪 起薪 赚 待遇 中位数 平均数 职业 技术员",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-pathway",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "电动车技术员：未来职位与晋升之路",
+   "text": "未来职位与晋升之路：课程页面列出的职称有电动、混合动力或轻型车辆维修技术员、维修主管和维修顾问。向 MBOT（马来西亚技术专家委员会，Malaysian Board of Technologists）注册：合格技术员 (Qualified Technician) 需要MQF 3级至MQF 5级高级文凭的资格；认证技术员 (Certified Technician) 则需要在相关技术领域至少有3年工作经验，并通过评估。拥有学士学位的人可以注册为毕业技术专家 (Graduate Technologist)。本演示没有关于确切晋升步骤的官方资料，例如需要多少年才能成为车间经理或开设自己的车间。",
+   "keywords": "EV technician kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become 电动车技术员 未来职位 职业路径 前景 晋升 升职 发展 以后 主管 经理 创业 自己开店 文凭 学位 技术专家 注册 能做什么",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become 未来职位 职业 前景 晋升 升职 发展 路径 以后 主管 经理 创业 文凭 学位 能做什么",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-time",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "电动车技术员：培训需要多久",
+   "text": "培训多久：ADTEC JTM Kuala Lumpur 的示范课程 (STEH03) 需时18个月，毕业后获颁马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。另一条路径：TVETMARA 野新 (Jasin) 计划开办商用汽车工程技术（电动车）3年制文凭，包含6个月的工业培训。首批招生计划于2026年7月至12月进行，招收20名学生，有待 MQA 批准 (RTM Berita，2026年6月18日)。请到官方网页查看最新的招生情况。",
+   "keywords": "EV technician tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 电动车技术员 培训时间 多久 多长 几年 几个月 时间 学习 文凭 课程 期限 培训 18个月 野新",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 培训时间 多久 多长 几年 几个月 时间 学习 文凭 课程 培训 期限",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-demand",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "电动车技术员：工作需求与前景",
+   "text": "需求：马来西亚的目标是到2030年，电动车占整体行业销量的15%，到2050年达到80%，并在2025年前设立10,000个公共充电站（MIDA，2024年4月29日；同一网页还引用了另一个目标，即2030年达到20%，所以这些目标并不一致）。马来西亚汽车协会报告，2023年售出10,159辆电动车，高于2022年的2,631辆（MIDA，2024年12月）。2023年11月，国际贸易及工业部长表示必须解决电动车技术人才短缺的问题。同一份报道指出，根据人力资源部长2023年10月的书面答复，全国只有一人具备安装和维护电动车充电站的资格。这一切都不保证你能找到工作。",
+   "keywords": "EV technician permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it 电动车技术员 需求 工作机会 就业 前景 未来 人才短缺 缺人 好找工作 值得吗 趋势 增长 职位 充电站 销量",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it 需求 前景 工作机会 就业 好找工作 缺人 人才短缺 未来 值得吗 职业",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-years",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "电动车技术员：晋升需要多少年",
+   "text": "晋升需要多少年：官方没有规定年数：这因人而异，取决于个人、雇主、工作地点和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验，样本很小，所以只当作例子。广告要求：经销商的维修顾问约1年客户服务经验（优先），车间主管3至5年，车间经理职位则要4年车间运营经验加上2年车间经理经验。至于MBOT注册，认证技术员 (Certified Technician) 需要至少3年工作经验。",
+   "keywords": "EV technician how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor 电动车技术员 晋升 几年 多少年 升职 主管 经验 要求 车间经理 维修顾问 工作经验 资深 需要多久 年数",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor 晋升 几年 多少年 升职 经验 要求 主管 需要多久 年数 职业",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:spindle",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：主轴和电机",
+   "text": "主轴和电机。让刀具旋转。功能：顶部的电机带动主轴转动。主轴夹持切削刀具并使其高速旋转，这样就能切削金属。技术员或工人的工作：在CNC加工中心里，切削刀具旋转，工件则被夹紧固定不动。技术员在工作开始前装配切削刀具和配件。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。",
+   "keywords": "CNC operator Spindle and motor CNC操作员 主轴 电机 马达 切削 刀具 金属 机器 旋转 加工中心 工件 学习 培训 技能标准 机床",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-changer",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：自动换刀装置",
+   "text": "自动换刀装置。更换切削刀具。功能：圆形的刀库存放许多刀具。机器会为每个步骤挑选所需的刀具，所以一台机器可以不停机地钻孔、切削和成形。技术员或工人的工作：标准把加工中心描述为配备自动换刀装置。技术员装配切削刀具和配件。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。",
+   "keywords": "CNC operator Automatic tool changer CNC操作员 自动换刀 换刀 刀库 刀具 钻孔 切削 机器 金属 加工中心 学习 培训 技能标准 机床",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-holder",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：刀柄",
+   "text": "刀柄。夹持一把切削刀具。功能：刀柄夹持切削刀具，使它在主轴中保持笔直并夹紧。技术员或工人的工作：装配切削刀具和配件，是标准规定称职人员必须能够做到的八件事之一。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。标准没有提到刀柄，所以这张卡片保持一般性说明。",
+   "keywords": "CNC operator Tool holder CNC操作员 刀柄 夹持 刀具 切削 主轴 机器 金属 加工中心 学习 培训 技能标准 配件 机床",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:vise",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：虎钳",
+   "text": "虎钳。固定金属。功能：虎钳是一个坚固的夹具，在刀具切削时把金属件固定在原位。技术员或工人的工作：技术员在机器上安装工件。标准描述了一个把工件夹紧固定的工作台。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。",
+   "keywords": "CNC operator Vise CNC操作员 虎钳 夹具 夹紧 固定 金属 工件 机器 工作台 加工中心 学习 培训 技能标准 机床",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:work-table",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：工作台、导轨和滚珠丝杠",
+   "text": "工作台、导轨和滚珠丝杠。精确移动工件。功能：工作台承载虎钳和金属。导轨为它导向，滚珠丝杠让它以微小而精确的距离移动。技术员或工人的工作：技术员安装工件，操作机器，并对照图纸检查成品。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。标准没有提到导轨或滚珠丝杠，所以这张卡片保持一般性说明。",
+   "keywords": "CNC operator Table, rails and ball screw CNC操作员 工作台 导轨 滚珠丝杠 丝杠 精确 精度 移动 金属 工件 图纸 机器 加工中心 学习 培训 技能标准",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:control-panel",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：控制面板",
+   "text": "控制面板。操作员掌控的地方。功能：屏幕和按钮是操作员载入程序、启动和停止机器的方式。大红色按钮是紧急停止钮。技术员或工人的工作：技术员调取CNC程序并操作加工中心。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。",
+   "keywords": "CNC operator Control panel CNC操作员 控制面板 屏幕 按钮 程序 编程 紧急停止 电脑 机器 操作 加工中心 学习 培训 技能标准 安全",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:coolant",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：冷却液喷嘴",
+   "text": "冷却液喷嘴。让切削保持低温。功能：可弯曲的蓝色管子把冷却液对准切削刀具。它为刀具降温，并冲走金属碎屑。技术员或工人的工作：标准把机器的日常保养列为工作的一部分。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。标准没有提到冷却液喷嘴，所以这张卡片保持一般性说明。",
+   "keywords": "CNC operator Coolant nozzles CNC操作员 冷却液 喷嘴 冷却 降温 刀具 切削 金属碎屑 保养 机器 加工中心 学习 培训 技能标准 水管",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:chip-conveyor",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC操作员：排屑输送机",
+   "text": "排屑输送机。把金属碎屑运出去。功能：切削会产生许多细小的金属碎屑。输送机把它们运出机器，避免堆积。技术员或工人的工作：标准把加工中心的日常清理整顿列为工作的一部分。学习途径：国家技能标准单元：CNC加工中心操作（340培训小时）。标准没有提到排屑输送机，所以这张卡片保持一般性说明。",
+   "keywords": "CNC operator Chip conveyor CNC操作员 排屑 输送机 金属碎屑 碎屑 清理 整顿 切削 机器 加工中心 学习 培训 技能标准 输送带",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:career",
+   "trade": "cnc-operator",
+   "type": "career",
+   "title": "CNC操作员：工作与培训路径",
+   "text": "CNC操作员做什么？一名CNC操作员设置并操作电脑控制的机器，按图纸上的尺寸切削金属零件。国家标准列出称职人员能做的八件事。日常机器保养、阅读技术图纸、装配切削刀具、安装工件。调取CNC程序、操作机器、检查成品以及日常清理整顿。国家标准“CNC加工操作”(C259-006-3:2020) 为3级。同一份注册册还列出2级加工操作、4级加工设计与编程开发，以及5级加工设计与编程管理。一个课程例子：位于柔佛巴西古当的 ADTEC JTM Pasir Gudang (ILP Pasir Gudang) 的 Sijil Teknologi Pembuatan Pemesinan (SFPP03)。毕业后获颁马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，修读期为27个月。入学条件：17至35岁的马来西亚公民。该课程页面列出的职称包括CNC与加工技术员、CNC程序员、质量控制和机器保养。这只是一个例子，不是推荐。申请前，请到官方网页查看最新的招生和入学条件。",
+   "keywords": "CNC operator job career course training study level skill certificate apply entry machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat CNC操作员 工作 职业 课程 培训 学习 证书 技能证书 申请 入学 要求 机器 机械 电脑 编程 精确 金属 工厂 制造 工程 图纸 柔佛 巴西古当",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:parents",
+   "trade": "cnc-operator",
+   "type": "parents",
+   "title": "CNC操作员：给家长的资料",
+   "text": "以下是官方数据对马来西亚技能培训的说明。大多数领域的技职教育 (TVET) 毕业生就业率超过95%。信息与通信技术 (ICT) 毕业生在2024年达到96.5%。2020年至2023年间，有565,756名 SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。CNC加工有官方的国家技能标准，路径清晰、循序渐进：2级操作、3级CNC操作、4级设计与编程、5级管理。",
+   "keywords": "CNC operator parents parent employment jobs graduates TVET SPM CNC操作员 家长 父母 就业 就业率 毕业生 技职教育 工作 前景 官方 数据 国家技能标准 升学 高等教育 SPM",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:interests",
+   "trade": "cnc-operator",
+   "type": "interest",
+   "title": "CNC操作员：适合谁",
+   "text": "你喜欢机器和精确。CNC操作员设置并操作电脑控制的机器，把金属零件切削成精确的尺寸。",
+   "keywords": "CNC operator interest interests like suit suits machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat CNC操作员 兴趣 喜欢 适合 机器 机械 电脑 编程 精确 金属 工厂 制造 工程 图纸 测量",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-pay",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC操作员：薪资与收入",
+   "text": "薪资：本演示没有CNC操作员的官方薪资数字。马来西亚统计局 (DOSM) 也没有公布。以下仅作粗略参考，这是DOSM 2025年的数据：厂房和机器操作员及装配员，每月中位数RM2,083，平均数RM2,488；工艺及相关行业工人，中位数RM2,173，平均数RM2,619。这些是较宽泛的类别，并非专指CNC。2025年所有雇员的中位数是RM2,940。DOSM中称为技术员的类别，中位数为RM3,852，平均数为RM4,256。入门级，来自招聘广告和求职网站（非官方）：两则欢迎应届毕业生或SPM毕业生的CNC操作员广告，一则在吉隆坡，一则在巴西古当，每月薪资为RM2,000至RM3,000。要求2年或以上经验的广告，薪资范围更宽，分别为RM2,000至RM4,000和RM2,500至RM5,000。Jobstreet显示，某雇主的CNC铣床技工行业估计薪资为RM2,500至RM3,500。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资取决于雇主、地点和经验，这里的一切都不是薪资保证。",
+   "keywords": "CNC operator gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 薪资 工资 收入 多少钱 月薪 起薪 待遇 赚多少 报酬 中位数 平均数 职业 令吉 CNC操作员",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 薪资 工资 收入 多少钱 月薪 起薪 待遇 赚多少 报酬 中位数 平均数 职业 令吉 CNC操作员",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-pathway",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC操作员：未来职位与晋升路径",
+   "text": "未来职位与晋升路径：JPK登记册列出了CNC机械加工的几个级别：2级机械加工操作 (Machining Operation)，3级CNC机械加工操作 (CNC Machining Operation)，4级机械加工设计与编程开发 (Machining Design and Programming Development)，5级机械加工设计与编程管理 (Machining Design and Programming Management)。示例课程页面列出的职位包括CNC和机械加工技术员、CNC编程员、质量控制和机器维修。向马来西亚技术员委员会 (MBOT) 注册：合格技术员 (Qualified Technician) 需要持有MQF 3级至MQF 5级高级文凭的资格；认证技术员 (Certified Technician) 则需要在相关技术领域至少有3年工作经验，并通过评估；学士学位持有者可以注册为毕业技术专家 (Graduate Technologist)。本演示没有官方资料说明在工厂里每一步需要多少年。",
+   "keywords": "CNC operator kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become 未来职位 晋升 升职 前景 职业路径 发展 以后 往上 主管 技术员 编程员 文凭 学位 注册 能做什么 职业 CNC操作员",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become 未来职位 晋升 升职 前景 职业路径 发展 以后 往上 主管 技术员 编程员 文凭 学位 注册 能做什么 职业 CNC操作员",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-time",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC操作员：培训需要多久",
+   "text": "培训时间：示例课程 Sijil Teknologi Pembuatan Pemesinan (SFPP03) 在柔佛巴西古当的ADTEC JTM开办，为期27个月，毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。入学条件：17至35岁的马来西亚公民。请查看官方页面了解最新的招生情况。",
+   "keywords": "CNC operator tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 培训时间 多久 多长 几年 几个月 学习 课程 期限 需要多久 培训 学制 文凭 要读多久 CNC操作员",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 培训时间 多久 多长 几年 几个月 学习 课程 期限 需要多久 培训 学制 文凭 要读多久 CNC操作员",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-demand",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC操作员：工作需求与前景",
+   "text": "需求：Free Malaysia Today (FMT) 的一篇报道（2025年12月31日）指出，马来西亚的2030年国家工业总蓝图 (National Industrial Master Plan 2030) 将需要精密机械技工，以及机器人技术员和半导体专才，并且2026年财政预算案为技职教育 (TVET) 拨出了RM79亿。MIDA（2025年7月31日）表示，针对电气与电子以及机械与设备行业的人才工作坊讨论了劳动力短缺问题，并介绍了一家专注于CNC机械加工的槟城精密工程公司。TalentCorp的2024/2025年66项关键职业清单显示，北部地区对厂房和机器操作员需求很高，南部地区对机器操作员需求很高；清单没有把CNC技工列为一项职业。本演示没有CNC技工的官方人数预测，以上这些也不保证你一定有工作。",
+   "keywords": "CNC operator permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it 需求 前景 就业 工作机会 职业 好找吗 缺人 人手短缺 招聘 市场 值得吗 工厂 行业 发展 CNC操作员",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it 需求 前景 就业 工作机会 职业 好找吗 缺人 人手短缺 招聘 市场 值得吗 工厂 行业 发展 CNC操作员",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-years",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC操作员：晋升需要几年",
+   "text": "晋升所需年数：没有官方的年数：这因人而异，取决于个人、雇主、工作场所和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验要求，样本很少，所以只能当作例子。CNC调机员 (setter) 广告要求1至2年，最多3年经验。CNC编程员广告要求1年（优先）至3年，或SPM程度。CNC机械加工的生产主管广告要求3年或以上。QC检验员广告的要求从应届毕业生到1至2年不等。要注册MBOT，认证技术员需要至少3年工作经验。",
+   "keywords": "CNC operator how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector 几年 多少年 晋升所需年数 升职 主管 经验 要求 需要多久 资深 工作经验 晋升 职业 调机员 编程员 检验员 CNC操作员",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector 几年 多少年 晋升所需年数 升职 主管 经验 要求 需要多久 资深 工作经验 晋升 职业 调机员 编程员 检验员 CNC操作员",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:jack-plane",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：粗刨 (jack plane)",
+   "text": "粗刨。刨平并修整木材。功能：刨子能从木板上刨下薄薄的刨花。木工用它把木头刨得平整、光滑，并达到合适的厚度。技术员或工人的工作：木材修饰是国家标准的核心单元。它包括装饰工作、修饰工作和修复工作，需要选择并使用工具和设备。学习途径：国家技能标准：木工与细木工 (Timber Carpentry and Joinery)，3级。单元C06，木材修饰工程 (Timber Finish Works)（120培训小时）。该标准没有点名刨子，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Jack plane 木工 粗刨 刨子 木材 工具 学习 培训 课程 刨平 光滑 厚度 木头 职业 技术员",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:chisels",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：凿子 (chisels)",
+   "text": "凿子。凿出榫接并加以修整。功能：凿子能削去少量木头。木工用凿子修整榫接，让两块木头紧密吻合。技术员或工人的工作：Sijil Teknologi Binaan Berasaskan Kayu 的课程简介把制作榫接 (tanggam) 列为培训内容之一。学习途径：示例课程：瓜拉登嘉楼ADTEC的SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。课程页面没有点名凿子，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Chisels 木工 凿子 榫接 木材 木头 工具 学习 培训 课程 手工具 职业 榫头 技术员",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:back-saw",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：夹背锯 (back saw)",
+   "text": "夹背锯。锯出笔直整齐的切口。功能：夹背锯的上缘有一条坚硬的金属条，所以能锯得很直。木工用它来做榫接的精细切割。技术员或工人的工作：课程简介把制作榫接 (tanggam) 以及建造木框架、地板和门列为培训内容之一。学习途径：示例课程：瓜拉登嘉楼ADTEC的SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。课程页面没有点名锯子，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Back saw 木工 夹背锯 锯子 木材 木头 工具 学习 培训 课程 手工具 职业 切割 技术员",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:mallet",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：木槌 (wooden mallet)",
+   "text": "木槌。敲打而不伤木头。功能：木槌是一种软锤子。木工用它敲打凿子，也用它把榫接敲合，而不会压坏木头。技术员或工人的工作：课程简介把制作榫接 (tanggam) 列为培训内容之一。学习途径：示例课程：瓜拉登嘉楼ADTEC的SCBK03（18个月，马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级）。课程页面没有点名木槌，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Wooden mallet 木工 木槌 锤子 木材 木头 工具 学习 培训 课程 手工具 职业 敲打 技术员",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bar-clamp",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：条形夹 (bar clamp)",
+   "text": "条形夹。把木块夹在一起。功能：夹具把木块紧紧夹在一起，让胶水变干，或在切割和装配时固定它们。技术员或工人的工作：国家标准包括木材安装工程，例如安装门、窗和楼梯，这些都需要把部件固定并准确安装。学习途径：国家技能标准：木工与细木工 (Timber Carpentry and Joinery)，3级。单元C05，木材安装工程 (Timber Installation Works)（90培训小时）。该标准没有点名夹具，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Bar clamp 木工 条形夹 夹具 木材 木头 工具 学习 培训 课程 固定 胶水 职业 安装 技术员",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:try-square",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：直角尺 (try square)",
+   "text": "直角尺。检查转角是否成直角。功能：直角尺有两条边，正好成直角。木工用它画线，并检查转角是否成直角。技术员或工人的工作：标准指出，门窗的木材安装工作需要精确测量的技能。学习途径：国家技能标准：木工与细木工 (Timber Carpentry and Joinery)，3级。单元C05，木材安装工程 (Timber Installation Works)（90培训小时）。该标准没有点名直角尺，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Try square 木工 直角尺 角尺 木材 木头 工具 学习 培训 课程 测量 画线 职业 精确 技术员",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:marking-gauge",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：划线规 (marking gauge)",
+   "text": "划线规。在设定的距离划出一条线。功能：划线规能在木板上，按离边缘的准确距离划出一条线，让每一次切割都从同一条基准线开始。技术员或工人的工作：标准指出，木材安装工作需要精确测量的技能。学习途径：国家技能标准：木工与细木工 (Timber Carpentry and Joinery)，3级。单元C05，木材安装工程 (Timber Installation Works)（90培训小时）。该标准没有点名划线规，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Marking gauge 木工 划线规 划线 木材 木头 工具 学习 培训 课程 测量 距离 职业 精确 技术员",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bench-vise",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "木工：台虎钳 (bench vise)",
+   "text": "台虎钳。把木头固定不动。功能：虎钳牢牢夹住木板，让木工的双手都能腾出来锯、刨或凿。技术员或工人的工作：木工与细木工的工作包括安装门、窗和楼梯，以及木材的修饰工作。学习途径：国家技能标准：木工与细木工 (Timber Carpentry and Joinery)，3级（已确认单元C05和C06）。该标准没有点名虎钳，所以这张卡片只作一般说明。",
+   "keywords": "Carpenter Bench vise 木工 台虎钳 虎钳 木材 木头 工具 学习 培训 课程 固定 夹紧 职业 工作台 技术员",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:career",
+   "trade": "carpenter-bench",
+   "type": "career",
+   "title": "木工：这份工作与培训路径",
+   "text": "木工做什么？木工把木材加工、接合、安装和修饰，建造门、窗、楼梯、地板和屋顶框架等东西。国家标准“Timber Carpentry and Joinery”（木工与细木工，BC-035-3:2016）是3级。同一份登记册还列有一项3级家具标准（Furniture Production Operation，RB-050-3:2012）。其中两个单元已经确认：木材安装工程（门、窗和木楼梯，90培训小时）和木材修饰工程（装饰、修饰和修复工作，120培训小时）。示例课程：瓜拉登嘉楼ADTEC的 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03)。毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级，为期18个月。入学条件：17至35岁的马来西亚公民。课程页面列出了木工机械、制作榫接，以及建造木屋顶框架、地板、门框和墙壁。其职业路径包括木结构建筑工人，以及装饰或家具制作者。这只是一个例子，不是推荐。申请前，请到官方页面查看最新的招生和入学规定。该标准的其他单元没有查证。",
+   "keywords": "Carpenter job career course training study level skill certificate apply entry wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan 木工 职业 工作 课程 培训 学习 证书 申请 入学 木材 木头 家具 木工工艺 细木工 建筑 房子 门 窗 楼梯 手工 工具 设计",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:parents",
+   "trade": "carpenter-bench",
+   "type": "parents",
+   "title": "木工：给家长的资料",
+   "text": "以下是官方数据对马来西亚技能培训的说明。大多数领域的技职教育 (TVET) 毕业生就业率超过95%。ICT毕业生在2024年的就业率为96.5%。2020年至2023年，有565,756名SPM毕业生没有继续升读高等教育（这是四个年度数字的总和）。木工与细木工有3级的官方国家技能标准，另有2至5级的相关家具生产标准。",
+   "keywords": "Carpenter parents parent employment jobs graduates TVET SPM 木工 家长 父母 就业 就业率 毕业生 技职教育 SPM毕业生 工作 数据 官方 家具 前景",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:interests",
+   "trade": "carpenter-bench",
+   "type": "interest",
+   "title": "木工：适合哪些人",
+   "text": "你喜欢用木材和双手做东西。木工把木材加工、接合、安装和修饰，建造门、窗、楼梯、地板和屋顶框架。",
+   "keywords": "Carpenter interest interests like suit suits wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan 木工 兴趣 适合 喜欢 木材 木头 家具 建筑 房子 门 窗 楼梯 手工 工具 设计 户外 动手",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-pay",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "木工：薪资与收入",
+   "text": "薪资：本演示没有木工的官方薪资数字。马来西亚统计局 (DOSM) 也没有公布：它的数据只有较宽泛的类别。以下仅作粗略参考，DOSM 2025年工艺及相关行业工人（所有工艺行业，并非只有木工）的数字是每月中位数RM2,173，平均数RM2,619，约有723,900名雇员。2025年所有雇员的中位数是RM2,940。来自求职网站（非官方）：AJobThing薪资工具显示，在吉隆坡和雪兰莪，木工的基准薪资为每月RM1,700至RM3,500，平均RM2,500；在霹雳，基准薪资为RM1,700至RM2,500，平均RM2,000，均称为每月总收入。它没有另列入门级数字，所以约RM1,700的低端是最接近起薪的参考。这些是来自少数网页的招聘广告和求职网站数字，不是官方统计，而且广告会变动。薪资取决于雇主、地点、加班和经验，这里的一切都不是薪资保证。",
+   "keywords": "Carpenter gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 薪资 工资 收入 多少钱 月薪 起薪 待遇 赚多少 报酬 中位数 平均数 职业 令吉 木工",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean 薪资 工资 收入 多少钱 月薪 起薪 待遇 赚多少 报酬 中位数 平均数 职业 令吉 木工",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-pathway",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "木工：未来职位与晋升路径",
+   "text": "未来职位与晋升路径：JPK技能标准登记册（2026年5月19日）把木工与细木工 (Timber Carpentry and Joinery，BC-035-3:2016) 列为3级（第79页）。在其他木工领域，它列出了一个职位阶梯：室内木工 (Interior Wood Work Carpenter)，然后是高级木工 (Senior Carpenter)，再然后是高级木工主管 (Senior Carpenter Supervisor)（RB-051 第1至3级，第81页）；以及模板木工 (Formwork Carpenter)，然后是模板工头 (Formwork Foreman)，再然后是结构主管 (Structural Supervisor)（BC-010 第1至3级，第190页）。它还列有木材机械技工 (Wood Machinist)（A-021-3，第81页）。示例课程页面列出的职业路径有木结构建筑工人，以及装饰或家具制作者。建筑业发展局 CIDB 表示，熟练的建筑工人必须获得认可并取得认证，学员在 Akademi Binaan Malaysia 可获得建筑技能资格证书 (SKKP)；其青年计划适合17至35岁的人。本演示没有官方资料说明每一步需要多少年，也没有说明如何成为承包商或自己创业。",
+   "keywords": "Carpenter kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp 未来职位 晋升 升职 前景 职业路径 发展 以后 往上 主管 工头 高级 承包商 创业 家具制作 能做什么 木工 职业",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp 未来职位 晋升 升职 前景 职业路径 发展 以后 往上 主管 工头 高级 承包商 创业 家具制作 能做什么 木工 职业",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-time",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "木工：培训需要多久",
+   "text": "培训时间：示例课程 Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) 在瓜拉登嘉楼ADTEC开办，为期18个月，毕业可获马来西亚技能证书 (Sijil Kemahiran Malaysia) 3级。入学条件：17至35岁的马来西亚公民。请查看官方页面了解最新的招生情况。",
+   "keywords": "Carpenter tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 培训时间 多久 多长 几年 几个月 学习 课程 期限 需要多久 培训 学制 文凭 要读多久 木工",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length 培训时间 多久 多长 几年 几个月 学习 课程 期限 需要多久 培训 学制 文凭 要读多久 木工",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-demand",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "木工：工作需求与前景",
+   "text": "需求：建筑业发展局 CIDB 的2026至2030年计划称为CAP30，目标是让所有建筑工人都获得认可，并通过提升本地人的技能来减少对外劳的依赖（The Star，2026年2月25日）。Bernama（2026年8月29日）报道，CIDB的 Akademi Binaan Malaysia 每年培训约4,000名青年毕业生，就业能力约为85%。在家具业方面，一名国会议员表示，麻坡镇占家具出口的60%，每年价值超过RM110亿，而雇主很难找到本地工人（The Vibes，2025年8月5日）。本演示没有木工的官方人数预测，以上这些也不保证你一定有工作。",
+   "keywords": "Carpenter permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it 需求 前景 就业 工作机会 职业 好找吗 缺人 人手短缺 招聘 市场 值得吗 建筑 家具 行业 发展 木工",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it 需求 前景 就业 工作机会 职业 好找吗 缺人 人手短缺 招聘 市场 值得吗 建筑 家具 行业 发展 木工",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-years",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "木工：晋升需要几年",
+   "text": "晋升所需年数：没有官方的年数：这因人而异，取决于个人、雇主、工作场所和所展现的技能。以下数字是马来西亚雇主在招聘广告中写明的最低经验要求，样本很少，所以只能当作例子。一家家具公司的木工广告要求1年家具业经验。一则资深木工 (lead carpenter) 广告要求3年木工、木工工艺、橱柜或家具制作经验。一家制造商的生产主管广告要求5年制造业经验，其中包括至少2年的监督经验。",
+   "keywords": "Carpenter how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead 几年 多少年 晋升所需年数 升职 主管 经验 要求 需要多久 资深 工作经验 晋升 职业 工头 木工",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead 几年 多少年 晋升所需年数 升职 主管 经验 要求 需要多久 资深 工作经验 晋升 职业 工头 木工",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ]
+  },
+  {
+   "id": "demo:outlook-gaps",
+   "trade": "all",
+   "type": "outlook",
+   "title": "本演示不知道的薪资和工作资料",
+   "text": "本演示的资料来源没有提供电动车技术员、CNC操作员或木工各自的官方薪资，只有DOSM 2025年的宽泛类别数字：工艺及相关行业工人中位数RM2,173，厂房和机器操作员中位数RM2,083，技术员中位数RM3,852，所有雇员中位数每月RM2,940。它没有保证的工作人数，也没有成为主管或自己创业所需的确切年数。想知道最新的薪资和职位空缺，请查看 MyFutureJobs 和雇主。",
+   "keywords": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies 薪资 工资 收入 多少钱 月薪 待遇 赚多少 前景 工作 保证 值得吗 职业 职位空缺 招聘 令吉",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies 薪资 工资 收入 多少钱 月薪 待遇 赚多少 前景 工作 保证 值得吗 职业 职位空缺 招聘 令吉",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    }
+   ]
+  },
+  {
+   "id": "demo:about",
+   "trade": "all",
+   "type": "demo",
+   "title": "关于 Try-a-Trade",
+   "text": "Try-a-Trade 是 Team Meow 为 ATOX x TAMAPUSC Malaysia AI Hackathon 2026 制作的演示。它让年轻人在选择之前，先用3D探索一项技能行业。它涵盖三个行业：电动车技术员、CNC操作员和木工。旋转透明的模型，点选一个部件，了解工人做什么，并打开“职业”或“给家长”，查看培训路径和官方资料。3D模型是由Hi3D生成的AI插图。每张卡片都链接到它的官方来源。",
+   "keywords": "demo try-a-trade trade trades about help how use app website team meow hackathon trades three models 3d hi3d 演示 关于 介绍 技能行业 行业 怎么用 应用 网站 团队 黑客松 三个行业 模型 3D 电动车 木工 CNC",
+   "sources": []
+  },
+  {
+   "id": "demo:scope",
+   "trade": "all",
+   "type": "demo",
+   "title": "小助手能回答和不能回答什么",
+   "text": "小助手回答有关本演示中三个技能行业、每张卡片上显示的部件、国家技能标准以及示例课程的问题。它只提供DOSM针对宽泛职业类别的官方薪资数字，并会清楚说明某个数字是求职网站的估计。它不能提供工作保证、单一行业的确切薪资、最新的招生日期，或关于其他工作的建议，因为资料来源没有提供这些。申请前，请查看官方课程页面。",
+   "keywords": "helper chatbot chat salary salaries pay money intake dates apply guarantee limits scope cannot 小助手 聊天机器人 机器人 薪资 工资 收入 多少钱 招生 日期 申请 保证 范围 限制 不能 回答",
+   "sources": []
+  }
+ ]
+}
