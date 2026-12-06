@@ -1,0 +1,264 @@
+{
+ "ev-technician": [
+  {
+   "heading": "Pay",
+   "text": "This demo has no official salary figure for EV technicians. DOSM does not publish one. As a rough guide only, DOSM's 2025 figures for the broad group craft and related trades workers (all craft trades in Malaysia, not EV-specific) are a median of RM2,173 a month and a mean of RM2,619. The 2025 median for all employees is RM2,940. DOSM's separate group called technicians has a median of RM3,852 and a mean of RM4,256. Entry-level, from job ads and job portals (not official): junior technician ads on Indeed Malaysia showed RM1,900 to RM2,300 a month in Kuching and RM1,700 to RM2,200 in Kuantan, and an EV or automotive technician ad for new cars in Kuala Lumpur showed RM2,000 to RM3,500. A Maukerja ad for a junior automotive technician welcoming fresh graduates showed RM1,700 to RM4,500 plus overtime, a very wide range. Jobstreet shows RM2,800 to RM4,000 a month for the technician job at one EV company, averaged from its past ads. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place and experience, and nothing here is a promise of pay.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ]
+  },
+  {
+   "heading": "Future roles",
+   "text": "The course page lists the job titles electric, hybrid or light vehicle service technician, service supervisor and service advisor. Registration with MBOT, the Malaysian Board of Technologists: a Qualified Technician needs a qualification from MQF Level 3 up to Advanced Diploma at MQF Level 5; a Certified Technician then needs at least 3 years of working experience in the related technology field plus an assessment. A person with a bachelor degree can register as a Graduate Technologist. This demo has no official source for exact promotion steps, such as years needed to become a workshop manager or open an own workshop.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "heading": "Years to move up",
+   "text": "There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. Ads asked for about 1 year of customer-service experience (preferred) for a service advisor at a dealer, 3 to 5 years for a workshop supervisor, and 4 years of workshop operations plus 2 years as a workshop manager for a workshop manager job. For MBOT registration, a Certified Technician needs at least 3 years of working experience.",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "heading": "Training time",
+   "text": "The example course at ADTEC JTM Kuala Lumpur (STEH03) takes 18 months and leads to Sijil Kemahiran Malaysia Level 3. A different route: TVETMARA Jasin plans a 3-year diploma in commercial automotive engineering technology (electric vehicles), with 6 months of industrial training. Its first intake is planned for July to December 2026 with 20 students, pending MQA approval (RTM Berita, 18 June 2026). Check the official page for current intakes.",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ]
+  },
+  {
+   "heading": "Demand",
+   "text": "Malaysia's targets are for electric vehicles to reach 15% of total industry volume by 2030 and 80% by 2050, and 10,000 public charging points by 2025 (MIDA, 29 April 2024; the same page quotes another target of 20% by 2030, so the targets are not uniform). The Malaysian Automotive Association reported 10,159 EVs sold in 2023, up from 2,631 in 2022 (MIDA, December 2024). In November 2023 the trade and industry minister said the shortage of skilled EV workers must be addressed. The same report says only one person nationally was qualified to install and maintain EV charging stations, according to a written reply from the Human Resources Minister in October 2023. None of this guarantees a job.",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ]
+  }
+ ],
+ "cnc-operator": [
+  {
+   "heading": "Pay",
+   "text": "This demo has no official salary figure for CNC operators. DOSM does not publish one. As a rough guide only, DOSM's 2025 figures are: plant and machine operators and assemblers, median RM2,083 a month and mean RM2,488; craft and related trades workers, median RM2,173 and mean RM2,619. These are broad groups, not CNC-specific. The 2025 median for all employees is RM2,940. DOSM's group called technicians has a median of RM3,852 and a mean of RM4,256. Entry-level, from job ads and job portals (not official): two CNC operator ads that welcome fresh graduates or SPM leavers, one in Kuala Lumpur and one in Pasir Gudang, advertised RM2,000 to RM3,000 a month. Ads asking for 2 or more years of experience advertised wider ranges, from RM2,000 to RM4,000 and RM2,500 to RM5,000. Jobstreet shows an industry estimate of RM2,500 to RM3,500 for a CNC milling machinist at one employer. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place and experience, and nothing here is a promise of pay.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ]
+  },
+  {
+   "heading": "Future roles",
+   "text": "The JPK register lists CNC machining at several levels: Level 2 Machining Operation, Level 3 CNC Machining Operation, Level 4 Machining Design and Programming Development, and Level 5 Machining Design and Programming Management. The example course page lists job titles including CNC and machining technician, CNC programmer, quality control and machine maintenance. Registration with MBOT, the Malaysian Board of Technologists: a Qualified Technician needs a qualification from MQF Level 3 up to Advanced Diploma at MQF Level 5; a Certified Technician then needs at least 3 years of working experience in the related technology field plus an assessment; a bachelor degree holder can register as a Graduate Technologist. This demo has no official source for how many years each step takes in a factory.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "heading": "Years to move up",
+   "text": "There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. CNC setter ads asked for 1 to 2 years up to 3 years of experience. CNC programmer ads asked for 1 year (preferred) up to 3 years, or SPM level. Production supervisor ads for CNC machining asked for 3 or more years. QC inspector ads asked for fresh graduates up to 1 to 2 years. For MBOT registration, a Certified Technician needs at least 3 years of working experience.",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "heading": "Training time",
+   "text": "The example course Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang in Johor takes 27 months and leads to Sijil Kemahiran Malaysia Level 3. Entry: Malaysian citizens aged 17 to 35. Check the official page for current intakes.",
+   "sources": []
+  },
+  {
+   "heading": "Demand",
+   "text": "A Free Malaysia Today report (31 December 2025) says Malaysia's National Industrial Master Plan 2030 will need precision machinists, along with robotics technicians and semiconductor specialists, and that RM7.9 billion was allocated to TVET in Budget 2026. MIDA (31 July 2025) says workshops on talent for the electrical and electronics and the machinery and equipment industries discussed workforce shortages, and it profiles a Penang precision engineering firm that specialises in CNC machining. TalentCorp's 2024/2025 list of 66 critical occupations has plant and machine operators in high demand in the Northern Region and machine operators in the Southern Region; it does not name CNC machinist as a job. This demo has no official headcount forecast for CNC machinists, and none of this guarantees a job.",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ]
+  }
+ ],
+ "carpenter-bench": [
+  {
+   "heading": "Pay",
+   "text": "This demo has no official salary figure for carpenters. DOSM does not publish one: its data has only broad groups. As a rough guide only, DOSM's 2025 figures for craft and related trades workers (all craft trades, which is not carpenter-only) are a median of RM2,173 a month and a mean of RM2,619, for about 723,900 employees. The 2025 median for all employees is RM2,940. From a job portal (not official): the AJobThing salary tool shows a carpenter baseline of RM1,700 to RM3,500 a month with an average of RM2,500 in Kuala Lumpur and Selangor, and a baseline of RM1,700 to RM2,500 with an average of RM2,000 in Perak, described as total monthly income. It gives no separate entry-level figure, so the low end of about RM1,700 is the closest guide to starting pay. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place, overtime and experience, and nothing here is a promise of pay.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ]
+  },
+  {
+   "heading": "Future roles",
+   "text": "The JPK Standard Registry of 19 May 2026 lists Timber Carpentry and Joinery (BC-035-3:2016) at Level 3 (page 79). In other carpentry areas it lists a ladder of job titles: Interior Wood Work Carpenter, then Senior Carpenter, then Senior Carpenter Supervisor (RB-051 levels 1 to 3, page 81); and Formwork Carpenter, then Formwork Foreman, then Structural Supervisor (BC-010 levels 1 to 3, page 190). It also lists a Wood Machinist (A-021-3, page 81). The example course page lists career paths such as wood-based building builder, and decoration or furniture maker. CIDB, the construction board, says skilled construction workers must be accredited and certified, and trainees receive the Construction Skills Competence Certificate (SKKP) at Akademi Binaan Malaysia; its youth programme is for ages 17 to 35. This demo has no official source for how many years each step takes, or for becoming a contractor or running an own business.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ]
+  },
+  {
+   "heading": "Years to move up",
+   "text": "There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. A carpenter ad at a furniture company asked for 1 year of experience in the furniture industry. A lead carpenter ad asked for 3 years in carpentry, woodworking, cabinetry or furniture making. A production supervisor ad at a manufacturer asked for 5 years in manufacturing, including at least 2 years of supervising.",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ]
+  },
+  {
+   "heading": "Training time",
+   "text": "The example course Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu takes 18 months and leads to Sijil Kemahiran Malaysia Level 3. Entry: Malaysian citizens aged 17 to 35. Check the official page for current intakes.",
+   "sources": []
+  },
+  {
+   "heading": "Demand",
+   "text": "The construction board CIDB's plan for 2026 to 2030, called CAP30, aims for all construction workers to be accredited and to rely less on foreign labour by upskilling locals (The Star, 25 February 2026). Bernama (29 August 2026) reports that CIDB's Akademi Binaan Malaysia trains about 4,000 youth graduates a year with about 85% employability. In furniture, an MP said the town of Muar makes up 60% of furniture exports, worth over RM11 billion a year, and that employers struggle to find local workers (The Vibes, 5 August 2025). This demo has no official headcount forecast for carpenters, and none of this guarantees a job.",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ]
+  }
+ ]
+}

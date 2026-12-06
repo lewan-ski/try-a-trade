@@ -1,0 +1,198 @@
+{
+  "id": "ev-technician",
+  "title": "EV Technician",
+  "tagline": "See the job before you choose it.",
+  "intro": "Spin an electric car, look at how it is built, and tap the parts to learn what an EV technician actually does.",
+  "models": {
+    "exterior": {
+      "file": "models/ev_car_v2_new_web.glb",
+      "caption": "A generic electric hatchback (AI-generated illustration by Hi3D).",
+      "minDist": 0.85,
+      "maxDist": 2.2,
+      "startAz": -35,
+      "startEl": 18,
+      "envIntensity": 1.6,
+      "metalness": 0.55
+    },
+    "inside": {
+      "file": "models/ev_skeleton_web.glb",
+      "caption": "A typical EV layout (AI-generated illustration by Hi3D, not the car you just saw).",
+      "minDist": 0.7,
+      "maxDist": 2.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "A see-through EV: the glass shell is the car, the parts inside are the real drivetrain model (AI-generated illustration by Hi3D).",
+    "minDist": 0.5,
+    "scale": 0.857,
+    "widthScale": 0.78,
+    "partDrop": { "power-electronics": -0.04, "hv-cables": -0.025, "rear-axle": -0.055 },
+    "partShift": { "charging-port": [0, -0.07, 0.05] },
+    "offset": [0, -0.060, 0.008],
+    "wheelCutX": 0.2015,
+    "wheelCutZFront": 0.2095,
+    "wheelCutZRear": -0.2105,
+    "hubY": -0.0745,
+    "hubZFront": 0.308,
+    "hubZRear": -0.312,
+    "wheelR": 0.118,
+    "rearWheelExtra": 0.2,
+    "rearInnerX": 0.01,
+    "rearAxleR": 0.05,
+    "frontWheelExtra": 0.05,
+    "frontHubDrop": 0.035,
+    "axleR": 0.035,
+    "tyreInnerX": 0.12,
+    "regions": {
+      "rearZ": 0.29, "hubX": 0.22, "neckX": 0.043, "neckCx": 0.018, "portZ": 0.44, "portY": 0.08, "portX": 0.075,
+      "frontZ": 0.27, "peY": 0.09, "frontX": 0.21,
+      "motorYmin": -0.09, "motorX": 0.22, "motorZmax": 0.5,
+      "topY": -0.02, "midZ": 0.25, "slabZ": 0.27, "slabX": 0.29
+    },
+    "base": 0.10,
+    "rim": 1.15,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },
+  "hotspots": [
+    {
+      "id": "battery",
+      "title": "Battery pack",
+      "short": "Stores the power",
+      "anchor": [0.2, -0.025, -0.05],
+      "facing": [0, 1, 0],
+      "what": "This is the EV's fuel tank. It stores the electricity that powers the car, and it sits low under the floor.",
+      "technician": "Technicians diagnose battery faults, inspect the battery and, when needed, replace the traction battery pack, following the maker's service manual.",
+      "safety": "Electric cars carry high-voltage electricity. Technician training includes safety, health and environment rules, including Malaysia's Occupational Safety and Health Act 1994.",
+      "learn": "National skill standard: Battery Electric Vehicle (BEV) Diagnostic and Rectification, Level 3.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, Battery Management System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" },
+        { "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" }
+      ]
+    },
+    {
+      "id": "motor",
+      "title": "Electric motor and gearbox",
+      "short": "Turns power into movement",
+      "anchor": [0.025, 0.042, 0.4],
+      "facing": [0, 0.5, 0.8],
+      "what": "The motor turns electricity into movement and drives the wheels.",
+      "technician": "Technicians replace the traction motor and service the transaxle, the gearbox that passes the power to the wheels.",
+      "safety": "The training includes how to avoid electrical hazards.",
+      "learn": "National skill standard unit: Electric Drive Train System Rectification (160 training hours).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "title": "Power electronics",
+      "short": "Controls the power",
+      "anchor": [0.008, 0.11, 0.35],
+      "facing": [0, 1, 0.3],
+      "what": "The inverter controls how much power goes to the motor. The on-board charger turns wall electricity into the type the battery can store.",
+      "technician": "Technicians replace the inverter unit and the on-board charger (OBC).",
+      "safety": "These parts handle high voltage. Only trained people work on them.",
+      "learn": "National skill standard units C02 and C04 cover inverter and on-board charger replacement.",
+      "note": "The model shows two boxes here. We do not claim which box is which.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C04, inverter replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674" },
+        { "label": "MySPIKE (JPK): unit C02, on-board charger replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    },
+    {
+      "id": "charging-port",
+      "title": "Charging port",
+      "short": "Where you plug in",
+      "anchor": [0.018, 0.058, 0.548],
+      "facing": [0, 0.3, 1],
+      "what": "This is the socket where you plug in to charge the car.",
+      "technician": "The national skill standards include a separate standard for installing and maintaining EV charging stations.",
+      "safety": "Only use approved chargers and follow the car maker's instructions.",
+      "learn": "JPK and MARii developed EV skill standards, including charging-station installation and maintenance.",
+      "sources": [
+        { "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards", "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/" }
+      ]
+    },
+    {
+      "id": "hv-cables",
+      "title": "Orange high-voltage cables",
+      "short": "Carry the power",
+      "anchor": [-0.083, 0.117, 0.406],
+      "facing": [0, 0.7, 0.7],
+      "what": "In most electric cars, orange cables mark the high-voltage wiring. They carry power between the battery, the inverter and the motor.",
+      "technician": "Technicians replace the high-voltage cables as part of battery system work.",
+      "safety": "Only trained people work on high-voltage parts. Do not touch them.",
+      "learn": "National skill standard unit C02 includes high-voltage cable replacement.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    },
+    {
+      "id": "battery-electronics",
+      "title": "Battery electronics",
+      "short": "Helps manage the battery",
+      "anchor": [0.13, 0.06, 0.09],
+      "facing": [0, 1, 0],
+      "what": "These boxes are part of the electronics connected to the high-voltage battery.",
+      "technician": "The standard lists work on the battery management system, the pre-charge control system and the DC-DC converter.",
+      "safety": "These parts are connected to the high-voltage battery. Only trained people work on them.",
+      "learn": "National skill standard unit C02 (240 training hours).",
+      "note": "The model does not show which box is which, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C02, Battery Management System rectification", "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "What does an EV technician do?",
+    "lead": "An EV technician checks, diagnoses and repairs electric vehicles, replacing parts like batteries, motors and inverters by following the maker's manual.",
+    "bullets": [
+      "The national skill standard has five core units: scheduled maintenance, battery management, cooling, electric drive train and workshop supervision.",
+      "A Kuala Lumpur example: ADTEC JTM Kuala Lumpur campus (ILP Kuala Lumpur) lists an 18-month course leading to Sijil Kemahiran Malaysia Level 3.",
+      "Job titles listed on that course page: electric/hybrid/light vehicle service technician, service supervisor and service advisor."
+    ],
+    "note": "This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying.",
+    "sources": [
+      { "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list", "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834" },
+      { "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212" }
+    ]
+  },
+  "parents": {
+    "title": "For parents",
+    "lead": "Here is what the official figures say about skills training in Malaysia.",
+    "facts": [
+      {
+        "text": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "Official national skill standards for EV work exist (battery EV diagnostics and repair, charging-station installation, EV and hybrid servicing).",
+        "source": { "label": "Kosmo (7 Dec 2023)", "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/" }
+      }
+    ]
+  },
+  "about": {
+    "title": "About this demo and AI use",
+    "paragraphs": [
+      "Try-a-Trade lets young people explore a skilled trade in 3D before choosing it. This demo covers one trade: EV technician. Other trades can be added the same way.",
+      "The two 3D models were generated with Hi3D (hi3d.ai): reference images from an AI image model, converted to 3D with Hi3D. They are AI-generated illustrations, not engineering models, and are not affiliated with any car brand. The skeleton shows a typical EV layout and is not the underside of the car shown first.",
+      "The 'what a technician does' lines on each card come from official Malaysian skills documents, which are linked under Sources. The simple 'what it does' lines are general explanations written and reviewed by our team.",
+      "We expect that seeing a trade in 3D helps young people and parents understand it. We have not measured this yet.",
+      "The demo itself has no accounts and uses no tracking. The optional chat helper sends the question you type to Google\u0027s Gemini service to get an answer, and on Google\u0027s free tier that text may be used to improve its products, so please do not type personal details."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "EV technician", "enabled": true },
+    { "id": "cnc-operator", "label": "CNC operator", "enabled": true },
+    { "id": "carpenter-bench", "label": "Carpenter", "enabled": true }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "carpenter-bench",
+  "title": "Carpenter",
+  "tagline": "See the job before you choose it.",
+  "intro": "Look at a carpenter's workbench and tap the tools to learn what a carpenter actually does.",
+  "steps": [
+    "Spin the see-through workbench.",
+    "Look at the tools laid out on it.",
+    "Tap a tool to learn what a carpenter does with it."
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/bench_glass_web.glb",
+      "caption": "A traditional carpenter's workbench (AI-generated illustration by Hi3D).",
+      "loadText": "Loading the workbench",
+      "noCenter": true,
+      "minDist": 1.0,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 18,
+      "envIntensity": 1.3,
+      "metalness": 0.2
+    },
+    "inside": {
+      "file": "models/bench_tools_placed_web.glb",
+      "caption": "Hand tools of a carpenter (AI-generated illustration by Hi3D).",
+      "loadText": "Loading the tools",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "A see-through workbench: only its outline shows, the tools on it are solid (AI-generated illustration by Hi3D).",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.06,
+    "rim": 1.2,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },
+  "hotspots": [
+    {
+      "id": "jack-plane",
+      "title": "Jack plane",
+      "short": "Smooths and shapes wood",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A plane shaves thin curls off a board. Carpenters use it to make wood flat, smooth and the right thickness.",
+      "technician": "Timber finishing is a core unit of the national standard. It covers decorative work, finishing work and restoring work, done by selecting and using tools and equipment.",
+      "learn": "National skill standard: Timber Carpentry and Joinery, Level 3. Unit C06, Timber Finish Works (120 training hours).",
+      "note": "The standard does not name the plane, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "chisels",
+      "title": "Chisels",
+      "short": "Cut joints and clean them up",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A chisel cuts away small amounts of wood. Carpenters use chisels to shape joints so two pieces of wood fit tightly.",
+      "technician": "The course description for Sijil Teknologi Binaan Berasaskan Kayu lists making joints (tanggam) as part of the training.",
+      "learn": "Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3).",
+      "note": "The course page does not name the chisel, so this card stays general.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "back-saw",
+      "title": "Back saw",
+      "short": "Makes straight, neat cuts",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A back saw has a stiff metal strip along its top edge so it cuts straight. Carpenters use it for the fine cuts in joints.",
+      "technician": "The course description lists making joints (tanggam) and building wooden frames, floors and doors as part of the training.",
+      "learn": "Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3).",
+      "note": "The course page does not name the saw, so this card stays general.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "mallet",
+      "title": "Wooden mallet",
+      "short": "Taps without damage",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A wooden mallet is a soft hammer. Carpenters tap chisels with it and knock joints together without crushing the wood.",
+      "technician": "The course description lists making joints (tanggam) as part of the training.",
+      "learn": "Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3).",
+      "note": "The course page does not name the mallet, so this card stays general.",
+      "sources": [
+        { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+      ]
+    },
+    {
+      "id": "bar-clamp",
+      "title": "Bar clamp",
+      "short": "Holds pieces together",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A clamp squeezes pieces of wood together while the glue dries or while they are cut and fitted.",
+      "technician": "The national standard includes timber installation works, such as fitting doors, windows and staircases, which need parts held and fitted accurately.",
+      "learn": "National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours).",
+      "note": "The standard does not name the clamp, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "try-square",
+      "title": "Try square",
+      "short": "Checks the corners are square",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A try square has two edges at exactly a right angle. Carpenters use it to mark lines and to check that corners are square.",
+      "technician": "The standard says timber installation work of doors and windows requires skills in precision measurement.",
+      "learn": "National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours).",
+      "note": "The standard does not name the square, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "marking-gauge",
+      "title": "Marking gauge",
+      "short": "Scratches a line at a set distance",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A marking gauge scratches a line along a board at an exact distance from the edge, so every cut starts from the same guide.",
+      "technician": "The standard says timber installation work requires skills in precision measurement.",
+      "learn": "National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours).",
+      "note": "The standard does not name the marking gauge, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "bench-vise",
+      "title": "Bench vise",
+      "short": "Holds the wood still",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "A vise grips a board firmly so both of the carpenter's hands are free to saw, plane or chisel it.",
+      "technician": "Timber carpentry and joinery covers fitting doors, windows and staircases, and finishing timber work.",
+      "learn": "National skill standard: Timber Carpentry and Joinery, Level 3 (units C05 and C06 confirmed).",
+      "note": "The standard does not name the vise, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" },
+        { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "What does a carpenter do?",
+    "lead": "A carpenter shapes, joins, fits and finishes timber to build things like doors, windows, staircases, floors and roof frames.",
+    "bullets": [
+      "The national standard \"Timber Carpentry and Joinery\" (BC-035-3:2016) is Level 3. The same register lists a Level 3 furniture standard (Furniture Production Operation, RB-050-3:2012).",
+      "Two of its units are confirmed: Timber Installation Works (doors, windows and timber staircases, 90 training hours) and Timber Finish Works (decorative, finishing and restoring work, 120 training hours).",
+      "An example course: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu. It leads to Sijil Kemahiran Malaysia Level 3 and takes 18 months. Entry: Malaysian citizens aged 17 to 35.",
+      "The course page lists woodworking machines, making joints, and building wooden roof frames, floors, door frames and walls. Its career paths include wood-based building builder, and decoration or furniture maker."
+    ],
+    "note": "This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying. The other units of the standard were not checked.",
+    "sources": [
+      { "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+      { "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works", "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview" },
+      { "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works", "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview" },
+      { "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052" }
+    ]
+  },
+  "parents": {
+    "title": "For parents",
+    "lead": "Here is what the official figures say about skills training in Malaysia.",
+    "facts": [
+      {
+        "text": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "Timber carpentry and joinery has an official national skill standard at Level 3, and a related furniture production standard at Levels 2 to 5.",
+        "source": { "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" }
+      }
+    ]
+  },
+  "about": {
+    "title": "About this demo and AI use",
+    "paragraphs": [
+      "Try-a-Trade lets young people explore a skilled trade in 3D before choosing it. This demo covers three trades so far: EV technician, CNC operator and carpenter. Other trades can be added the same way.",
+      "The 3D models were generated with Hi3D (hi3d.ai): reference images, converted to 3D with Hi3D. They are AI-generated illustrations, not engineering models, and are not affiliated with any brand.",
+      "The 'what a technician does' lines on each card come from official Malaysian skills documents, which are linked under Sources. The simple 'what it does' lines are general explanations written by our team and still need a final team review.",
+      "We expect that seeing a trade in 3D helps young people and parents understand it. We have not measured this yet.",
+      "The demo itself has no accounts and uses no tracking. The optional chat helper sends the question you type to Google\u0027s Gemini service to get an answer, and on Google\u0027s free tier that text may be used to improve its products, so please do not type personal details."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "EV technician", "enabled": true },
+    { "id": "cnc-operator", "label": "CNC operator", "enabled": true },
+    { "id": "carpenter-bench", "label": "Carpenter", "enabled": true }
+  ]
+}

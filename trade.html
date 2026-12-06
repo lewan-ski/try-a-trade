@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try-a-Trade: EV Technician</title>
+  <meta name="description" content="Explore an electric car in 3D and learn what an EV technician does. A Team Meow hackathon demo.">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/site.css?v=8">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.min.js",
+      "three/addons/": "./vendor/addons/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#panel">Skip to the parts list</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Try-a-Trade home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>
+        <strong>Try-a-Trade</strong>
+        <span id="trade-title" class="brand-sub">EV Technician</span>
+      </span>
+    </a>
+    <nav class="top-actions" aria-label="Main actions">
+      <div class="trade-picker">
+        <span class="sr-only">Choose a trade</span>
+        <select id="trade-select" aria-label="Choose a trade"></select>
+      </div>
+      <button class="btn ghost" id="btn-career" type="button">Career</button>
+      <a class="btn ghost" href="courses.html">Courses</a>
+      <button class="btn ghost" id="btn-parents" type="button">For parents</button>
+      <button class="btn ghost" id="btn-about" type="button">About</button>
+      <button class="btn login-btn" id="btn-login" type="button">Log in</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="stage" id="stage-wrap" aria-label="3D viewer">
+      <div id="canvas-host" class="canvas-host" role="img" aria-label="Interactive 3D model. Use the parts list to read about each part."></div>
+      <div id="hotspots" class="hotspots"></div>
+
+      <div id="loading" class="loading" role="status" aria-live="polite">
+        <div class="loading-card">
+          <div class="spinner" aria-hidden="true"></div>
+          <p id="loading-text">Loading 3D model</p>
+          <div class="bar"><div id="loading-bar"></div></div>
+        </div>
+      </div>
+
+      <div id="error" class="error" hidden role="alert">
+        <div class="error-card">
+          <h2>The 3D view could not start</h2>
+          <p id="error-text"></p>
+          <p>You can still read about every part in the parts list on the right.</p>
+        </div>
+      </div>
+
+      <div id="pending" class="pending" hidden>
+        <div class="pending-card">
+          <p class="eyebrow">3D model</p>
+          <h2>The 3D machine is on its way</h2>
+          <p>The part cards on the right already work. The see-through machine appears here as soon as the model is ready.</p>
+        </div>
+      </div>
+
+      <p id="caption" class="caption"></p>
+
+      <div class="stage-controls">
+        <button class="btn primary" id="btn-underneath" type="button">Look underneath</button>
+        <button class="btn" id="btn-back" type="button" hidden>Back to the car</button>
+        <button class="btn" id="btn-reset" type="button">Reset view</button>
+      </div>
+    </section>
+
+    <aside class="panel" id="panel" aria-label="Parts and explanations" tabindex="-1">
+      <div id="panel-body"></div>
+    </aside>
+  </main>
+
+  <section class="landing" id="landing" aria-labelledby="landing-title" hidden>
+    <div class="landing-card">
+      <p class="eyebrow">Team Meow</p>
+      <h1 id="landing-title">See the job before you choose it.</h1>
+      <p id="landing-intro" class="lead"></p>
+      <ol class="steps">
+        <li>Spin the electric car.</li>
+        <li>Look underneath at how it is built.</li>
+        <li>Tap a part to learn what an EV technician does.</li>
+      </ol>
+      <button class="btn primary large glow" id="btn-start" type="button">Start exploring</button>
+      <p class="fine">AI-generated 3D models for illustration. No accounts, no tracking.</p>
+    </div>
+  </section>
+
+  <dialog id="dlg" class="dlg" aria-labelledby="dlg-title">
+    <div class="dlg-head">
+      <h2 id="dlg-title"></h2>
+      <button class="btn ghost" id="dlg-close" type="button" aria-label="Close">Close</button>
+    </div>
+    <div id="dlg-body" class="dlg-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/chat.js"></script>
+</body>
+</html>

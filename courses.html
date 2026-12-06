@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses | Try-a-Trade</title>
+  <meta name="description" content="Try-a-Trade Explorer: a beginner-friendly course on three skilled trades. Course material is coming soon.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/site.css?v=8">
+</head>
+<body class="courses-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Try-a-Trade home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span><strong>Try-a-Trade</strong><span class="brand-sub">Courses</span></span>
+    </a>
+    <nav class="top-actions" aria-label="Main">
+      <a class="btn ghost" href="courses.html" aria-current="page">Courses</a>
+      <button class="btn ghost" id="btn-parents" type="button">For parents</button>
+      <button class="btn ghost" id="btn-about" type="button">About</button>
+      <button class="btn login-btn" id="btn-login" type="button">Log in</button>
+    </nav>
+  </header>
+
+  <section class="course-hero">
+    <div class="course-wrap">
+      <div class="course-title">
+        <p class="crumbs"><a href="index.html">Home</a> &rsaquo; Courses &rsaquo; Try-a-Trade Explorer</p>
+        <h1>Try-a-Trade Explorer</h1>
+        <p>Step inside three skilled trades, an EV technician, a CNC operator and a carpenter, and see what the work is really like before you choose.</p>
+        <div class="badges">
+          <span class="badge">Beginner friendly</span>
+          <span class="badge">3 career tracks</span>
+          <span class="badge gold">Coming soon</span>
+        </div>
+      </div>
+      <aside class="course-card" aria-label="Course summary">
+        <div class="thumb"><span class="meow-img" role="img" aria-label="Meow logo"></span></div>
+        <h2>Try-a-Trade Explorer</h2>
+        <div class="soon" role="status">Course material coming soon</div>
+        <ul>
+          <li>Three career tracks to explore</li>
+          <li>See-through 3D models of the machines and tools</li>
+          <li>Facts that link to official sources</li>
+          <li>Meow, your guide, to answer questions</li>
+        </ul>
+        <p style="margin:16px 0 0"><a class="meow-btn" href="index.html">Talk to Meow</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <main class="course-body">
+    <div>
+      <div class="course-tabs" role="tablist" aria-label="Course sections">
+        <button role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" type="button">Overview</button>
+        <button role="tab" id="tab-material" aria-controls="panel-material" aria-selected="false" tabindex="-1" type="button">Course material</button>
+        <button role="tab" id="tab-tracks" aria-controls="panel-tracks" aria-selected="false" tabindex="-1" type="button">Career tracks</button>
+      </div>
+
+      <section class="course-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+        <h2>What you will explore</h2>
+        <p>Try-a-Trade Explorer is built for students who are deciding what to do after school. You will look inside real-world machines and tools, tap each part to learn what a worker does with it, and see where the official training for that job starts.</p>
+        <ul>
+          <li>What an EV technician, a CNC operator and a carpenter actually do</li>
+          <li>The parts and tools of each trade, in see-through 3D</li>
+          <li>Example courses and national skill standards, with their sources</li>
+        </ul>
+      </section>
+
+      <section class="course-panel" id="panel-material" role="tabpanel" aria-labelledby="tab-material" tabindex="0" hidden>
+        <h2>Course material</h2>
+        <div class="soon-box"><strong>Coming soon</strong><span>We are still building the lessons. Meanwhile, try the 3D demo with Meow.</span><a class="meow-btn" href="index.html">Talk to Meow</a></div>
+      </section>
+
+      <section class="course-panel" id="panel-tracks" role="tabpanel" aria-labelledby="tab-tracks" tabindex="0" hidden>
+        <h2>Career tracks</h2>
+        <ul class="track-list">
+          <li><span>EV technician</span><a class="meow-btn" href="trade.html?trade=ev-technician">Try it</a></li>
+          <li><span>CNC operator</span><a class="meow-btn" href="trade.html?trade=cnc-operator">Try it</a></li>
+          <li><span>Carpenter</span><a class="meow-btn" href="trade.html?trade=carpenter-bench">Try it</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/courses.js"></script>
+</body>
+</html>

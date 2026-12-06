@@ -1,0 +1,206 @@
+{
+  "id": "cnc-operator",
+  "title": "CNC Operator",
+  "tagline": "See the job before you choose it.",
+  "intro": "Look inside a CNC machining centre and tap the parts to learn what a CNC operator actually does.",
+  "steps": [
+    "Spin the see-through CNC machine.",
+    "Look inside at the parts that do the cutting.",
+    "Tap a part to learn what a CNC operator does with it."
+  ],
+  "modelsReady": true,
+  "models": {
+    "exterior": {
+      "file": "models/cnc_cabinet_glass_web.glb",
+      "caption": "A generic CNC machining centre (AI-generated illustration by Hi3D).",
+      "loadText": "Loading the machine",
+      "noCenter": true,
+      "minDist": 1.0,
+      "maxDist": 3.2,
+      "startAz": -30,
+      "startEl": 16,
+      "envIntensity": 1.3,
+      "metalness": 0.4
+    },
+    "inside": {
+      "file": "models/cnc_parts_placed_web.glb",
+      "caption": "The main parts of a CNC machining centre (AI-generated illustration by Hi3D).",
+      "loadText": "Loading the parts",
+      "noCenter": true,
+      "minDist": 0.7,
+      "maxDist": 3.0,
+      "startAz": 35,
+      "startEl": 25,
+      "envIntensity": 1.2
+    }
+  },
+  "glass": {
+    "caption": "A see-through CNC machining centre: the glass is the machine cabinet, the parts inside are the working parts (AI-generated illustration by Hi3D).",
+    "nodeParts": true,
+    "minDist": 0.55,
+    "base": 0.10,
+    "rim": 1.1,
+    "rimPower": 1.7,
+    "tint": [0.80, 0.91, 1.0]
+  },  "hotspots": [
+    {
+      "id": "spindle",
+      "title": "Spindle and motor",
+      "short": "Spins the cutting tool",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "The motor on top turns the spindle. The spindle holds the cutting tool and spins it very fast so it can cut metal.",
+      "technician": "In a CNC machine centre the cutting tool spins and the workpiece stays clamped in place. Technicians set up the cutting tools and accessories before a job.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "tool-changer",
+      "title": "Automatic tool changer",
+      "short": "Swaps the cutting tools",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "The round magazine holds many tools. The machine picks the one it needs for each step, so one machine can drill, cut and shape without stopping.",
+      "technician": "The standard describes a machine centre as having an automatic tool changer. Technicians set up the cutting tools and accessories.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "tool-holder",
+      "title": "Tool holder",
+      "short": "Grips one cutting tool",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "A tool holder grips a cutting tool so it sits straight and tight in the spindle.",
+      "technician": "Setting up cutting tools and accessories is one of the eight things the standard says a competent person must be able to do.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "note": "The standard does not name the tool holder, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "vise",
+      "title": "Vise",
+      "short": "Holds the metal still",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "The vise is a strong clamp that holds the piece of metal in place while the tool cuts it.",
+      "technician": "Technicians set up the workpiece on the machine. The standard describes a table that clamps the workpiece in place.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "work-table",
+      "title": "Table, rails and ball screw",
+      "short": "Moves the work precisely",
+      "anchor": [0, 0, 0],
+      "facing": [0, 1, 0],
+      "what": "The table carries the vise and the metal. Rails guide it and a ball screw moves it by tiny, exact amounts.",
+      "technician": "Technicians set up the workpiece, run the machine and inspect the finished product against the drawing.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "note": "The standard does not name the rails or the ball screw, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "control-panel",
+      "title": "Control panel",
+      "short": "Where the operator takes charge",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "The screen and buttons are how the operator loads a program, starts the machine and stops it. The big red button is the emergency stop.",
+      "technician": "Technicians retrieve the CNC program and run the machine centre operation.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "coolant",
+      "title": "Coolant nozzles",
+      "short": "Keep the cut cool",
+      "anchor": [0, 0, 0],
+      "facing": [0, 0, 1],
+      "what": "The bendy blue pipes aim coolant at the cutting tool. It cools the tool and washes away the metal chips.",
+      "technician": "The standard lists daily machine maintenance as part of the job.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "note": "The standard does not name the coolant nozzles, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    },
+    {
+      "id": "chip-conveyor",
+      "title": "Chip conveyor",
+      "short": "Carries the metal chips out",
+      "anchor": [0, 0, 0],
+      "facing": [1, 0, 0],
+      "what": "Cutting makes lots of small metal chips. The conveyor carries them out of the machine so they do not pile up.",
+      "technician": "The standard lists daily housekeeping of the machine centre as part of the job.",
+      "learn": "National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+      "note": "The standard does not name the chip conveyor, so this card stays general.",
+      "sources": [
+        { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" }
+      ]
+    }
+  ],
+  "career": {
+    "title": "What does a CNC operator do?",
+    "lead": "A CNC operator sets up and runs a computer-controlled machine that cuts metal parts to the sizes on a drawing. The national standard lists eight things a competent person can do.",
+    "bullets": [
+      "Daily machine maintenance, reading the technical drawing, setting up the cutting tools, setting up the workpiece.",
+      "Retrieving the CNC program, running the machine, inspecting the finished product and daily housekeeping.",
+      "The national standard \"CNC Machining Operation\" (C259-006-3:2020) is Level 3. The same register lists Level 2 Machining Operation, Level 4 Machining Design and Programming Development, and Level 5 Machining Design and Programming Management.",
+      "An example course: Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. It leads to Sijil Kemahiran Malaysia Level 3 and takes 27 months. Entry: Malaysian citizens aged 17 to 35.",
+      "Job titles listed on that course page include CNC and machining technician, CNC programmer, quality control and machine maintenance."
+    ],
+    "note": "This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying.",
+    "sources": [
+      { "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation", "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview" },
+      { "label": "JPK Standard Registry, version 19 May 2026 (page 45)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+      { "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859" }
+    ]
+  },
+  "parents": {
+    "title": "For parents",
+    "lead": "Here is what the official figures say about skills training in Malaysia.",
+    "facts": [
+      {
+        "text": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024.",
+        "source": { "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)", "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias" }
+      },
+      {
+        "text": "565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures).",
+        "source": { "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)", "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education" }
+      },
+      {
+        "text": "CNC machining has an official national skill standard with a clear step-by-step path: Level 2 operation, Level 3 CNC operation, Level 4 design and programming, Level 5 management.",
+        "source": { "label": "JPK Standard Registry, version 19 May 2026 (page 45)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" }
+      }
+    ]
+  },
+  "about": {
+    "title": "About this demo and AI use",
+    "paragraphs": [
+      "Try-a-Trade lets young people explore a skilled trade in 3D before choosing it. This demo covers two trades so far: EV technician and CNC operator. Other trades can be added the same way.",
+      "The 3D models were generated with Hi3D (hi3d.ai): reference images, converted to 3D with Hi3D. They are AI-generated illustrations, not engineering models, and are not affiliated with any machine brand.",
+      "The 'what a technician does' lines on each card come from official Malaysian skills documents, which are linked under Sources. The simple 'what it does' lines are general explanations written by our team and still need a final team review.",
+      "We expect that seeing a trade in 3D helps young people and parents understand it. We have not measured this yet.",
+      "The demo itself has no accounts and uses no tracking. The optional chat helper sends the question you type to Google\u0027s Gemini service to get an answer, and on Google\u0027s free tier that text may be used to improve its products, so please do not type personal details."
+    ],
+    "team": "Team Meow"
+  },
+  "trades": [
+    { "id": "ev-technician", "label": "EV technician", "enabled": true },
+    { "id": "cnc-operator", "label": "CNC operator", "enabled": true },
+    { "id": "carpenter-bench", "label": "Carpenter", "enabled": true }
+  ]
+}

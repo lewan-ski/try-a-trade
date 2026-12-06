@@ -1,0 +1,48 @@
+{
+  "title": "For parents",
+  "lead": "Parents often ask whether AI will take their child's job. Nobody can promise that any job is safe, and we will not. Here is what the sources we read actually say, in plain words.",
+  "sections": [
+    {
+      "title": "Job security: how AI is changing work",
+      "paragraphs": [
+        "AI usually changes the tasks inside a job before it removes the job. The International Labour Organization's 2025 study found that one in four workers worldwide are in an occupation with some exposure to generative AI. It says transformation of jobs, not replacement, is the most likely effect, because most occupations still need human input. The IMF estimated in 2024 that about 40% of jobs worldwide are exposed to AI. Being exposed is not the same as losing the job."
+      ],
+      "bullets": [
+        "The honest risk: repetitive tasks go first. A Jabil Malaysia executive wrote in the New Straits Times (2026) that Penang factories automate tasks like pick-and-place and manual soldering. The IMF also warns that in some exposed jobs AI could lower demand or wages.",
+        "What a student can do: learn the digital side of the trade, keep learning after the first qualification, and aim for work that involves finding and fixing problems, not only repeating one task. This is our advice, not a finding from the sources."
+      ]
+    },
+    {
+      "title": "What AI cannot easily replace: human skills",
+      "paragraphs": [
+        "Malaysian employers quoted in The Star (May 2026) and the New Straits Times (June 2026) say they want technical skills together with troubleshooting, communication, teamwork and digital fluency. We cannot show from these sources that any one task is safe. These are the skills employers say they are looking for."
+      ],
+      "bullets": [
+        "In the work our three paths show, that looks like: judging what to do when something does not behave as the manual says, working safely with tools and machines, explaining a fault or a plan to a customer or a colleague, and fitting the work to a real place. This is our reading of the job cards."
+      ]
+    },
+    {
+      "title": "Future job roles linked to our three paths",
+      "paragraphs": [],
+      "bullets": [
+        "EV technician: Malaysia aims for electric vehicles to be 15% of vehicle sales by 2030 and 80% by 2050, and EV sales rose from 2,631 in 2022 to 10,159 in 2023 (MIDA, 2024). In 2023 a minister said the shortage of skilled EV workers must be addressed. Roles on the course page: electric, hybrid or light vehicle service technician, service supervisor and service advisor.",
+        "CNC operator: a Free Malaysia Today report (December 2025) lists precision machinists and robotics technicians among the roles the National Industrial Master Plan 2030 will need, and The Star (May 2026) names automation technicians and industrial machine operators as critical. Roles on the course page: CNC technician, CNC programmer and quality control.",
+        "Carpenter: The Star (May 2026) lists construction among the sectors driving demand for TVET graduates, and the construction board CIDB's CAP30 plan aims for all construction workers to be accredited (The Star, February 2026). The national skill register lists roles such as senior carpenter, carpentry supervisor and formwork foreman."
+      ],
+      "after": "These are directions, not promises. Pay, training time and demand for each path are in its Career panel, with their sources."
+    }
+  ],
+  "sources": [
+    { "label": "ILO: Generative AI and Jobs: A Refined Global Index of Occupational Exposure (Working Paper 140), 20 May 2025", "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" },
+    { "label": "IMF: AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity, 14 Jan 2024", "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity" },
+    { "label": "New Straits Times: Advancing manufacturing talent in the age of automation (opinion column), 24 Jun 2026", "url": "https://www.nst.com.my/amp/business/insight/2026/06/1471304/advancing-manufacturing-talent-age-automation" },
+    { "label": "The Star: Industrial boom fuels TVET talent demand, 6 May 2026", "url": "https://www.thestar.com.my/news/nation/2026/05/06/industrial-boom-fuels-tvet-talent-demand" },
+    { "label": "MIDA: Powering the Future of Electric Mobility: Advancing Innovation through TVET Excellence, 2 Dec 2024", "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/" },
+    { "label": "The Star: Zafrul: address lack of skilled EV workers quickly, 23 Nov 2023", "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly" },
+    { "label": "Free Malaysia Today: TVET and STEM to spearhead Malaysia's NIMP 2030 push, 31 Dec 2025", "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push" },
+    { "label": "The Star: CIDB plan for the construction sector (CAP30), 25 Feb 2026", "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe" },
+    { "label": "JPK Standard Registry, version 19 May 2026 (job titles and levels)", "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf" },
+    { "label": "TVET Madani: example courses STEH03 (EV), SFPP03 (CNC) and SCBK03 (carpentry)", "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212" }
+  ],
+  "sourcesNote": "Some are news reports or an opinion column, so they show what people in the industry say, not guaranteed outcomes."
+}

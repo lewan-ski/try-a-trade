@@ -1,0 +1,1369 @@
+{
+ "built": "2026-12-05",
+ "trades": {
+  "ev-technician": {
+   "id": "ev-technician",
+   "label": "EV technician",
+   "person": "an EV technician",
+   "like": "Cars and technology",
+   "why": "You like cars and technology. EV technicians diagnose and repair electric vehicles: batteries, motors and the electronics that control them.",
+   "line": "checking, diagnosing and repairing electric vehicles",
+   "work": "check electric vehicles, find faults, and replace parts like batteries, motors and inverters by following the maker manual",
+   "keywords": "car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi",
+   "course": "A Kuala Lumpur example: ADTEC JTM Kuala Lumpur campus (ILP Kuala Lumpur) lists an 18-month course leading to Sijil Kemahiran Malaysia Level 3.",
+   "courseSource": {
+    "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+   }
+  },
+  "cnc-operator": {
+   "id": "cnc-operator",
+   "label": "CNC operator",
+   "person": "a CNC operator",
+   "like": "Machines and precision",
+   "why": "You like machines and precision. CNC operators set up and run computer-controlled machines that cut metal parts to exact sizes.",
+   "line": "setting up and running computer-controlled machines that cut metal parts to exact sizes",
+   "work": "read the technical drawing, set up the cutting tools and the workpiece, run the CNC program and inspect the finished part",
+   "keywords": "machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat",
+   "course": "An example course: Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. It leads to Sijil Kemahiran Malaysia Level 3 and takes 27 months. Entry: Malaysian citizens aged 17 to 35.",
+   "courseSource": {
+    "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+   }
+  },
+  "carpenter-bench": {
+   "id": "carpenter-bench",
+   "label": "Carpenter",
+   "person": "a carpenter",
+   "like": "Working with wood",
+   "why": "You like working with wood and your hands. Carpenters shape, join, fit and finish timber to build doors, windows, staircases, floors and roof frames.",
+   "line": "shaping, joining, fitting and finishing timber to build doors, windows, staircases, floors and roof frames",
+   "work": "use hand tools and woodworking machines to make joints and build wooden frames, floors, door frames and walls",
+   "keywords": "wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan",
+   "course": "An example course: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu. It leads to Sijil Kemahiran Malaysia Level 3 and takes 18 months. Entry: Malaysian citizens aged 17 to 35.",
+   "courseSource": {
+    "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+    "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+   }
+  }
+ },
+ "faq": [
+  {
+   "trade": "ev-technician",
+   "key": "do",
+   "q": "What does an EV technician do?",
+   "a": "An EV technician checks, diagnoses and repairs electric vehicles, replacing parts like batteries, motors and inverters by following the maker's manual.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "key": "train",
+   "q": "How do I train for this job?",
+   "a": "A Kuala Lumpur example: ADTEC JTM Kuala Lumpur campus (ILP Kuala Lumpur) lists an 18-month course leading to Sijil Kemahiran Malaysia Level 3. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying. The national standard and job titles are in the Career panel.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "trade": "ev-technician",
+   "q": "What do the official figures say for parents?",
+   "a": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). Official national skill standards for EV work exist (battery EV diagnostics and repair, charging-station installation, EV and hybrid servicing).",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pay",
+   "q": "How much does this job pay?",
+   "a": "No official pay figure exists for EV technicians. Job ads for junior technicians showed about RM1,700 to RM2,300 a month, and one new-car EV technician ad showed RM2,000 to RM3,500. DOSM's 2025 median for all craft trades is RM2,173. These are small-sample examples, not promises. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "pathway",
+   "q": "What can I become later in this career?",
+   "a": "The course page lists service technician, service supervisor and service advisor. For MBOT registration, a Qualified Technician needs MQF Level 3 to 5, then a Certified Technician needs 3 years of experience and an assessment. No official source gives exact promotion steps. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "time",
+   "q": "How long does the training take?",
+   "a": "The ADTEC Kuala Lumpur course takes 18 months (Sijil Kemahiran Malaysia Level 3). TVETMARA Jasin plans a 3-year EV diploma from July to December 2026, pending approval. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ],
+   "chip": false
+  },
+  {
+   "trade": "ev-technician",
+   "key": "demand",
+   "q": "Is there demand for this job?",
+   "a": "Malaysia targets EVs at 15% of vehicle sales by 2030 (MIDA, 2024), and EV sales rose from 2,631 in 2022 to 10,159 in 2023. In 2023 the government said skilled EV workers were in short supply. None of this guarantees a job. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "ev-technician",
+   "key": "years",
+   "q": "How many years does it take to move up?",
+   "a": "There is no official number of years; it depends on the person and the employer. Job ads asked for about 1 year for a service advisor, 3 to 5 years for a workshop supervisor, and 4 years plus 2 as a manager for a workshop manager. MBOT's Certified Technician step needs 3 years. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "do",
+   "q": "What does a CNC operator do?",
+   "a": "A CNC operator sets up and runs a computer-controlled machine that cuts metal parts to the sizes on a drawing. The national standard lists eight things a competent person can do.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "train",
+   "q": "How do I train for this job?",
+   "a": "An example course: Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. It leads to Sijil Kemahiran Malaysia Level 3 and takes 27 months. Entry: Malaysian citizens aged 17 to 35. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying. The national standard and job titles are in the Career panel.",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "trade": "cnc-operator",
+   "q": "What do the official figures say for parents?",
+   "a": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). CNC machining has an official national skill standard with a clear step-by-step path: Level 2 operation, Level 3 CNC operation, Level 4 design and programming, Level 5 management.",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pay",
+   "q": "How much does this job pay?",
+   "a": "No official pay figure exists for CNC operators. Ads that welcome fresh graduates or SPM leavers showed RM2,000 to RM3,000 a month. DOSM's 2025 median for machine operators is RM2,083. These are small-sample examples, not promises. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "pathway",
+   "q": "What can I become later in this career?",
+   "a": "The JPK register has CNC levels 2 to 5, up to Programming Development and Management. The course page lists CNC technician, CNC programmer and quality control jobs. For MBOT registration: Qualified Technician, then Certified Technician after 3 years of experience. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "time",
+   "q": "How long does the training take?",
+   "a": "The ADTEC Pasir Gudang course takes 27 months (Sijil Kemahiran Malaysia Level 3), for Malaysian citizens aged 17 to 35. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "demand",
+   "q": "Is there demand for this job?",
+   "a": "Free Malaysia Today (December 2025) says NIMP 2030 will need precision machinists, and MIDA reports workforce shortages in electronics and machinery. There is no official headcount forecast for CNC machinists, and none of this guarantees a job. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "cnc-operator",
+   "key": "years",
+   "q": "How many years does it take to move up?",
+   "a": "There is no official number of years; it depends on the person and the employer. Job ads asked for 1 to 3 years for setters and programmers, 3 or more for production supervisors, and fresh graduate up to 2 years for QC inspectors. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "do",
+   "q": "What does a carpenter do?",
+   "a": "A carpenter shapes, joins, fits and finishes timber to build things like doors, windows, staircases, floors and roof frames.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "train",
+   "q": "How do I train for this job?",
+   "a": "An example course: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu. It leads to Sijil Kemahiran Malaysia Level 3 and takes 18 months. Entry: Malaysian citizens aged 17 to 35. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying. The other units of the standard were not checked. The national standard and job titles are in the Career panel.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "trade": "carpenter-bench",
+   "q": "What do the official figures say for parents?",
+   "a": "TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). Timber carpentry and joinery has an official national skill standard at Level 3, and a related furniture production standard at Levels 2 to 5.",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ],
+   "key": "parents",
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pay",
+   "q": "How much does this job pay?",
+   "a": "No official pay figure exists for carpenters. A job portal (AJobThing) shows a baseline of RM1,700 to RM3,500 a month in Kuala Lumpur and Selangor, so about RM1,700 is the best guide to starting pay. DOSM's 2025 median for craft trades is RM2,173. Small-sample examples, not promises. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "pathway",
+   "q": "What can I become later in this career?",
+   "a": "JPK lists Interior Wood Work Carpenter, Senior Carpenter and Senior Carpenter Supervisor, and Formwork Carpenter, Formwork Foreman and Structural Supervisor. CIDB certifies skilled workers (SKKP). No official source covers becoming a contractor. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "time",
+   "q": "How long does the training take?",
+   "a": "The ADTEC Kuala Terengganu course takes 18 months (Sijil Kemahiran Malaysia Level 3), for citizens aged 17 to 35. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [],
+   "chip": false
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "demand",
+   "q": "Is there demand for this job?",
+   "a": "CIDB's CAP30 plan (2026 to 2030) aims to accredit all construction workers, and its academy trains about 4,000 youth a year with about 85% employability. An MP said Muar makes up 60% of furniture exports. There is no official forecast for carpenters and no job guarantee. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ],
+   "chip": true
+  },
+  {
+   "trade": "carpenter-bench",
+   "key": "years",
+   "q": "How many years does it take to move up?",
+   "a": "There is no official number of years; it depends on the person and the employer. Job ads asked for 1 year for a furniture carpenter, 3 years for a lead carpenter, and 5 years including 2 supervising for a production supervisor. The full details are in the Career panel, under Pay and prospects.",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ],
+   "chip": true
+  }
+ ],
+ "chunks": [
+  {
+   "id": "ev-technician:battery",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Battery pack",
+   "text": "Battery pack. Stores the power. What it does: This is the EV's fuel tank. It stores the electricity that powers the car, and it sits low under the floor. What the technician or worker does: Technicians diagnose battery faults, inspect the battery and, when needed, replace the traction battery pack, following the maker's service manual. Where to learn: National skill standard: Battery Electric Vehicle (BEV) Diagnostic and Rectification, Level 3.",
+   "keywords": "EV technician Battery pack",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C04, safety under OSHA 1994",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:motor",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Electric motor and gearbox",
+   "text": "Electric motor and gearbox. Turns power into movement. What it does: The motor turns electricity into movement and drives the wheels. What the technician or worker does: Technicians replace the traction motor and service the transaxle, the gearbox that passes the power to the wheels. Where to learn: National skill standard unit: Electric Drive Train System Rectification (160 training hours).",
+   "keywords": "EV technician Electric motor and gearbox",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, Electric Drive Train System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:power-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Power electronics",
+   "text": "Power electronics. Controls the power. What it does: The inverter controls how much power goes to the motor. The on-board charger turns wall electricity into the type the battery can store. What the technician or worker does: Technicians replace the inverter unit and the on-board charger (OBC). Where to learn: National skill standard units C02 and C04 cover inverter and on-board charger replacement. The model shows two boxes here. We do not claim which box is which.",
+   "keywords": "EV technician Power electronics",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C04, inverter replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42674"
+    },
+    {
+     "label": "MySPIKE (JPK): unit C02, on-board charger replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:charging-port",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Charging port",
+   "text": "Charging port. Where you plug in. What it does: This is the socket where you plug in to charge the car. What the technician or worker does: The national skill standards include a separate standard for installing and maintaining EV charging stations. Where to learn: JPK and MARii developed EV skill standards, including charging-station installation and maintenance.",
+   "keywords": "EV technician Charging port",
+   "sources": [
+    {
+     "label": "Kosmo, 7 Dec 2023: JPK develops EV skill standards",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:hv-cables",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Orange high-voltage cables",
+   "text": "Orange high-voltage cables. Carry the power. What it does: In most electric cars, orange cables mark the high-voltage wiring. They carry power between the battery, the inverter and the motor. What the technician or worker does: Technicians replace the high-voltage cables as part of battery system work. Where to learn: National skill standard unit C02 includes high-voltage cable replacement.",
+   "keywords": "EV technician Orange high-voltage cables",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, high-voltage cable replacement",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:battery-electronics",
+   "trade": "ev-technician",
+   "type": "part",
+   "title": "EV Technician: Battery electronics",
+   "text": "Battery electronics. Helps manage the battery. What it does: These boxes are part of the electronics connected to the high-voltage battery. What the technician or worker does: The standard lists work on the battery management system, the pre-charge control system and the DC-DC converter. Where to learn: National skill standard unit C02 (240 training hours). The model does not show which box is which, so this card stays general.",
+   "keywords": "EV technician Battery electronics",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C02, Battery Management System rectification",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Fview&id=42668"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:career",
+   "trade": "ev-technician",
+   "type": "career",
+   "title": "EV Technician: the job and the training path",
+   "text": "What does an EV technician do? An EV technician checks, diagnoses and repairs electric vehicles, replacing parts like batteries, motors and inverters by following the maker's manual. The national skill standard has five core units: scheduled maintenance, battery management, cooling, electric drive train and workshop supervision. A Kuala Lumpur example: ADTEC JTM Kuala Lumpur campus (ILP Kuala Lumpur) lists an 18-month course leading to Sijil Kemahiran Malaysia Level 3. Job titles listed on that course page: electric/hybrid/light vehicle service technician, service supervisor and service advisor. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying.",
+   "keywords": "EV technician job career course training study level skill certificate apply entry car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): national standard G452-010-3:2023, competency list",
+     "url": "https://www.myspike.my/index.php?r=umum-noss%2Findex-cp&id=8834"
+    },
+    {
+     "label": "TVET Madani: course STEH03, ADTEC JTM Kuala Lumpur",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=51212"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:parents",
+   "trade": "ev-technician",
+   "type": "parents",
+   "title": "EV Technician: facts for parents",
+   "text": "Here is what the official figures say about skills training in Malaysia. TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). Official national skill standards for EV work exist (battery EV diagnostics and repair, charging-station installation, EV and hybrid servicing).",
+   "keywords": "EV technician parents parent employment jobs graduates TVET SPM",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "Kosmo (7 Dec 2023)",
+     "url": "https://www.kosmo.com.my/2023/12/07/dewan-rakyat-jpk-bangunkan-standard-kemahiran-pekerjaan-kebangsaan-berkaitan-ev/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:interests",
+   "trade": "ev-technician",
+   "type": "interest",
+   "title": "EV Technician: who it suits",
+   "text": "You like cars and technology. EV technicians diagnose and repair electric vehicles: batteries, motors and the electronics that control them.",
+   "keywords": "EV technician interest interests like suit suits car cars vehicle vehicles electric electricity battery batteries motor engine charging charger electronics technology repair repairing fixing green mechanic garage kereta kenderaan elektrik bateri enjin pembaikan teknologi",
+   "sources": []
+  },
+  {
+   "id": "ev-technician:outlook-pay",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "EV technician: pay and salary",
+   "text": "Pay: this demo has no official salary figure for EV technicians. DOSM does not publish one. As a rough guide only, DOSM's 2025 figures for the broad group craft and related trades workers (all craft trades in Malaysia, not EV-specific) are a median of RM2,173 a month and a mean of RM2,619. The 2025 median for all employees is RM2,940. DOSM's separate group called technicians has a median of RM3,852 and a mean of RM4,256. Entry-level, from job ads and job portals (not official): junior technician ads on Indeed Malaysia showed RM1,900 to RM2,300 a month in Kuching and RM1,700 to RM2,200 in Kuantan, and an EV or automotive technician ad for new cars in Kuala Lumpur showed RM2,000 to RM3,500. A Maukerja ad for a junior automotive technician welcoming fresh graduates showed RM1,700 to RM4,500 plus overtime, a very wide range. Jobstreet shows RM2,800 to RM4,000 a month for the technician job at one EV company, averaged from its past ads. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place and experience, and nothing here is a promise of pay.",
+   "keywords": "EV technician gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Maukerja: Junior Automotive Technician ad",
+     "url": "https://www.maukerja.my/en/job/LQtTdfjNFT-junior-automotive-technician"
+    },
+    {
+     "label": "Jobstreet: technician pay at EV Connection (job-portal average, not official)",
+     "url": "https://my.jobstreet.com/companies/ev-connection-168553690529623/salaries/technician"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-pathway",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "EV technician: future roles and the way up",
+   "text": "Future roles and the way up: the course page lists the job titles electric, hybrid or light vehicle service technician, service supervisor and service advisor. Registration with MBOT, the Malaysian Board of Technologists: a Qualified Technician needs a qualification from MQF Level 3 up to Advanced Diploma at MQF Level 5; a Certified Technician then needs at least 3 years of working experience in the related technology field plus an assessment. A person with a bachelor degree can register as a Graduate Technologist. This demo has no official source for exact promotion steps, such as years needed to become a workshop manager or open an own workshop.",
+   "keywords": "EV technician kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor manager own workshop business diploma degree technologist registration become what can i become",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-time",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "EV technician: how long the training takes",
+   "text": "How long: the example course at ADTEC JTM Kuala Lumpur (STEH03) takes 18 months and leads to Sijil Kemahiran Malaysia Level 3. A different route: TVETMARA Jasin plans a 3-year diploma in commercial automotive engineering technology (electric vehicles), with 6 months of industrial training. Its first intake is planned for July to December 2026 with 20 students, pending MQA approval (RTM Berita, 18 June 2026). Check the official page for current intakes.",
+   "keywords": "EV technician tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "sources": [
+    {
+     "label": "RTM Berita, 18 Jun 2026: TVETMARA Jasin EV diploma",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tvetmara-jasin-institusi-pertama-tawar-diploma-khusus-ev-komersial/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-demand",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "EV technician: job demand and outlook",
+   "text": "Demand: Malaysia's targets are for electric vehicles to reach 15% of total industry volume by 2030 and 80% by 2050, and 10,000 public charging points by 2025 (MIDA, 29 April 2024; the same page quotes another target of 20% by 2030, so the targets are not uniform). The Malaysian Automotive Association reported 10,159 EVs sold in 2023, up from 2,631 in 2022 (MIDA, December 2024). In November 2023 the trade and industry minister said the shortage of skilled EV workers must be addressed. The same report says only one person nationally was qualified to install and maintain EV charging stations, according to a written reply from the Human Resources Minister in October 2023. None of this guarantees a job.",
+   "keywords": "EV technician permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure demand worth it",
+   "sources": [
+    {
+     "label": "MIDA, 29 Apr 2024: Malaysia on track for EV revolution",
+     "url": "https://www.mida.gov.my/mida-news/malaysia-on-track-for-ev-revolution"
+    },
+    {
+     "label": "The Star, 23 Nov 2023: lack of skilled EV workers",
+     "url": "https://www.thestar.com.my/business/business-news/2023/11/23/zafrul-address-lack-of-skilled-ev-workers-quickly"
+    },
+    {
+     "label": "MIDA, 2 Dec 2024: electric mobility and TVET",
+     "url": "https://www.mida.gov.my/powering-the-future-of-electric-mobility-advancing-innovation-through-tvet-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "ev-technician:outlook-years",
+   "trade": "ev-technician",
+   "type": "outlook",
+   "title": "EV technician: how many years to move up",
+   "text": "How many years to move up: There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. Ads asked for about 1 year of customer-service experience (preferred) for a service advisor at a dealer, 3 to 5 years for a workshop supervisor, and 4 years of workshop operations plus 2 years as a workshop manager for a workshop manager job. For MBOT registration, a Certified Technician needs at least 3 years of working experience.",
+   "keywords": "EV technician how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman workshop manager service advisor",
+   "sources": [
+    {
+     "label": "Indeed Malaysia: Electric Vehicle jobs",
+     "url": "https://malaysia.indeed.com/Electric-Vehicle-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Workshop Supervisor jobs",
+     "url": "https://malaysia.indeed.com/Workshop-Supervisor-jobs"
+    },
+    {
+     "label": "Indeed Malaysia: Service Advisor jobs",
+     "url": "https://malaysia.indeed.com/Service-Advisor-jobs"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:spindle",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Spindle and motor",
+   "text": "Spindle and motor. Spins the cutting tool. What it does: The motor on top turns the spindle. The spindle holds the cutting tool and spins it very fast so it can cut metal. What the technician or worker does: In a CNC machine centre the cutting tool spins and the workpiece stays clamped in place. Technicians set up the cutting tools and accessories before a job. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+   "keywords": "CNC operator Spindle and motor",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-changer",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Automatic tool changer",
+   "text": "Automatic tool changer. Swaps the cutting tools. What it does: The round magazine holds many tools. The machine picks the one it needs for each step, so one machine can drill, cut and shape without stopping. What the technician or worker does: The standard describes a machine centre as having an automatic tool changer. Technicians set up the cutting tools and accessories. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+   "keywords": "CNC operator Automatic tool changer",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:tool-holder",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Tool holder",
+   "text": "Tool holder. Grips one cutting tool. What it does: A tool holder grips a cutting tool so it sits straight and tight in the spindle. What the technician or worker does: Setting up cutting tools and accessories is one of the eight things the standard says a competent person must be able to do. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours). The standard does not name the tool holder, so this card stays general.",
+   "keywords": "CNC operator Tool holder",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:vise",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Vise",
+   "text": "Vise. Holds the metal still. What it does: The vise is a strong clamp that holds the piece of metal in place while the tool cuts it. What the technician or worker does: Technicians set up the workpiece on the machine. The standard describes a table that clamps the workpiece in place. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+   "keywords": "CNC operator Vise",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:work-table",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Table, rails and ball screw",
+   "text": "Table, rails and ball screw. Moves the work precisely. What it does: The table carries the vise and the metal. Rails guide it and a ball screw moves it by tiny, exact amounts. What the technician or worker does: Technicians set up the workpiece, run the machine and inspect the finished product against the drawing. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours). The standard does not name the rails or the ball screw, so this card stays general.",
+   "keywords": "CNC operator Table, rails and ball screw",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:control-panel",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Control panel",
+   "text": "Control panel. Where the operator takes charge. What it does: The screen and buttons are how the operator loads a program, starts the machine and stops it. The big red button is the emergency stop. What the technician or worker does: Technicians retrieve the CNC program and run the machine centre operation. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours).",
+   "keywords": "CNC operator Control panel",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:coolant",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Coolant nozzles",
+   "text": "Coolant nozzles. Keep the cut cool. What it does: The bendy blue pipes aim coolant at the cutting tool. It cools the tool and washes away the metal chips. What the technician or worker does: The standard lists daily machine maintenance as part of the job. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours). The standard does not name the coolant nozzles, so this card stays general.",
+   "keywords": "CNC operator Coolant nozzles",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:chip-conveyor",
+   "trade": "cnc-operator",
+   "type": "part",
+   "title": "CNC Operator: Chip conveyor",
+   "text": "Chip conveyor. Carries the metal chips out. What it does: Cutting makes lots of small metal chips. The conveyor carries them out of the machine so they do not pile up. What the technician or worker does: The standard lists daily housekeeping of the machine centre as part of the job. Where to learn: National skill standard unit: CNC Machine Centre Operation (340 training hours). The standard does not name the chip conveyor, so this card stays general.",
+   "keywords": "CNC operator Chip conveyor",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:career",
+   "trade": "cnc-operator",
+   "type": "career",
+   "title": "CNC Operator: the job and the training path",
+   "text": "What does a CNC operator do? A CNC operator sets up and runs a computer-controlled machine that cuts metal parts to the sizes on a drawing. The national standard lists eight things a competent person can do. Daily machine maintenance, reading the technical drawing, setting up the cutting tools, setting up the workpiece. Retrieving the CNC program, running the machine, inspecting the finished product and daily housekeeping. The national standard \"CNC Machining Operation\" (C259-006-3:2020) is Level 3. The same register lists Level 2 Machining Operation, Level 4 Machining Design and Programming Development, and Level 5 Machining Design and Programming Management. An example course: Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang (ILP Pasir Gudang), Johor. It leads to Sijil Kemahiran Malaysia Level 3 and takes 27 months. Entry: Malaysian citizens aged 17 to 35. Job titles listed on that course page include CNC and machining technician, CNC programmer, quality control and machine maintenance. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying.",
+   "keywords": "CNC operator job career course training study level skill certificate apply entry machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit C259-006-3:2020-C02, CNC Machine Centre Operation",
+     "url": "https://www.myspike.my/index.php?id=38577&r=umum-noss%2Fview"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "TVET Madani: course SFPP03, ADTEC JTM Pasir Gudang",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=33859"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:parents",
+   "trade": "cnc-operator",
+   "type": "parents",
+   "title": "CNC Operator: facts for parents",
+   "text": "Here is what the official figures say about skills training in Malaysia. TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). CNC machining has an official national skill standard with a clear step-by-step path: Level 2 operation, Level 3 CNC operation, Level 4 design and programming, Level 5 management.",
+   "keywords": "CNC operator parents parent employment jobs graduates TVET SPM",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 45)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:interests",
+   "trade": "cnc-operator",
+   "type": "interest",
+   "title": "CNC Operator: who it suits",
+   "text": "You like machines and precision. CNC operators set up and run computer-controlled machines that cut metal parts to exact sizes.",
+   "keywords": "CNC operator interest interests like suit suits machine machines cnc computer computers program programming precision metal metals factory manufacturing engineering measuring drawing drawings milling lathe robot robots accuracy mesin komputer logam kilang pemesinan kejuruteraan tepat",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-pay",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC operator: pay and salary",
+   "text": "Pay: this demo has no official salary figure for CNC operators. DOSM does not publish one. As a rough guide only, DOSM's 2025 figures are: plant and machine operators and assemblers, median RM2,083 a month and mean RM2,488; craft and related trades workers, median RM2,173 and mean RM2,619. These are broad groups, not CNC-specific. The 2025 median for all employees is RM2,940. DOSM's group called technicians has a median of RM3,852 and a mean of RM4,256. Entry-level, from job ads and job portals (not official): two CNC operator ads that welcome fresh graduates or SPM leavers, one in Kuala Lumpur and one in Pasir Gudang, advertised RM2,000 to RM3,000 a month. Ads asking for 2 or more years of experience advertised wider ranges, from RM2,000 to RM4,000 and RM2,500 to RM5,000. Jobstreet shows an industry estimate of RM2,500 to RM3,500 for a CNC milling machinist at one employer. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place and experience, and nothing here is a promise of pay.",
+   "keywords": "CNC operator gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "Maukerja: CNC Operator ad, Kuala Lumpur",
+     "url": "https://www.maukerja.my/en/job/FItqdpLbZG-cnc-operator"
+    },
+    {
+     "label": "Maukerja: Pengendali Mesin CNC ad, Pasir Gudang",
+     "url": "https://www.maukerja.my/job/46ab3MqQGl-pengendali-mesin-cnc"
+    },
+    {
+     "label": "Maukerja: CNC Machine Operator ad, Penang",
+     "url": "https://www.maukerja.my/job/T958mag0ac-cnc-machine-operator"
+    },
+    {
+     "label": "Jobstreet: CNC milling machinist pay at one employer (industry estimate)",
+     "url": "https://my.jobstreet.com/companies/kmwe-168535935196118/salaries/cnc-milling-machinist"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-pathway",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC operator: future roles and the way up",
+   "text": "Future roles and the way up: the JPK register lists CNC machining at several levels: Level 2 Machining Operation, Level 3 CNC Machining Operation, Level 4 Machining Design and Programming Development, and Level 5 Machining Design and Programming Management. The example course page lists job titles including CNC and machining technician, CNC programmer, quality control and machine maintenance. Registration with MBOT, the Malaysian Board of Technologists: a Qualified Technician needs a qualification from MQF Level 3 up to Advanced Diploma at MQF Level 5; a Certified Technician then needs at least 3 years of working experience in the related technology field plus an assessment; a bachelor degree holder can register as a Graduate Technologist. This demo has no official source for how many years each step takes in a factory.",
+   "keywords": "CNC operator kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects programmer supervisor setter technician level 4 level 5 diploma degree technologist registration become what can i become",
+   "sources": [
+    {
+     "label": "MBOT: Qualified Technician registration",
+     "url": "https://www.mbot.org.my/registration/qualified-technicians"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    },
+    {
+     "label": "MBOT: Graduate Technologist registration",
+     "url": "https://www.mbot.org.my/registration/graduate-technologists"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-time",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC operator: how long the training takes",
+   "text": "How long: the example course Sijil Teknologi Pembuatan Pemesinan (SFPP03) at ADTEC JTM Pasir Gudang in Johor takes 27 months and leads to Sijil Kemahiran Malaysia Level 3. Entry: Malaysian citizens aged 17 to 35. Check the official page for current intakes.",
+   "keywords": "CNC operator tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "sources": []
+  },
+  {
+   "id": "cnc-operator:outlook-demand",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC operator: job demand and outlook",
+   "text": "Demand: a Free Malaysia Today report (31 December 2025) says Malaysia's National Industrial Master Plan 2030 will need precision machinists, along with robotics technicians and semiconductor specialists, and that RM7.9 billion was allocated to TVET in Budget 2026. MIDA (31 July 2025) says workshops on talent for the electrical and electronics and the machinery and equipment industries discussed workforce shortages, and it profiles a Penang precision engineering firm that specialises in CNC machining. TalentCorp's 2024/2025 list of 66 critical occupations has plant and machine operators in high demand in the Northern Region and machine operators in the Southern Region; it does not name CNC machinist as a job. This demo has no official headcount forecast for CNC machinists, and none of this guarantees a job.",
+   "keywords": "CNC operator permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure factory industry worth it",
+   "sources": [
+    {
+     "label": "FMT, 31 Dec 2025: TVET and STEM to spearhead NIMP 2030",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/31/tvet-and-stem-to-spearhead-malaysias-nimp-2030-push"
+    },
+    {
+     "label": "MIDA, 31 Jul 2025: powering high-value industries with skilled talent",
+     "url": "https://www.mida.gov.my/powering-high-value-industries-with-skilled-talent/"
+    },
+    {
+     "label": "SAYS, 9 Jan 2026: the 66 critical occupations (MyCOL 2024/2025)",
+     "url": "https://says.com/my/news/gomen/from-engineers-to-creatives-these-66-roles-are-critical-to-malaysia-and-where-theyre-needed"
+    }
+   ]
+  },
+  {
+   "id": "cnc-operator:outlook-years",
+   "trade": "cnc-operator",
+   "type": "outlook",
+   "title": "CNC operator: how many years to move up",
+   "text": "How many years to move up: There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. CNC setter ads asked for 1 to 2 years up to 3 years of experience. CNC programmer ads asked for 1 year (preferred) up to 3 years, or SPM level. Production supervisor ads for CNC machining asked for 3 or more years. QC inspector ads asked for fresh graduates up to 1 to 2 years. For MBOT registration, a Certified Technician needs at least 3 years of working experience.",
+   "keywords": "CNC operator how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman setter programmer qc inspector",
+   "sources": [
+    {
+     "label": "Maukerja: CNC Setter ad",
+     "url": "https://www.maukerja.my/job/rRYYDUKRTd-cnc-setter"
+    },
+    {
+     "label": "Maukerja: CNC Programming Technician ad, Penang",
+     "url": "https://www.maukerja.my/job/VYmX9LrqBc-cnc-programming-technician"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad (CNC machining)",
+     "url": "https://www.maukerja.my/en/job/Xx2bHTG9p6-production-supervisor"
+    },
+    {
+     "label": "Maukerja: QC Inspector ad, Klang",
+     "url": "https://www.maukerja.my/job/nfumBvpM5E-quality-control-qc-inspector"
+    },
+    {
+     "label": "MBOT: Certified Technician registration",
+     "url": "https://mbot.org.my/registration/certified-technicians"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:jack-plane",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Jack plane",
+   "text": "Jack plane. Smooths and shapes wood. What it does: A plane shaves thin curls off a board. Carpenters use it to make wood flat, smooth and the right thickness. What the technician or worker does: Timber finishing is a core unit of the national standard. It covers decorative work, finishing work and restoring work, done by selecting and using tools and equipment. Where to learn: National skill standard: Timber Carpentry and Joinery, Level 3. Unit C06, Timber Finish Works (120 training hours). The standard does not name the plane, so this card stays general.",
+   "keywords": "Carpenter Jack plane",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:chisels",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Chisels",
+   "text": "Chisels. Cut joints and clean them up. What it does: A chisel cuts away small amounts of wood. Carpenters use chisels to shape joints so two pieces of wood fit tightly. What the technician or worker does: The course description for Sijil Teknologi Binaan Berasaskan Kayu lists making joints (tanggam) as part of the training. Where to learn: Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3). The course page does not name the chisel, so this card stays general.",
+   "keywords": "Carpenter Chisels",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:back-saw",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Back saw",
+   "text": "Back saw. Makes straight, neat cuts. What it does: A back saw has a stiff metal strip along its top edge so it cuts straight. Carpenters use it for the fine cuts in joints. What the technician or worker does: The course description lists making joints (tanggam) and building wooden frames, floors and doors as part of the training. Where to learn: Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3). The course page does not name the saw, so this card stays general.",
+   "keywords": "Carpenter Back saw",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:mallet",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Wooden mallet",
+   "text": "Wooden mallet. Taps without damage. What it does: A wooden mallet is a soft hammer. Carpenters tap chisels with it and knock joints together without crushing the wood. What the technician or worker does: The course description lists making joints (tanggam) as part of the training. Where to learn: Example course: SCBK03 at ADTEC Kuala Terengganu (18 months, Sijil Kemahiran Malaysia Level 3). The course page does not name the mallet, so this card stays general.",
+   "keywords": "Carpenter Wooden mallet",
+   "sources": [
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bar-clamp",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Bar clamp",
+   "text": "Bar clamp. Holds pieces together. What it does: A clamp squeezes pieces of wood together while the glue dries or while they are cut and fitted. What the technician or worker does: The national standard includes timber installation works, such as fitting doors, windows and staircases, which need parts held and fitted accurately. Where to learn: National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours). The standard does not name the clamp, so this card stays general.",
+   "keywords": "Carpenter Bar clamp",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:try-square",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Try square",
+   "text": "Try square. Checks the corners are square. What it does: A try square has two edges at exactly a right angle. Carpenters use it to mark lines and to check that corners are square. What the technician or worker does: The standard says timber installation work of doors and windows requires skills in precision measurement. Where to learn: National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours). The standard does not name the square, so this card stays general.",
+   "keywords": "Carpenter Try square",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:marking-gauge",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Marking gauge",
+   "text": "Marking gauge. Scratches a line at a set distance. What it does: A marking gauge scratches a line along a board at an exact distance from the edge, so every cut starts from the same guide. What the technician or worker does: The standard says timber installation work requires skills in precision measurement. Where to learn: National skill standard: Timber Carpentry and Joinery, Level 3. Unit C05, Timber Installation Works (90 training hours). The standard does not name the marking gauge, so this card stays general.",
+   "keywords": "Carpenter Marking gauge",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:bench-vise",
+   "trade": "carpenter-bench",
+   "type": "part",
+   "title": "Carpenter: Bench vise",
+   "text": "Bench vise. Holds the wood still. What it does: A vise grips a board firmly so both of the carpenter's hands are free to saw, plane or chisel it. What the technician or worker does: Timber carpentry and joinery covers fitting doors, windows and staircases, and finishing timber work. Where to learn: National skill standard: Timber Carpentry and Joinery, Level 3 (units C05 and C06 confirmed). The standard does not name the vise, so this card stays general.",
+   "keywords": "Carpenter Bench vise",
+   "sources": [
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:career",
+   "trade": "carpenter-bench",
+   "type": "career",
+   "title": "Carpenter: the job and the training path",
+   "text": "What does a carpenter do? A carpenter shapes, joins, fits and finishes timber to build things like doors, windows, staircases, floors and roof frames. The national standard \"Timber Carpentry and Joinery\" (BC-035-3:2016) is Level 3. The same register lists a Level 3 furniture standard (Furniture Production Operation, RB-050-3:2012). Two of its units are confirmed: Timber Installation Works (doors, windows and timber staircases, 90 training hours) and Timber Finish Works (decorative, finishing and restoring work, 120 training hours). An example course: Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu. It leads to Sijil Kemahiran Malaysia Level 3 and takes 18 months. Entry: Malaysian citizens aged 17 to 35. The course page lists woodworking machines, making joints, and building wooden roof frames, floors, door frames and walls. Its career paths include wood-based building builder, and decoration or furniture maker. This is one example, not an endorsement. Check the current intake and entry rules on the official page before applying. The other units of the standard were not checked.",
+   "keywords": "Carpenter job career course training study level skill certificate apply entry wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C05, Timber Installation Works",
+     "url": "https://www.myspike.my/index.php?id=19040&r=umum-noss%2Fview"
+    },
+    {
+     "label": "MySPIKE (JPK): unit BC-035-3:2016-C06, Timber Finish Works",
+     "url": "https://www.myspike.my/index.php?id=19043&r=umum-noss%2Fview"
+    },
+    {
+     "label": "TVET Madani: course SCBK03, ADTEC Kuala Terengganu",
+     "url": "https://www.tvet.gov.my/awam-kursus/kursus?id_kursus=10052"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:parents",
+   "trade": "carpenter-bench",
+   "type": "parents",
+   "title": "Carpenter: facts for parents",
+   "text": "Here is what the official figures say about skills training in Malaysia. TVET graduate employment is over 95% in most fields. ICT graduates were at 96.5% in 2024. 565,756 SPM leavers from 2020 to 2023 did not go on to higher education (the total of four yearly figures). Timber carpentry and joinery has an official national skill standard at Level 3, and a related furniture production standard at Levels 2 to 5.",
+   "keywords": "Carpenter parents parent employment jobs graduates TVET SPM",
+   "sources": [
+    {
+     "label": "Deputy Prime Minister's written parliamentary reply, reported by The Star (3 May 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/05/03/breaking-the-mould-of-tvet-bias"
+    },
+    {
+     "label": "Higher Education Minister's written parliamentary reply, reported by NST (21 Feb 2025)",
+     "url": "https://www.nst.com.my/news/nation/2025/02/1178179/over-half-million-spm-graduates-didnt-pursue-tertiary-education"
+    },
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (page 79 and page 55)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:interests",
+   "trade": "carpenter-bench",
+   "type": "interest",
+   "title": "Carpenter: who it suits",
+   "text": "You like working with wood and your hands. Carpenters shape, join, fit and finish timber to build doors, windows, staircases, floors and roof frames.",
+   "keywords": "Carpenter interest interests like suit suits wood wooden timber furniture carpenter carpentry joinery building house houses door doors window windows staircase stairs craft handmade hand tools design making outdoors kayu tukang perabot bangunan pintu tingkap tangga pertukangan",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-pay",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Carpenter: pay and salary",
+   "text": "Pay: this demo has no official salary figure for carpenters. DOSM does not publish one: its data has only broad groups. As a rough guide only, DOSM's 2025 figures for craft and related trades workers (all craft trades, which is not carpenter-only) are a median of RM2,173 a month and a mean of RM2,619, for about 723,900 employees. The 2025 median for all employees is RM2,940. From a job portal (not official): the AJobThing salary tool shows a carpenter baseline of RM1,700 to RM3,500 a month with an average of RM2,500 in Kuala Lumpur and Selangor, and a baseline of RM1,700 to RM2,500 with an average of RM2,000 in Perak, described as total monthly income. It gives no separate entry-level figure, so the low end of about RM1,700 is the closest guide to starting pay. These are job-ad and job-portal figures from a small number of pages, not official statistics, and ads change. Pay depends on employer, place, overtime and experience, and nothing here is a promise of pay.",
+   "keywords": "Carpenter gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn earning earnings income money wage wages how much RM ringgit starting experienced median mean",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Kuala Lumpur",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-kuala-lumpur"
+    },
+    {
+     "label": "AJobThing salary tool: carpenter in Perak",
+     "url": "https://www.ajobthing.com/resources/recruitment-tools/salary-comparison-tool/carpenter-salary-in-perak"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-pathway",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Carpenter: future roles and the way up",
+   "text": "Future roles and the way up: the JPK Standard Registry of 19 May 2026 lists Timber Carpentry and Joinery (BC-035-3:2016) at Level 3 (page 79). In other carpentry areas it lists a ladder of job titles: Interior Wood Work Carpenter, then Senior Carpenter, then Senior Carpenter Supervisor (RB-051 levels 1 to 3, page 81); and Formwork Carpenter, then Formwork Foreman, then Structural Supervisor (BC-010 levels 1 to 3, page 190). It also lists a Wood Machinist (A-021-3, page 81). The example course page lists career paths such as wood-based building builder, and decoration or furniture maker. CIDB, the construction board, says skilled construction workers must be accredited and certified, and trainees receive the Construction Skills Competence Certificate (SKKP) at Akademi Binaan Malaysia; its youth programme is for ages 17 to 35. This demo has no official source for how many years each step takes, or for becoming a contractor or running an own business.",
+   "keywords": "Carpenter kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp",
+   "generic": "kerjaya masa depan peluang naik pangkat future roles role career path progression promotion promote after later next grow growth advance ladder prospects supervisor foreman senior contractor own business furniture maker become what can i become cidb skkp",
+   "sources": [
+    {
+     "label": "JPK Standard Registry, version 19 May 2026 (pages 79, 81, 190)",
+     "url": "https://www.myspike.my/lampiran/manual/Daftar_Standard_versi_MPKK_Bil_12026.pdf"
+    },
+    {
+     "label": "CIDB: skills competency training",
+     "url": "https://www.cidb.gov.my/eng/skills-competency-training-lkk"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-time",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Carpenter: how long the training takes",
+   "text": "How long: the example course Sijil Teknologi Binaan Berasaskan Kayu (SCBK03) at ADTEC Kuala Terengganu takes 18 months and leads to Sijil Kemahiran Malaysia Level 3. Entry: Malaysian citizens aged 17 to 35. Check the official page for current intakes.",
+   "keywords": "Carpenter tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "generic": "tempoh berapa lama bulan tahun how long duration years months time take takes years study diploma course length",
+   "sources": []
+  },
+  {
+   "id": "carpenter-bench:outlook-demand",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Carpenter: job demand and outlook",
+   "text": "Demand: the construction board CIDB's plan for 2026 to 2030, called CAP30, aims for all construction workers to be accredited and to rely less on foreign labour by upskilling locals (The Star, 25 February 2026). Bernama (29 August 2026) reports that CIDB's Akademi Binaan Malaysia trains about 4,000 youth graduates a year with about 85% employability. In furniture, an MP said the town of Muar makes up 60% of furniture exports, worth over RM11 billion a year, and that employers struggle to find local workers (The Vibes, 5 August 2025). This demo has no official headcount forecast for carpenters, and none of this guarantees a job.",
+   "keywords": "Carpenter permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it",
+   "generic": "permintaan peluang pekerjaan demand jobs job market future outlook prospects opportunity opportunities shortage growth need needed hiring employment secure construction furniture worth it",
+   "sources": [
+    {
+     "label": "The Star, 25 Feb 2026: CIDB plan for the construction sector (CAP30)",
+     "url": "https://www.thestar.com.my/news/nation/2026/02/25/nanta-new-plan-to-make-construction-sector-competitive-and-safe"
+    },
+    {
+     "label": "Bernama, 29 Aug 2026: construction skills and the transformation agenda",
+     "url": "https://bernama.com/en/news.php?id=2600506"
+    },
+    {
+     "label": "The Vibes, 5 Aug 2025: furniture sector pressures",
+     "url": "https://www.thevibes.com/articles/news/111246/mp-calls-for-decade-long-industry-blueprint-as-furniture-sector-faces-structural-pressures"
+    }
+   ]
+  },
+  {
+   "id": "carpenter-bench:outlook-years",
+   "trade": "carpenter-bench",
+   "type": "outlook",
+   "title": "Carpenter: how many years to move up",
+   "text": "How many years to move up: There is no official number of years: it depends on the person, the employer, the workplace and the skills shown. The figures below are the minimum experience that Malaysian employers wrote in job ads, a small sample, so treat them as examples only. A carpenter ad at a furniture company asked for 1 year of experience in the furniture industry. A lead carpenter ad asked for 3 years in carpentry, woodworking, cabinetry or furniture making. A production supervisor ad at a manufacturer asked for 5 years in manufacturing, including at least 2 years of supervising.",
+   "keywords": "Carpenter how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead",
+   "generic": "how many years long take become supervisor senior promoted promotion experience needed requirement kerjaya tahun pengalaman foreman lead",
+   "sources": [
+    {
+     "label": "Employment Hero: Carpenter ad, furniture company",
+     "url": "https://employmenthero.com/my/jobs/position/oldenburger-interior-sdn-bhd-carpenter"
+    },
+    {
+     "label": "Maukerja: Lead Carpenter ad, Puchong",
+     "url": "https://www.maukerja.my/job/ZFjC3P1QSX-lead-carpenter"
+    },
+    {
+     "label": "Maukerja: Production Supervisor ad, Selangor manufacturer",
+     "url": "https://www.maukerja.my/job/hq4jQoxbf6-production-supervisor"
+    }
+   ]
+  },
+  {
+   "id": "demo:outlook-gaps",
+   "trade": "all",
+   "type": "outlook",
+   "title": "What the demo does not know about pay and jobs",
+   "text": "The demo's sources do not give official pay for EV technicians, CNC operators or carpenters specifically, only DOSM's broad groups for 2025: craft and related trades workers median RM2,173, plant and machine operators median RM2,083, technicians median RM3,852, all employees median RM2,940 a month. It has no guaranteed job numbers and no exact years to become a supervisor or run a business. For current pay and vacancies, check MyFutureJobs and the employer.",
+   "keywords": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies",
+   "generic": "gaji pendapatan bayaran salary salaries pay paid earn money how much future prospects jobs guarantee guaranteed worth it career vacancies",
+   "sources": [
+    {
+     "label": "DOSM (OpenDOSM): wages by occupation, 2010 to 2025",
+     "url": "https://open.dosm.gov.my/data-catalogue/wages_occupation"
+    }
+   ]
+  },
+  {
+   "id": "demo:about",
+   "trade": "all",
+   "type": "demo",
+   "title": "About Try-a-Trade",
+   "text": "Try-a-Trade is a demo by Team Meow for the ATOX x TAMAPUSC Malaysia AI Hackathon 2026. It lets young people explore a skilled trade in 3D before choosing it. It covers three trades: EV technician, CNC operator and carpenter. Spin the see-through model, tap a part to learn what the worker does, and open Career or For parents for the training path and official facts. The 3D models are AI-generated illustrations made with Hi3D. Each card links to its official source.",
+   "keywords": "demo try-a-trade trade trades about help how use app website team meow hackathon trades three models 3d hi3d",
+   "sources": []
+  },
+  {
+   "id": "demo:scope",
+   "trade": "all",
+   "type": "demo",
+   "title": "What the helper can and cannot answer",
+   "text": "The helper answers questions about the three trades in this demo, the parts shown on each card, the national skill standards and the example courses. It gives pay only as the official DOSM figures for broad job groups, and says clearly when a figure is a job-portal estimate. It cannot give job guarantees, exact pay for one trade, current intake dates or advice about other jobs, because the sources do not give them. Check the official course page before applying.",
+   "keywords": "helper chatbot chat salary salaries pay money intake dates apply guarantee limits scope cannot",
+   "sources": []
+  }
+ ]
+}
