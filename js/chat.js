@@ -36,7 +36,7 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 /* ------------------------------------------------------------------ state */
 let kb = null;
 const els = { log: null, input: null, form: null, newBtn: null };
-const S = { flow: 'idle', focus: null, answers: {}, apiCount: 0, history: [], done: new Set(), pending: null };
+const S = { flow: 'idle', focus: null, answers: {}, bonus: {}, why: {}, gen: null, apiCount: 0, history: [], done: new Set(), pending: null };
 let chain = Promise.resolve();                // bot messages are shown one after another
 const run = (fn) => { chain = chain.then(fn).catch((e) => console.error(e)); return chain; };
 
@@ -184,7 +184,7 @@ function opening() {
 }
 
 function restart() {
-  S.flow = 'idle'; S.focus = null; S.answers = {}; S.history = []; S.done = new Set(); S.pending = null;
+  S.flow = 'idle'; S.focus = null; S.answers = {}; S.bonus = {}; S.why = {}; S.gen = null; S.history = []; S.done = new Set(); S.pending = null;
   els.log.replaceChildren(el('div', { class: 'chat-time', text: 'Today, ' + clock() }));
   chain = Promise.resolve();
   opening();
@@ -244,8 +244,68 @@ const REASONS = {
   'carpenter-bench': { 'q1:building': 'you like building things with your hands', 'q1:design': 'you care how things look and feel, and carpenters fit and finish what they build', 'q2:creativity': 'you like creativity, and the carpentry course page lists decoration and furniture making', 'q3:new': 'you like making something new, such as doors, windows and staircases' },
 };
 
+// general interests (hobbies and strengths): a warm reply, one tailored follow-up, then the shared question and the ranked paths
+const EV = 'ev-technician', CNC = 'cnc-operator', CARP = 'carpenter-bench';
+const GENERAL = [
+  { rx: /\b(puzzles?|riddles?|sudoku|chess|logic|brain ?teasers?|problem.?solving|solving problems)\b/, intro: 'Puzzles are a great clue! Solving them is a big part of fixing electric cars, setting up machines and planning wood joints.',
+    q: 'Which kind of puzzle do you enjoy most?', opts: [
+      ['Finding out why something stopped working', /\b(why|stopp\w*|broke\w*|fault|fix\w*|mystery|detective|find\w*)\b/, { [EV]: 3, [CNC]: 1 }, EV, 'you like finding out why something stopped working, which is everyday work for an EV technician'],
+      ['Getting exact sizes and angles right', /\b(exact|size\w*|angle\w*|measure\w*|precis\w*|numbers?)\b/, { [CNC]: 3 }, CNC, 'you like getting things exactly right, which is what CNC work is about'],
+      ['Fitting pieces together to build something', /\b(fit\w*|pieces?|build\w*|assembl\w*|jigsaw|lego|put together)\b/, { [CARP]: 3, [CNC]: 1 }, CARP, 'you like fitting pieces together, which is what joints and frames are'] ] },
+  { rx: /\b(maths?|mathematics|numbers?|calculat\w*|geometry|algebra|statistics)\b/, intro: 'Good with numbers? Measuring and calculating matter in all three paths.',
+    q: 'Where would you like to use numbers?', opts: [
+      ['Reading meters and test results on a vehicle', /\b(meters?|test\w*|results?|vehicles?|cars?|read\w*)\b/, { [EV]: 3 }, EV, 'you like using numbers to read what a vehicle is telling you'],
+      ['Programming exact cuts and measurements', /\b(program\w*|cuts?|exact|measure\w*|machine\w*)\b/, { [CNC]: 3 }, CNC, 'you like using numbers for exact cuts and measurements'],
+      ['Measuring and cutting materials to fit', /\b(materials?|wood|timber|fit\w*|measuring)\b/, { [CARP]: 3 }, CARP, 'you like using numbers to measure and cut materials to fit'] ] },
+  { rx: /\b(gadgets?|electronics?|robots?|robotics|tech|technology|computers?|gaming|video games?|games?|drones?|circuits?)\b/, intro: 'Technology fans often enjoy EV work and CNC machines, where computers and mechanics meet.',
+    q: 'What sounds more exciting?', opts: [
+      ['Electric vehicles and batteries', /\b(electric|vehicles?|cars?|batter\w+|ev)\b/, { [EV]: 3 }, EV, 'you are curious about electric vehicles and batteries'],
+      ['Machines that run on programmed instructions', /\b(machines?|program\w*|instructions?|cnc|robots?)\b/, { [CNC]: 3 }, CNC, 'you like machines that follow programmed instructions'],
+      ['Making things by hand, no screens needed', /\b(hands?|making|wood|build\w*|screens?)\b/, { [CARP]: 3 }, CARP, 'you like making things by hand'] ] },
+  { rx: /\b(lego|diy|crafting|making things|building things|tinker\w*|hands-?on|fixing things)\b/, intro: 'Love making and fixing things? That is a great sign for hands-on work.',
+    q: 'What do you most like making or fixing?', opts: [
+      ['Things with motors and wiring', /\b(motors?|wir\w+|electric\w*|engines?|bikes?)\b/, { [EV]: 3 }, EV, 'you like fixing things with motors and wiring'],
+      ['Metal parts, exact and shiny', /\b(metal|parts?|exact|shiny|steel)\b/, { [CNC]: 3 }, CNC, 'you like making exact metal parts'],
+      ['Things made of wood', /\b(wood\w*|timber|furniture|tables?|chairs?)\b/, { [CARP]: 3 }, CARP, 'you like making things from wood'] ] },
+  { rx: /\b(people|helping|help others|team ?work|teamwork|friends|social|customers?)\b/, intro: 'People skills matter in all three paths, because workshops work in teams and talk with customers.',
+    q: 'How would you like to help people?', opts: [
+      ['Get their vehicle safe and running', /\b(vehicles?|cars?|safe|running|drive\w*)\b/, { [EV]: 3 }, EV, 'you like helping people, and EV workshops also need service advisors who talk with customers'],
+      ['Make precise parts others rely on', /\b(parts?|precis\w*|rely|machines?)\b/, { [CNC]: 3 }, CNC, 'you like making parts other people rely on'],
+      ['Build things they will live in or use', /\b(build\w*|homes?|houses?|doors?|furniture|live)\b/, { [CARP]: 3 }, CARP, 'you like building things people live in and use'] ] },
+  { rx: /\b(outdoors?|nature|active|moving around|physical|exercise|hiking|camping|not sitting)\b/, intro: 'If you like being active, these are not desk jobs. You are on your feet and using your hands.',
+    q: 'Which place do you picture working in?', opts: [
+      ['A workshop full of cars', /\b(cars?|vehicles?|garage|workshop)\b/, { [EV]: 3 }, EV, 'you picture yourself in a busy vehicle workshop'],
+      ['A factory floor with machines', /\b(factory|machines?|floor|plant)\b/, { [CNC]: 3 }, CNC, 'you picture yourself on a factory floor with machines'],
+      ['Building sites and wood workshops', /\b(building|sites?|wood\w*|outdoor\w*)\b/, { [CARP]: 3 }, CARP, 'you like being active on building sites and in wood workshops'] ] },
+  { rx: /\b(creative|creativity|artistic|imagin\w+|inventing|inventor)\b/, intro: 'Creative people do well in trades, because every job needs a clever way to get it done.',
+    q: 'Where would you use your creativity?', opts: [
+      ['Finding clever fixes for vehicle problems', /\b(fix\w*|problems?|vehicles?|cars?|clever)\b/, { [EV]: 3 }, EV, 'you like finding clever fixes for tricky problems'],
+      ['Planning how to machine a tricky part', /\b(plan\w*|machine\w*|part|tricky)\b/, { [CNC]: 3 }, CNC, 'you like planning how to make a tricky part'],
+      ['Designing and finishing things in wood', /\b(design\w*|finish\w*|wood\w*|furniture|decorat\w*)\b/, { [CARP]: 3 }, CARP, 'you like creativity, and the carpentry course page lists decoration and furniture making'] ] },
+];
+function generalFound(g) {
+  S.flow = 'gen'; S.gen = g; S.answers = {}; S.bonus = {}; S.why = {};
+  bot(g.intro);
+  bot(g.q);
+  chips(g.opts.map((o, i) => ({ label: o[0], run: () => answerGen(i, o[0]) })));
+}
+function answerGen(i, label) {
+  const o = S.gen.opts[i];
+  say('user', label);
+  for (const [id, n] of Object.entries(o[2])) S.bonus[id] = (S.bonus[id] || 0) + n;
+  S.why[o[3]] = [o[4]];
+  S.gen = null; S.flow = 'q3';
+  bot('Thanks! One last question to sharpen the match.');
+  askQ(2);
+}
+function unknownInterest(what) {
+  S.answers = {}; S.bonus = {}; S.why = {};
+  bot(cap(what) + ' sounds like a fun interest! I may not have a path built around it, but a few quick questions can show which of our paths could suit you.');
+  askQ(0);
+}
+
 function startB() {
-  S.flow = 'q1'; S.answers = {};
+  S.flow = 'q1'; S.answers = {}; S.bonus = {}; S.why = {};
   bot('No problem, we can work it out together. I will ask three quick questions, one at a time. Tap an answer or type your own.');
   askQ(0);
 }
@@ -267,17 +327,18 @@ function mapAnswer(i, text) {
 }
 function finishB() {
   S.flow = 'idle';
-  const score = { 'ev-technician': 0, 'cnc-operator': 0, 'carpenter-bench': 0 };
-  const why = { 'ev-technician': [], 'cnc-operator': [], 'carpenter-bench': [] };
+  const score = { 'ev-technician': 0, 'cnc-operator': 0, 'carpenter-bench': 0, ...Object.fromEntries(Object.entries(S.bonus || {})) };
+  const why = { 'ev-technician': [...((S.why || {})['ev-technician'] || [])], 'cnc-operator': [...((S.why || {})['cnc-operator'] || [])], 'carpenter-bench': [...((S.why || {})['carpenter-bench'] || [])] };
+  for (const k of Object.keys(score)) score[k] = (score[k] || 0) + 0;
   for (const [qk, ans] of Object.entries(S.answers)) {
     const w = (WEIGHTS[qk] || {})[ans] || {};
     for (const [id, n] of Object.entries(w)) {
       score[id] += n;
       const r = (REASONS[id] || {})[qk + ':' + ans];
-      if (r && n >= 2) why[id].push(r);
+      if (r && n >= 2 && why[id].length < 2) why[id].push(r);
     }
   }
-  const order = Object.keys(score).sort((a, b) => score[b] - score[a]);
+  const order = ['ev-technician', 'cnc-operator', 'carpenter-bench'].sort((a, b) => score[b] - score[a]);
   const RANK = ['Best match', 'Next best', 'Also an option'];
   const items = order.map((id, i) => {
     const t = kb.trades[id];
@@ -327,7 +388,7 @@ function followChips() {
 /* what the visitor typed */
 async function route(raw) {
   const text = raw.trim();
-  const t = norm(text);
+  const t = norm(text).replace(/\bi(like|love|enjoy|want|am|m)\b/g, 'i $1');   // "ilike puzzles"
   if (RESTART.test(t)) { return run(() => restart()); }
   const scores = trackScores(text);
   const top = Object.entries(scores).sort((a, b) => b[1] - a[1]);
@@ -344,6 +405,14 @@ async function route(raw) {
     S.flow = 'idle';
     bot(`Besides ${kb.trades[S.focus].label}, here are our other paths. Tap one to try it.`, { cards: true, build: (b) => b.append(cardList(others.map((x) => ({ id: x.id, rank: '', reason: 'It is about ' + x.line + '.' })))) });
     return chips([{ label: 'Help me choose', run: () => userSays('I\'m not sure') }]);
+  }
+
+  // answering the follow-up after a general interest
+  if (S.flow === 'gen' && S.gen && !named) {
+    const hits = S.gen.opts.map((o, i) => [o, i]).filter(([o]) => o[1].test(t));
+    if (hits.length === 1) return answerGen(hits[0][1], hits[0][0][0]);
+    bot('I did not quite catch that. Could you tap one of these answers, or say it another way?');
+    return chips(S.gen.opts.map((o, i) => ({ label: o[0], run: () => answerGen(i, o[0]) })));
   }
 
   // answering one of the three questions
@@ -375,6 +444,10 @@ async function route(raw) {
     bot(`That could fit two of our paths: ${a.label} and ${b.label}. Which one sounds closer?`);
     return chips([a, b].map((x) => ({ label: x.label, run: () => pickTrack(x.id, x.label) })).concat([{ label: 'I\'m not sure', run: () => userSays('I\'m not sure') }]));
   }
+  if (!QUESTION.test(t) && !UNSURE.test(t) && !changed) {
+    const g = GENERAL.find((x) => x.rx.test(t));
+    if (g) return generalFound(g);
+  }
   if (UNSURE.test(t) || (changed && !QUESTION.test(t))) {
     if (changed && !UNSURE.test(t)) { S.flow = 'idle'; bot('No problem, we can start fresh. What are you curious about now?'); return chips(trackChips()); }
     return startB();
@@ -383,7 +456,7 @@ async function route(raw) {
     const m = t.match(INTEREST_PHRASE);
     if (m) {
       let what = m[1].replace(/^(to be |to |be |a |an |the |being )+/, '').replace(/[.!?,;:]+$/, '').slice(0, 40).trim();
-      if (what) return notOffered(what);
+      if (what) return unknownInterest(what);
     }
     bot('I am not sure I understood. Tell me what kind of work you like, or pick a path.');
     return chips(trackChips());
