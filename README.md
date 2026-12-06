@@ -5,7 +5,7 @@
 Built by **Team Meow** for the **ATOX x TAMAPUSC Malaysia AI Hackathon 2026** (Education, Skills and Employment).
 
 - **Live demo:** https://try-a-trade.vercel.app
-- **Languages:** English, Bahasa Melayu and 中文 (Simplified Chinese, as used in Malaysia)
+- **Languages:** English, Bahasa Melayu and 中文 (Simplified Chinese)
 - **No accounts. No tracking.** Typed questions to Meow go to Google's Gemini service; the About page says so.
 
 ---
